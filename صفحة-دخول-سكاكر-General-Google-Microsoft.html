@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>تسجيل الدخول | سكاكر</title>
+<style>
+:root{--emerald:#00ffcc;--gold:#e4bd61;--ink:#031917}*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:Tahoma,Arial,sans-serif;background:#061b21;color:#fff}body{min-height:100dvh;overflow:auto}.login-page{position:relative;min-height:100dvh;display:grid;place-items:center;padding:32px 16px 140px;isolation:isolate;overflow:hidden}.login-page:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,20,28,.26),rgba(0,8,14,.84)),radial-gradient(circle at 50% 20%,rgba(0,255,204,.16),transparent 42%)}#loginVideo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}.login-box{position:relative;width:min(420px,94vw);padding:30px 28px 26px;border:1px solid rgba(0,255,204,.55);border-radius:26px;background:linear-gradient(145deg,rgba(2,30,31,.86),rgba(0,10,16,.91));box-shadow:0 24px 70px rgba(0,0,0,.5),0 0 34px rgba(0,255,204,.14);backdrop-filter:blur(16px);text-align:center}.lang{position:absolute;top:15px;left:15px;padding:8px 14px;border:1px solid var(--emerald);border-radius:22px;background:#001f1dcc;color:var(--emerald);font-weight:700;cursor:pointer}.title{margin:32px 0 24px;color:var(--emerald);font-size:28px;text-shadow:0 0 12px rgba(0,255,204,.4)}.action{width:100%;min-height:52px;margin:7px 0;padding:12px 16px;border:1px solid rgba(255,255,255,.16);border-radius:14px;background:rgba(255,255,255,.1);color:#fff;font-size:15px;font-weight:700;cursor:pointer;transition:.2s}.action:hover,.action:focus-visible{transform:translateY(-2px);border-color:var(--emerald);background:rgba(0,255,204,.12);outline:none;box-shadow:0 0 0 3px rgba(0,255,204,.1)}.hint{margin:15px 0 0;color:#d7ece8;font-size:12px;line-height:1.6}.quick-icons{position:absolute;inset-inline:0;bottom:28px;display:flex;justify-content:center;gap:14px;flex-wrap:wrap;padding:0 14px}.quick{width:104px;min-height:94px;padding:10px 7px;border:1px solid rgba(0,255,204,.45);border-radius:20px;background:linear-gradient(145deg,rgba(3,43,47,.9),rgba(0,14,20,.92));color:#fff;box-shadow:0 12px 26px rgba(0,0,0,.35);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;transition:.2s}.quick:hover,.quick:focus-visible{transform:translateY(-4px);border-color:var(--emerald);outline:none}.quick .symbol{font-size:31px;line-height:1}.quick .label{font-size:12px;font-weight:800}.quick.business{border-color:rgba(228,189,97,.7);color:#ffe8a6}.quick.business .symbol{width:38px;height:38px;display:grid;place-items:center;border:2px solid var(--gold);border-radius:50%;font-family:Georgia,serif;font-weight:900}.copyright{position:absolute;bottom:7px;left:0;right:0;text-align:center;color:#c7dad6;font-size:11px}@media(max-width:520px){.login-page{align-items:start;padding-top:34px;padding-bottom:150px}.login-box{padding:27px 18px 22px}.title{font-size:24px}.quick-icons{bottom:27px;gap:8px}.quick{width:92px;min-height:84px}.copyright{font-size:9px}}
+</style>
+</head>
+<body>
+<main class="login-page">
+<video id="loginVideo" autoplay muted loop playsinline poster="/ic_launcher.png">
+<source src="https://raw.githubusercontent.com/sakakera-a11y/sakaker/main/%D8%B6%D8%B9_%D8%A7%D9%84%D8%A7%D9%85%D9%88%D8%A7%D8%AC_%D8%AA%D8%AA%D9%84%D8%A7%D8%B7%D9%85_%D9%88%D9%83%D8%B0%D9%84%D9%83_%D8%A7%D9%84%D8%B3%D9%81%D9%8A%D9%86.mp4" type="video/mp4">
+</video>
+<section class="login-box" aria-labelledby="loginTitle">
+<button class="lang" id="langBtn" type="button">English</button>
+<h1 class="title" id="loginTitle">🔐 تسجيل الدخول</h1>
+<button class="action" id="googleLogin" type="button" data-ar="🔵 الدخول بواسطة Google" data-en="🔵 Continue with Google">🔵 الدخول بواسطة Google</button>
+ <button class="action" id="microsoftLogin" type="button" data-ar="🪟 الدخول بواسطة Microsoft" data-en="🪟 Continue with Microsoft">🪟 الدخول بواسطة Microsoft</button>
+<button class="action" type="button" data-ar="📺 القنوات المباشرة" data-en="📺 Live Channels">📺 القنوات المباشرة</button>
+<p id="loginStatus" class="hint" role="status" aria-live="polite"></p>
+<p class="hint" id="hint">مرحبًا بك في بوابة سكاكر</p>
+</section>
+<nav class="quick-icons" aria-label="روابط سريعة">
+<button class="quick" type="button" title="المحطة الترفيهية"><span class="symbol">🎭</span><span class="label" data-ar="المحطة الترفيهية" data-en="Entertainment Station">المحطة الترفيهية</span></button>
+<button class="quick" type="button" title="الذكاء الاصطناعي"><span class="symbol">🤖</span><span class="label" data-ar="الذكاء الاصطناعي" data-en="Artificial Intelligence">الذكاء الاصطناعي</span></button>
+<button class="quick business" type="button" title="سكاكر بزنس"><span class="symbol">S</span><span class="label" data-ar="سكاكر بزنس" data-en="Sakaker Business">سكاكر بزنس</span></button>
+</nav>
+<div class="copyright">© 2026 أبو القمر زمرد — sakaker</div>
+</main>
+<script type="module">
+import { initializeApp, getApps } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
+import { getAuth, GoogleAuthProvider, OAuthProvider, setPersistence, browserLocalPersistence, signInWithPopup, signInWithRedirect, getRedirectResult } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-auth.js";
+import { getFirestore } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js";
+import { getStorage } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-storage.js";
+import { getAnalytics, isSupported } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-analytics.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyCltuh24M0X4KBlVpIFi8HXlrTObQRVk_s",
+  authDomain: "general-sakaker.firebaseapp.com",
+  projectId: "general-sakaker",
+  storageBucket: "general-sakaker.firebasestorage.app",
+  messagingSenderId: "999891768564",
+  appId: "1:999891768564:web:9821008d91378788b93aa1",
+  measurementId: "G-0LGSW71V74"
+};
+
+const app = getApps().length ? getApps()[0] : initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db = getFirestore(app);
+const storage = getStorage(app);
+
+window.firebaseApp = app;
+window.firebaseAuth = auth;
+window.firebaseDB = db;
+window.firebaseStorage = storage;
+
+const status = document.getElementById("loginStatus");
+const googleButton = document.getElementById("googleLogin");
+const microsoftButton = document.getElementById("microsoftLogin");
+const redirectTarget = new URLSearchParams(window.location.search).get("redirect");
+
+function showStatus(message, isError = false) {
+  status.textContent = message;
+  status.style.color = isError ? "#ffb4ab" : "#d7ece8";
+}
+
+function friendlyError(error) {
+  const messages = {
+    "auth/unauthorized-domain": "هذا النطاق غير مضاف إلى نطاقات Firebase المصرح بها.",
+    "auth/popup-closed-by-user": "أُغلقت نافذة تسجيل الدخول قبل اكتمال العملية.",
+    "auth/account-exists-with-different-credential": "هذا البريد مرتبط بطريقة دخول أخرى.",
+    "auth/operation-not-allowed": "طريقة تسجيل الدخول غير مفعّلة في Firebase Authentication.",
+    "auth/network-request-failed": "تعذر الاتصال بالشبكة. تحقق من الاتصال ثم حاول مجددًا."
+  };
+  return messages[error.code] || "تعذر تسجيل الدخول. تحقق من إعدادات مزود الدخول في Firebase ثم حاول مجددًا.";
+}
+
+async function finishLogin(result) {
+  if (!result || !result.user) return;
+  showStatus("تم تسجيل الدخول بنجاح. مرحبًا بك في سكاكر.");
+  window.dispatchEvent(new CustomEvent("sakaker:login-success", {
+    detail: { user: result.user, auth, app, db, storage }
+  }));
+  if (redirectTarget && redirectTarget.startsWith("/") && !redirectTarget.startsWith("//")) {
+    window.location.assign(redirectTarget);
+  }
+}
+
+async function login(provider, button) {
+  button.disabled = true;
+  showStatus("جارٍ الاتصال بخدمة تسجيل الدخول...");
+  try {
+    const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+    if (isMobile) {
+      await signInWithRedirect(auth, provider);
+      return;
+    }
+    const result = await signInWithPopup(auth, provider);
+    await finishLogin(result);
+  } catch (error) {
+    showStatus(friendlyError(error), true);
+    button.disabled = false;
+  }
+}
+
+try {
+  await setPersistence(auth, browserLocalPersistence);
+  if (await isSupported()) {
+    try { getAnalytics(app); } catch (error) { console.warn("Analytics unavailable:", error); }
+  }
+  const redirectResult = await getRedirectResult(auth);
+  if (redirectResult) await finishLogin(redirectResult);
+} catch (error) {
+  showStatus(friendlyError(error), true);
+}
+
+const googleProvider = new GoogleAuthProvider();
+googleProvider.setCustomParameters({ prompt: "select_account" });
+const microsoftProvider = new OAuthProvider("microsoft.com");
+microsoftProvider.setCustomParameters({ prompt: "select_account" });
+
+googleButton.addEventListener("click", () => login(googleProvider, googleButton));
+microsoftButton.addEventListener("click", () => login(microsoftProvider, microsoftButton));
+
+// Language switch remains available without changing the authentication setup.
+const langButton = document.getElementById("langBtn");
+const root = document.documentElement;
+const title = document.getElementById("loginTitle");
+const hint = document.getElementById("hint");
+let english = false;
+langButton.addEventListener("click", () => {
+  english = !english;
+  root.lang = english ? "en" : "ar";
+  root.dir = english ? "ltr" : "rtl";
+  langButton.textContent = english ? "العربية" : "English";
+  title.textContent = english ? "🔐 Sign in" : "🔐 تسجيل الدخول";
+  hint.textContent = english ? "Welcome to the Sakaker portal" : "مرحبًا بك في بوابة سكاكر";
+  document.querySelectorAll("[data-ar][data-en]").forEach(element => {
+    element.textContent = english ? element.dataset.en : element.dataset.ar;
+  });
+});
+</script>
+</body>
+</html>
