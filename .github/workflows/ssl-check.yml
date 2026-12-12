@@ -1,0 +1,31 @@
+name: Check general.sakaker.co SSL
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 5 * * *"
+
+permissions:
+  contents: read
+
+jobs:
+  ssl-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check custom domain configuration
+        run: |
+          set -eu
+          DOMAIN="general.sakaker.co"
+          echo "Checking DNS and public HTTPS for $DOMAIN"
+          echo "DNS records:"
+          getent ahosts "$DOMAIN" || true
+          echo
+          echo "HTTPS response:"
+          curl --connect-timeout 15 --max-time 30 -sS -o /dev/null -w "HTTP status: %{http_code}\nTLS verification: %{ssl_verify_result}\nRemote IP: %{remote_ip}\n" "https://$DOMAIN/" || {
+            echo "::error::HTTPS request failed. Review the TLS and Cloudflare origin configuration."
+            exit 1
+          }
+          echo
+          echo "Public edge certificate:"
+          echo | openssl s_client -servername "$DOMAIN" -connect "$DOMAIN:443" 2>/dev/null |
+            openssl x509 -noout -subject -issuer -dates
