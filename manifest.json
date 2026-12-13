@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "SAKAKER",
+  "short_name": "SAKAKER",
+  "description": "بوابة سكاكر",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#061b21",
+  "theme_color": "#061b21",
+  "icons": [
+    {
+      "src": "./sakaker-pwa.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
