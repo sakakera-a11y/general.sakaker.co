@@ -3,6 +3,8 @@
 <head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="manifest" href="./manifest.json">
+<meta name="theme-color" content="#061b21">
 <title>تسجيل الدخول | سكاكر</title>
 <style>
 :root{--emerald:#00ffcc;--gold:#e4bd61;--ink:#031917}*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:Tahoma,Arial,sans-serif;background:#061b21;color:#fff}body{min-height:100dvh;overflow:auto}.login-page{position:relative;min-height:100dvh;display:grid;place-items:center;padding:32px 16px 140px;isolation:isolate;overflow:hidden}.login-page:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,20,28,.26),rgba(0,8,14,.84)),radial-gradient(circle at 50% 20%,rgba(0,255,204,.16),transparent 42%)}#loginVideo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}.login-box{position:relative;width:min(420px,94vw);padding:30px 28px 26px;border:1px solid rgba(0,255,204,.55);border-radius:26px;background:linear-gradient(145deg,rgba(2,30,31,.86),rgba(0,10,16,.91));box-shadow:0 24px 70px rgba(0,0,0,.5),0 0 34px rgba(0,255,204,.14);backdrop-filter:blur(16px);text-align:center}.lang{position:absolute;top:15px;left:15px;padding:8px 14px;border:1px solid var(--emerald);border-radius:22px;background:#001f1dcc;color:var(--emerald);font-weight:700;cursor:pointer}.title{margin:32px 0 24px;color:var(--emerald);font-size:28px;text-shadow:0 0 12px rgba(0,255,204,.4)}.action{width:100%;min-height:52px;margin:7px 0;padding:12px 16px;border:1px solid rgba(255,255,255,.16);border-radius:14px;background:rgba(255,255,255,.1);color:#fff;font-size:15px;font-weight:700;cursor:pointer;transition:.2s}.action:hover,.action:focus-visible{transform:translateY(-2px);border-color:var(--emerald);background:rgba(0,255,204,.12);outline:none;box-shadow:0 0 0 3px rgba(0,255,204,.1)}.hint{margin:15px 0 0;color:#d7ece8;font-size:12px;line-height:1.6}.quick-icons{position:absolute;inset-inline:0;bottom:28px;display:flex;justify-content:center;gap:14px;flex-wrap:wrap;padding:0 14px}.quick{width:104px;min-height:94px;padding:10px 7px;border:1px solid rgba(0,255,204,.45);border-radius:20px;background:linear-gradient(145deg,rgba(3,43,47,.9),rgba(0,14,20,.92));color:#fff;box-shadow:0 12px 26px rgba(0,0,0,.35);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;transition:.2s}.quick:hover,.quick:focus-visible{transform:translateY(-4px);border-color:var(--emerald);outline:none}.quick .symbol{font-size:31px;line-height:1}.quick .label{font-size:12px;font-weight:800}.quick.business{border-color:rgba(228,189,97,.7);color:#ffe8a6}.quick.business .symbol{width:38px;height:38px;display:grid;place-items:center;border:2px solid var(--gold);border-radius:50%;font-family:Georgia,serif;font-weight:900}.copyright{position:absolute;bottom:7px;left:0;right:0;text-align:center;color:#c7dad6;font-size:11px}@media(max-width:520px){.login-page{align-items:start;padding-top:34px;padding-bottom:150px}.login-box{padding:27px 18px 22px}.title{font-size:24px}.quick-icons{bottom:27px;gap:8px}.quick{width:92px;min-height:84px}.copyright{font-size:9px}}
@@ -142,5 +144,13 @@ langButton.addEventListener("click", () => {
   });
 });
 </script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./service-worker.js", { scope: "./" })
+          .catch(error => console.warn("SAKAKER service worker registration failed:", error));
+      });
+    }
+  </script>
 </body>
 </html>
