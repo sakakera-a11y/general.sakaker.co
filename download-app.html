@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#071311">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="قلعة أبو القمر زمرد">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <title>تحميل قلعة أبو القمر زمرد | Abu Al-Qamar Emerald Castle</title>
+  <style>
+    :root{color-scheme:dark;--bg:#071311;--gold:#e8c76a;--silver:#d8dce0}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at top,#18352c 0,var(--bg) 65%);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--silver)}
+    main{width:min(100%,560px);padding:30px 20px;text-align:center;border:1px solid #b99b4c66;border-radius:24px;background:#0b1c18ef;box-shadow:0 18px 60px #0008}
+    h1{margin:4px 0 12px;color:var(--gold);font-size:clamp(25px,6vw,35px)}
+    p{line-height:1.8}
+    .choice{display:flex;flex-direction:column;gap:14px;margin:24px auto 12px;max-width:390px}
+    .download{display:flex;align-items:center;justify-content:center;gap:10px;padding:14px 18px;border:1px solid #d6b45b88;border-radius:16px;background:linear-gradient(135deg,#173d31,#10251f);color:#e9d28c;text-decoration:none;font-weight:800;font-size:18px;box-shadow:0 8px 24px #0005}
+    .download.android{color:#72e6ad;border-color:#22c55e77}
+    .download:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+    .download svg{width:1.3em;height:1.3em;flex:none;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+    .app-version{margin:-7px 0 2px;color:var(--gold);font-size:13px;font-weight:700;letter-spacing:.2px}
+    .other-app-note{margin:0 auto 8px;max-width:390px;color:#d8e7df;font-size:13px;line-height:1.7;text-align:center}
+    .note{margin:18px 0 0;color:#c7d0cb;font-size:14px}
+    .instructions{margin:16px 0;padding:14px;border:1px solid #b99b4c55;border-radius:14px;background:#071311;color:#e3e5df;text-align:start}
+    .instructions[hidden]{display:none}
+    .back{display:inline-block;margin-top:22px;color:var(--gold);text-decoration:none}
+  </style>
+</head>
+<body>
+  <main>
+    <h1>قلعة أبو القمر زمرد</h1>
+    <p>حمّل التطبيق المستقل الجديد لأجهزة Android</p>
+    <div class="choice">
+      <a class="download android" id="androidDownload" href="https://raw.githubusercontent.com/sakakera-a11y/sakaker/main/SAKAKER.apk?v=3.9.7" download="SAKAKER.apk">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 17v3h16v-3"/></svg>
+        <span>تحميل تطبيق قلعة أبو القمر زمرد — Android</span>
+      </a>
+      <p class="app-version" id="androidVersion">الإصدار 3.9.7</p>
+      <p class="other-app-note" id="otherAppNote" lang="ar">يوجد إصدار آخر من تطبيق الموقع. لتحميله اضغط على زر «تحميل» الموجود أعلى صفحة الموقع.</p>
+      <a class="download" id="iosOpen" href="/">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M5 20h14"/></svg>
+        <span>تشغيل القلعة على iPhone / iPad</span>
+      </a>
+    </div>
+    <section class="instructions" id="iosInstructions" hidden aria-live="polite">
+      <strong>إضافة القلعة إلى شاشة iPhone:</strong>
+      <ol>
+        <li>افتح موقع القلعة في متصفح Safari.</li>
+        <li>اضغط زر المشاركة أسفل الشاشة.</li>
+        <li>اختر «إضافة إلى الشاشة الرئيسية» ثم «إضافة».</li>
+      </ol>
+      <p>ستظهر أيقونة القلعة على الشاشة ويمكن فتح الموقع منها بواجهة مستقلة. هذه نسخة ويب وليست ملف Android أو تطبيق iOS من المتجر.</p>
+    </section>
+    <p class="note" id="downloadStatus" role="status" aria-live="polite">Android: تطبيق مستقل جديد | iPhone: تشغيل الموقع كتطبيق ويب</p>
+    <a class="back" href="/">العودة إلى القلعة</a>
+  </main>
+  <script>
+    (function(){
+      var ua=navigator.userAgent||'';
+      var pageLang=(navigator.language||'ar').toLowerCase().startsWith('en')?'en':'ar';
+      document.documentElement.lang=pageLang;
+      document.documentElement.dir=pageLang==='ar'?'rtl':'ltr';
+      var otherAppNote=document.getElementById('otherAppNote');
+      if(otherAppNote){otherAppNote.lang=pageLang;otherAppNote.textContent=pageLang==='en'?'Another version of the website app is available. To download it, tap the “Download” link at the top of the website.':'يوجد إصدار آخر من تطبيق الموقع. لتحميله اضغط على زر «تحميل» الموجود أعلى صفحة الموقع.';}
+      var ios=/iPhone|iPad|iPod/i.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+      var android=/Android/i.test(ua);
+      var iosLink=document.getElementById('iosOpen');
+      var info=document.getElementById('iosInstructions');
+      var status=document.getElementById('downloadStatus');
+      iosLink.addEventListener('click',function(){
+        if(ios){info.hidden=false;status.textContent='اتبع خطوات Safari لإضافة سكاكر إلى الشاشة الرئيسية.';}
+      });
+      if(ios){iosLink.textContent='افتح سكاكر واتبع خطوات الإضافة للشاشة الرئيسية';info.hidden=false;status.textContent='نسخة الويب متاحة الآن على iPhone وiPad.';}
+      else if(android){iosLink.textContent='معاينة نسخة الويب';status.textContent='جهاز Android: حمّل ملف APK. خيار iPhone مخصص لاستخدام الموقع كنسخة ويب.';}
+      else{status.textContent='اختر Android لتنزيل APK أو iPhone لتشغيل نسخة الويب.';}
+    })();
+  </script>
+</body>
+</html>
