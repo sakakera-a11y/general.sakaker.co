@@ -1,0 +1,24 @@
+name: Stage Sakaker snapshot
+on:
+  push:
+    branches: [sync/general-snapshot-20261230]
+    paths: ['.github/workflows/stage-sakaker.yml']
+permissions:
+  contents: write
+jobs:
+  snapshot:
+    if: github.repository == 'sakakera-a11y/general.sakaker.co'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Copy pinned website without executing source code
+        run: |
+          set -euo pipefail
+          git fetch --no-tags --depth=1 https://github.com/sakakera-a11y/sakaker.git d11cb6946393133a5a30fcf1b5aba7f94830ef35
+          test "$(git rev-parse FETCH_HEAD)" = "d11cb6946393133a5a30fcf1b5aba7f94830ef35"
+          git restore --source=FETCH_HEAD --staged --worktree -- . ':(exclude).github' ':(exclude)CNAME'
+          test "$(cat CNAME)" = general.sakaker.co
+          git diff --cached --exit-code FETCH_HEAD -- . ':(exclude).github' ':(exclude)CNAME'
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Stage Sakaker d11cb694 for General"
+          git push origin HEAD:refs/heads/sync/general-snapshot-20261230
