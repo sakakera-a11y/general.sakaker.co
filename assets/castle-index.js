@@ -169,87 +169,7 @@
   };
   const toolItems=sections.flatMap(section=>section.items.map(([key,icon,ar,english])=>
     item('tools',key,ar,english,{key,icon,tags:[section.ar,section.en,aliases[key]||''].join(' ')})));
-
   const toolMap=new Map(toolItems.map(x=>[x.id,x]));
-  let dockShortcutObserver=null,dockShortcutQueued=false;
-  function mountDockToolShortcuts(){
-    const dock=$('sakakerAllIconsDock');
-    if(!dock||!toolItems.length)return;
-    const language=lang();
-    let style=$('sak-castle-dock-shortcuts-style');
-    if(!style){
-      style=document.createElement('style');style.id='sak-castle-dock-shortcuts-style';
-      style.textContent=`
-        html body #sakakerAllIconsDock .sakaker-index-dock-tile{
-          display:flex!important;flex:0 0 72px!important;width:72px!important;min-width:72px!important;
-          max-width:78px!important;min-height:68px!important;height:auto!important;box-sizing:border-box!important;
-          flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:4px!important;
-          margin:0!important;padding:6px 4px!important;border:1px solid rgba(127,255,224,.38)!important;
-          border-radius:13px!important;background:linear-gradient(145deg,rgba(8,49,54,.97),rgba(5,25,38,.97))!important;
-          color:#f4fff9!important;font:800 10px/1.35 Tahoma,Arial,sans-serif!important;text-align:center!important;
-          white-space:normal!important;cursor:pointer!important;box-shadow:0 0 10px rgba(0,255,204,.12)!important;
-          touch-action:manipulation!important;
-        }
-        html body #sakakerAllIconsDock .sakaker-index-dock-tile .sak-dock-shortcut-icon{
-          display:block!important;font-size:24px!important;line-height:1.1!important;color:#ffe49a!important;
-        }
-        html body #sakakerAllIconsDock .sakaker-index-dock-tile .sak-dock-shortcut-label{
-          display:-webkit-box!important;max-width:100%!important;overflow:hidden!important;
-          -webkit-box-orient:vertical!important;-webkit-line-clamp:2!important;overflow-wrap:anywhere!important;
-        }
-        html body #sakakerAllIconsDock .sakaker-index-dock-tile:focus-visible{
-          outline:2px solid #fff!important;outline-offset:2px!important;
-        }
-        @media(max-width:600px){
-          html body #sakakerAllIconsDock .sakaker-index-dock-tile{
-            flex-basis:62px!important;width:62px!important;min-width:62px!important;min-height:62px!important;
-            padding:5px 3px!important;font-size:9px!important;
-          }
-          html body #sakakerAllIconsDock .sakaker-index-dock-tile .sak-dock-shortcut-icon{font-size:21px!important}
-        }
-      `;
-      (document.head||document.documentElement).append(style);
-    }
-    const registry=window.SakakerLauncherRegistry;
-    for(const item of toolItems){
-      const entry=registry?.entries?.[item.key];
-      const nativeInDock=entry?.selectors?.some(selector=>{
-        try{return [...document.querySelectorAll(selector)].some(node=>dock.contains(node));}
-        catch(_){return false;}
-      })||false;
-      let tile=[...dock.querySelectorAll('[data-sak-castle-tool]')].find(node=>node.dataset.sakCastleTool===item.key);
-      if(nativeInDock){
-        tile?.remove();
-        continue;
-      }
-      const label=language==='en'?item.en:item.ar;
-      if(!tile){
-        tile=document.createElement('button');
-        tile.type='button';tile.className='sakaker-index-dock-tile';
-        tile.dataset.sakCastleTool=item.key;
-        const icon=document.createElement('span');icon.className='sak-dock-shortcut-icon';icon.setAttribute('aria-hidden','true');
-        const caption=document.createElement('span');caption.className='sak-dock-shortcut-label';
-        tile.append(icon,caption);
-        tile.addEventListener('click',()=>select(item.key));
-        dock.append(tile);
-      }
-      const icon=tile.querySelector('.sak-dock-shortcut-icon');
-      const caption=tile.querySelector('.sak-dock-shortcut-label');
-      if(icon&&icon.textContent!==item.icon)icon.textContent=item.icon;
-      if(caption&&caption.textContent!==label)caption.textContent=label;
-      if(tile.getAttribute('aria-label')!==label)tile.setAttribute('aria-label',label);
-      if(tile.title!==label)tile.title=label;
-    }
-  }
-  function observeDockShortcuts(){
-    if(dockShortcutObserver||!document.body)return;
-    dockShortcutObserver=new MutationObserver(()=>{
-      if(dockShortcutQueued)return;
-      dockShortcutQueued=true;
-      requestAnimationFrame(()=>{dockShortcutQueued=false;mountDockToolShortcuts();});
-    });
-    dockShortcutObserver.observe(document.body,{childList:true,subtree:true});
-  }
   const primary=item('channels','sakaker-primary-tv','قناة العربية الإخبارية','Al Arabiya News',{key:'sakaker-primary-tv',tags:'العربية الاخبارية al arabiya'});
   const safeKey=value=>typeof value==='string'&&value.length<=250&&/^[\w.:-]+$/.test(value);
   function storedItem(x){
@@ -630,8 +550,6 @@
     updateAcademyLauncher();
     const dock=$('sakakerAllIconsDock');
     if(dock && academyButton.parentElement!==dock)dock.append(academyButton);
-    mountDockToolShortcuts();
-    observeDockShortcuts();
     else if(!academyButton.isConnected)document.body.append(academyButton);
     if (button.parentElement!==toolbar) toolbar.append(button);
     const media=$('sakMediaLibraryButton');if(media&&media.parentElement!==toolbar)toolbar.append(media);
