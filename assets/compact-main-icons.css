@@ -1,0 +1,53 @@
+/* SAKAKER - retired launcher cleanup.
+   Placement is owned by assets/main-dock-requested-icons.js. */
+
+body:not(.locked) #sakakerAllIconsDock .sakaker-utility-slot{margin:0!important}
+body:not(.locked) #sakakerAllIconsDock :is(
+ .sakaker-utility-slot:empty,
+ .sakaker-utility-slot[data-sak-entertainment-hidden="1"],
+ .sakaker-utility-slot[data-sakaker-util="siteBackground"],
+ [data-sak-entertainment-grouped="1"]
+){
+ display:none!important;visibility:hidden!important;pointer-events:none!important;
+ width:0!important;min-width:0!important;max-width:0!important;
+ height:0!important;min-height:0!important;max-height:0!important;
+ margin:0!important;padding:0!important;border:0!important;overflow:hidden!important;flex:0 0 0!important
+}
+
+/* These functions are available through Castle Index or another approved control.
+   Keep legacy nodes non-visual so old event adapters cannot create duplicate icons. */
+html body :is(
+ #facebookVideoIcon,.facebookVideoIcon,
+ [data-sakaker-util="facebook"],[data-sakaker-dock-key="facebook"],
+ #shipIcon_new,#sakTitanicShipLauncher,#sakYachtPaymentLauncher,
+ [data-sakaker-util="ship"],[data-sakaker-dock-key="ship"],
+ #sakCreativeIcon,#castleStoriesIndexCard,#sakThoughtsStoriesDockIcon,
+ [data-sak-index-only="1"]
+){
+ display:none!important;visibility:hidden!important;opacity:0!important;pointer-events:none!important;
+ width:0!important;min-width:0!important;max-width:0!important;
+ height:0!important;min-height:0!important;max-height:0!important;
+ margin:0!important;padding:0!important;border:0!important;overflow:hidden!important;flex:0 0 0!important
+}
+
+/* Keep the approved Castle Tour launcher available in the unified dock. */
+html body #sakakerAllIconsDock :is(
+ #sakCastleTourBtn,
+ .sakaker-utility-slot:has(#sakCastleTourBtn),
+ .sak-ostrich-icon[data-sakaker-dock-key="castleTour"]
+){
+ display:block!important;visibility:visible!important;opacity:1!important;pointer-events:auto!important;
+ width:auto!important;min-width:0!important;height:auto!important;min-height:0!important;max-height:none!important;
+ animation:none!important
+}
+
+/* Business remains a separate approved launcher; suppress only duplicate legacy labels. */
+html body #sakakerAllIconsDock .sakaker-utility-slot[data-sakaker-util="business"] :is(.sakaker-utility-label,.label,span),
+html body #sakakerAllIconsDock #sakakerBusinessAd::after{
+ display:none!important;visibility:hidden!important;opacity:0!important
+}
+
+/* The old utility tray must never appear as a second dock. */
+html body #sakakerUtilityDock:not(#sakakerAllIconsDock){
+ display:none!important;visibility:hidden!important;opacity:0!important;pointer-events:none!important
+}

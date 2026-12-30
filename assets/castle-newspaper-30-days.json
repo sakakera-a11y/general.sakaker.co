@@ -1,0 +1,2231 @@
+{
+  "title": "صحيفة القلعة",
+  "version": 1,
+  "period": {
+    "start": "2026-12-13",
+    "end": "2027-01-11",
+    "timezone": "Asia/Riyadh"
+  },
+  "days": [
+    {
+      "date": "2026-12-13",
+      "horoscope": [
+        {
+          "ar": "رتّب أولوياتك وابدأ بما تستطيع إنجازه اليوم. ابدأ بالمهمة الأهم.",
+          "en": "Set your priorities and begin with what you can accomplish today. Start with the most important task."
+        },
+        {
+          "ar": "رتّب أولوياتك وابدأ بما تستطيع إنجازه اليوم. راجع ما أنجزته بهدوء.",
+          "en": "Set your priorities and begin with what you can accomplish today. Review your progress calmly."
+        },
+        {
+          "ar": "رتّب أولوياتك وابدأ بما تستطيع إنجازه اليوم. ضع هدفاً واضحاً لخطوتك التالية.",
+          "en": "Set your priorities and begin with what you can accomplish today. Set a clear next step."
+        },
+        {
+          "ar": "رتّب أولوياتك وابدأ بما تستطيع إنجازه اليوم. رتّب وقتك قبل الانشغال.",
+          "en": "Set your priorities and begin with what you can accomplish today. Plan your time before getting busy."
+        },
+        {
+          "ar": "رتّب أولوياتك وابدأ بما تستطيع إنجازه اليوم. امنح نفسك استراحة قصيرة.",
+          "en": "Set your priorities and begin with what you can accomplish today. Take a short restorative break."
+        },
+        {
+          "ar": "رتّب أولوياتك وابدأ بما تستطيع إنجازه اليوم. دوّن فكرة تستحق التجربة.",
+          "en": "Set your priorities and begin with what you can accomplish today. Write down an idea worth trying."
+        },
+        {
+          "ar": "رتّب أولوياتك وابدأ بما تستطيع إنجازه اليوم. اطلب المعلومة من مصدر موثوق.",
+          "en": "Set your priorities and begin with what you can accomplish today. Seek information from a reliable source."
+        },
+        {
+          "ar": "رتّب أولوياتك وابدأ بما تستطيع إنجازه اليوم. تجنّب التسرع في الحكم.",
+          "en": "Set your priorities and begin with what you can accomplish today. Avoid rushing to judgment."
+        },
+        {
+          "ar": "رتّب أولوياتك وابدأ بما تستطيع إنجازه اليوم. شارك فكرة نافعة.",
+          "en": "Set your priorities and begin with what you can accomplish today. Share a useful idea."
+        },
+        {
+          "ar": "رتّب أولوياتك وابدأ بما تستطيع إنجازه اليوم. احتفل بتقدمك مهما كان بسيطاً.",
+          "en": "Set your priorities and begin with what you can accomplish today. Appreciate even small progress."
+        },
+        {
+          "ar": "رتّب أولوياتك وابدأ بما تستطيع إنجازه اليوم. استمع قبل أن تجيب.",
+          "en": "Set your priorities and begin with what you can accomplish today. Listen before responding."
+        },
+        {
+          "ar": "رتّب أولوياتك وابدأ بما تستطيع إنجازه اليوم. اجعل اللطف أساس تعاملك.",
+          "en": "Set your priorities and begin with what you can accomplish today. Let kindness guide your actions."
+        }
+      ],
+      "day": 1,
+      "words": {
+        "title": "تحدي الكلمات رقم 1",
+        "shared_letter": "أ",
+        "across": {
+          "clue": "امتداد السماء فوقنا",
+          "answer": "أفق"
+        },
+        "down": {
+          "clue": "شعور يدفعنا إلى التفاؤل",
+          "answer": "أمل"
+        },
+        "instruction": "حل الكلمتين؛ تشتركان في الحرف الأول داخل المربع المشترك."
+      },
+      "differences": {
+        "title": "تحدي الفروقات رقم 1",
+        "image_original": "/assets/five-differences/day_01/original.jpg",
+        "image_differences": "/assets/five-differences/day_01/differences.jpg",
+        "find_count": 5,
+        "note": "قارن الصورتين واكتشف الفروقات الخمسة."
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "horoscope": [
+        {
+          "ar": "امنح نفسك فرصة للتعلّم من تجربة بسيطة. راجع ما أنجزته بهدوء.",
+          "en": "Give yourself a chance to learn from a simple experience. Review your progress calmly."
+        },
+        {
+          "ar": "امنح نفسك فرصة للتعلّم من تجربة بسيطة. ضع هدفاً واضحاً لخطوتك التالية.",
+          "en": "Give yourself a chance to learn from a simple experience. Set a clear next step."
+        },
+        {
+          "ar": "امنح نفسك فرصة للتعلّم من تجربة بسيطة. رتّب وقتك قبل الانشغال.",
+          "en": "Give yourself a chance to learn from a simple experience. Plan your time before getting busy."
+        },
+        {
+          "ar": "امنح نفسك فرصة للتعلّم من تجربة بسيطة. امنح نفسك استراحة قصيرة.",
+          "en": "Give yourself a chance to learn from a simple experience. Take a short restorative break."
+        },
+        {
+          "ar": "امنح نفسك فرصة للتعلّم من تجربة بسيطة. دوّن فكرة تستحق التجربة.",
+          "en": "Give yourself a chance to learn from a simple experience. Write down an idea worth trying."
+        },
+        {
+          "ar": "امنح نفسك فرصة للتعلّم من تجربة بسيطة. اطلب المعلومة من مصدر موثوق.",
+          "en": "Give yourself a chance to learn from a simple experience. Seek information from a reliable source."
+        },
+        {
+          "ar": "امنح نفسك فرصة للتعلّم من تجربة بسيطة. تجنّب التسرع في الحكم.",
+          "en": "Give yourself a chance to learn from a simple experience. Avoid rushing to judgment."
+        },
+        {
+          "ar": "امنح نفسك فرصة للتعلّم من تجربة بسيطة. شارك فكرة نافعة.",
+          "en": "Give yourself a chance to learn from a simple experience. Share a useful idea."
+        },
+        {
+          "ar": "امنح نفسك فرصة للتعلّم من تجربة بسيطة. احتفل بتقدمك مهما كان بسيطاً.",
+          "en": "Give yourself a chance to learn from a simple experience. Appreciate even small progress."
+        },
+        {
+          "ar": "امنح نفسك فرصة للتعلّم من تجربة بسيطة. استمع قبل أن تجيب.",
+          "en": "Give yourself a chance to learn from a simple experience. Listen before responding."
+        },
+        {
+          "ar": "امنح نفسك فرصة للتعلّم من تجربة بسيطة. اجعل اللطف أساس تعاملك.",
+          "en": "Give yourself a chance to learn from a simple experience. Let kindness guide your actions."
+        },
+        {
+          "ar": "امنح نفسك فرصة للتعلّم من تجربة بسيطة. ابدأ بالمهمة الأهم.",
+          "en": "Give yourself a chance to learn from a simple experience. Start with the most important task."
+        }
+      ],
+      "day": 2,
+      "words": {
+        "title": "تحدي الكلمات رقم 2",
+        "shared_letter": "ب",
+        "across": {
+          "clue": "مسطح مائي واسع",
+          "answer": "بحر"
+        },
+        "down": {
+          "clue": "مكان السكن",
+          "answer": "بيت"
+        },
+        "instruction": "حل الكلمتين؛ تشتركان في الحرف الأول داخل المربع المشترك."
+      },
+      "differences": {
+        "title": "تحدي الفروقات رقم 2",
+        "image_original": "/assets/five-differences/day_02/original.jpg",
+        "image_differences": "/assets/five-differences/day_02/differences.jpg",
+        "find_count": 5,
+        "note": "قارن الصورتين واكتشف الفروقات الخمسة."
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "horoscope": [
+        {
+          "ar": "الهدوء يساعدك على رؤية الخيارات بوضوح. ضع هدفاً واضحاً لخطوتك التالية.",
+          "en": "Calmness helps you see your options clearly. Set a clear next step."
+        },
+        {
+          "ar": "الهدوء يساعدك على رؤية الخيارات بوضوح. رتّب وقتك قبل الانشغال.",
+          "en": "Calmness helps you see your options clearly. Plan your time before getting busy."
+        },
+        {
+          "ar": "الهدوء يساعدك على رؤية الخيارات بوضوح. امنح نفسك استراحة قصيرة.",
+          "en": "Calmness helps you see your options clearly. Take a short restorative break."
+        },
+        {
+          "ar": "الهدوء يساعدك على رؤية الخيارات بوضوح. دوّن فكرة تستحق التجربة.",
+          "en": "Calmness helps you see your options clearly. Write down an idea worth trying."
+        },
+        {
+          "ar": "الهدوء يساعدك على رؤية الخيارات بوضوح. اطلب المعلومة من مصدر موثوق.",
+          "en": "Calmness helps you see your options clearly. Seek information from a reliable source."
+        },
+        {
+          "ar": "الهدوء يساعدك على رؤية الخيارات بوضوح. تجنّب التسرع في الحكم.",
+          "en": "Calmness helps you see your options clearly. Avoid rushing to judgment."
+        },
+        {
+          "ar": "الهدوء يساعدك على رؤية الخيارات بوضوح. شارك فكرة نافعة.",
+          "en": "Calmness helps you see your options clearly. Share a useful idea."
+        },
+        {
+          "ar": "الهدوء يساعدك على رؤية الخيارات بوضوح. احتفل بتقدمك مهما كان بسيطاً.",
+          "en": "Calmness helps you see your options clearly. Appreciate even small progress."
+        },
+        {
+          "ar": "الهدوء يساعدك على رؤية الخيارات بوضوح. استمع قبل أن تجيب.",
+          "en": "Calmness helps you see your options clearly. Listen before responding."
+        },
+        {
+          "ar": "الهدوء يساعدك على رؤية الخيارات بوضوح. اجعل اللطف أساس تعاملك.",
+          "en": "Calmness helps you see your options clearly. Let kindness guide your actions."
+        },
+        {
+          "ar": "الهدوء يساعدك على رؤية الخيارات بوضوح. ابدأ بالمهمة الأهم.",
+          "en": "Calmness helps you see your options clearly. Start with the most important task."
+        },
+        {
+          "ar": "الهدوء يساعدك على رؤية الخيارات بوضوح. راجع ما أنجزته بهدوء.",
+          "en": "Calmness helps you see your options clearly. Review your progress calmly."
+        }
+      ],
+      "day": 3,
+      "words": {
+        "title": "تحدي الكلمات رقم 3",
+        "shared_letter": "ت",
+        "across": {
+          "clue": "سجل أحداث الماضي",
+          "answer": "تاريخ"
+        },
+        "down": {
+          "clue": "ما يوضع فوق الرأس رمزاً للملك",
+          "answer": "تاج"
+        },
+        "instruction": "حل الكلمتين؛ تشتركان في الحرف الأول داخل المربع المشترك."
+      },
+      "differences": {
+        "title": "تحدي الفروقات رقم 3",
+        "image_original": "/assets/five-differences/day_03/original.jpg",
+        "image_differences": "/assets/five-differences/day_03/differences.jpg",
+        "find_count": 5,
+        "note": "قارن الصورتين واكتشف الفروقات الخمسة."
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "horoscope": [
+        {
+          "ar": "اجعل الصبر رفيقك عند مواجهة التفاصيل. رتّب وقتك قبل الانشغال.",
+          "en": "Let patience guide you through the details. Plan your time before getting busy."
+        },
+        {
+          "ar": "اجعل الصبر رفيقك عند مواجهة التفاصيل. امنح نفسك استراحة قصيرة.",
+          "en": "Let patience guide you through the details. Take a short restorative break."
+        },
+        {
+          "ar": "اجعل الصبر رفيقك عند مواجهة التفاصيل. دوّن فكرة تستحق التجربة.",
+          "en": "Let patience guide you through the details. Write down an idea worth trying."
+        },
+        {
+          "ar": "اجعل الصبر رفيقك عند مواجهة التفاصيل. اطلب المعلومة من مصدر موثوق.",
+          "en": "Let patience guide you through the details. Seek information from a reliable source."
+        },
+        {
+          "ar": "اجعل الصبر رفيقك عند مواجهة التفاصيل. تجنّب التسرع في الحكم.",
+          "en": "Let patience guide you through the details. Avoid rushing to judgment."
+        },
+        {
+          "ar": "اجعل الصبر رفيقك عند مواجهة التفاصيل. شارك فكرة نافعة.",
+          "en": "Let patience guide you through the details. Share a useful idea."
+        },
+        {
+          "ar": "اجعل الصبر رفيقك عند مواجهة التفاصيل. احتفل بتقدمك مهما كان بسيطاً.",
+          "en": "Let patience guide you through the details. Appreciate even small progress."
+        },
+        {
+          "ar": "اجعل الصبر رفيقك عند مواجهة التفاصيل. استمع قبل أن تجيب.",
+          "en": "Let patience guide you through the details. Listen before responding."
+        },
+        {
+          "ar": "اجعل الصبر رفيقك عند مواجهة التفاصيل. اجعل اللطف أساس تعاملك.",
+          "en": "Let patience guide you through the details. Let kindness guide your actions."
+        },
+        {
+          "ar": "اجعل الصبر رفيقك عند مواجهة التفاصيل. ابدأ بالمهمة الأهم.",
+          "en": "Let patience guide you through the details. Start with the most important task."
+        },
+        {
+          "ar": "اجعل الصبر رفيقك عند مواجهة التفاصيل. راجع ما أنجزته بهدوء.",
+          "en": "Let patience guide you through the details. Review your progress calmly."
+        },
+        {
+          "ar": "اجعل الصبر رفيقك عند مواجهة التفاصيل. ضع هدفاً واضحاً لخطوتك التالية.",
+          "en": "Let patience guide you through the details. Set a clear next step."
+        }
+      ],
+      "day": 4,
+      "words": {
+        "title": "تحدي الكلمات رقم 4",
+        "shared_letter": "ث",
+        "across": {
+          "clue": "لباس يلبس",
+          "answer": "ثوب"
+        },
+        "down": {
+          "clue": "نتاج الشجر",
+          "answer": "ثمر"
+        },
+        "instruction": "حل الكلمتين؛ تشتركان في الحرف الأول داخل المربع المشترك."
+      },
+      "differences": {
+        "title": "تحدي الفروقات رقم 4",
+        "image_original": "/assets/five-differences/day_04/original.jpg",
+        "image_differences": "/assets/five-differences/day_04/differences.jpg",
+        "find_count": 5,
+        "note": "قارن الصورتين واكتشف الفروقات الخمسة."
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "horoscope": [
+        {
+          "ar": "قدّر خطواتك الصغيرة فهي تصنع تقدماً حقيقياً. امنح نفسك استراحة قصيرة.",
+          "en": "Value small steps; they create real progress. Take a short restorative break."
+        },
+        {
+          "ar": "قدّر خطواتك الصغيرة فهي تصنع تقدماً حقيقياً. دوّن فكرة تستحق التجربة.",
+          "en": "Value small steps; they create real progress. Write down an idea worth trying."
+        },
+        {
+          "ar": "قدّر خطواتك الصغيرة فهي تصنع تقدماً حقيقياً. اطلب المعلومة من مصدر موثوق.",
+          "en": "Value small steps; they create real progress. Seek information from a reliable source."
+        },
+        {
+          "ar": "قدّر خطواتك الصغيرة فهي تصنع تقدماً حقيقياً. تجنّب التسرع في الحكم.",
+          "en": "Value small steps; they create real progress. Avoid rushing to judgment."
+        },
+        {
+          "ar": "قدّر خطواتك الصغيرة فهي تصنع تقدماً حقيقياً. شارك فكرة نافعة.",
+          "en": "Value small steps; they create real progress. Share a useful idea."
+        },
+        {
+          "ar": "قدّر خطواتك الصغيرة فهي تصنع تقدماً حقيقياً. احتفل بتقدمك مهما كان بسيطاً.",
+          "en": "Value small steps; they create real progress. Appreciate even small progress."
+        },
+        {
+          "ar": "قدّر خطواتك الصغيرة فهي تصنع تقدماً حقيقياً. استمع قبل أن تجيب.",
+          "en": "Value small steps; they create real progress. Listen before responding."
+        },
+        {
+          "ar": "قدّر خطواتك الصغيرة فهي تصنع تقدماً حقيقياً. اجعل اللطف أساس تعاملك.",
+          "en": "Value small steps; they create real progress. Let kindness guide your actions."
+        },
+        {
+          "ar": "قدّر خطواتك الصغيرة فهي تصنع تقدماً حقيقياً. ابدأ بالمهمة الأهم.",
+          "en": "Value small steps; they create real progress. Start with the most important task."
+        },
+        {
+          "ar": "قدّر خطواتك الصغيرة فهي تصنع تقدماً حقيقياً. راجع ما أنجزته بهدوء.",
+          "en": "Value small steps; they create real progress. Review your progress calmly."
+        },
+        {
+          "ar": "قدّر خطواتك الصغيرة فهي تصنع تقدماً حقيقياً. ضع هدفاً واضحاً لخطوتك التالية.",
+          "en": "Value small steps; they create real progress. Set a clear next step."
+        },
+        {
+          "ar": "قدّر خطواتك الصغيرة فهي تصنع تقدماً حقيقياً. رتّب وقتك قبل الانشغال.",
+          "en": "Value small steps; they create real progress. Plan your time before getting busy."
+        }
+      ],
+      "day": 5,
+      "words": {
+        "title": "تحدي الكلمات رقم 5",
+        "shared_letter": "ج",
+        "across": {
+          "clue": "مرتفع طبيعي كبير",
+          "answer": "جبل"
+        },
+        "down": {
+          "clue": "منشأة للعبور فوق نهر أو طريق",
+          "answer": "جسر"
+        },
+        "instruction": "حل الكلمتين؛ تشتركان في الحرف الأول داخل المربع المشترك."
+      },
+      "differences": {
+        "title": "تحدي الفروقات رقم 5",
+        "image_original": "/assets/five-differences/day_05/original.jpg",
+        "image_differences": "/assets/five-differences/day_05/differences.jpg",
+        "find_count": 5,
+        "note": "قارن الصورتين واكتشف الفروقات الخمسة."
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "horoscope": [
+        {
+          "ar": "وازن بين واجباتك ووقت الراحة. دوّن فكرة تستحق التجربة.",
+          "en": "Balance your responsibilities with time to rest. Write down an idea worth trying."
+        },
+        {
+          "ar": "وازن بين واجباتك ووقت الراحة. اطلب المعلومة من مصدر موثوق.",
+          "en": "Balance your responsibilities with time to rest. Seek information from a reliable source."
+        },
+        {
+          "ar": "وازن بين واجباتك ووقت الراحة. تجنّب التسرع في الحكم.",
+          "en": "Balance your responsibilities with time to rest. Avoid rushing to judgment."
+        },
+        {
+          "ar": "وازن بين واجباتك ووقت الراحة. شارك فكرة نافعة.",
+          "en": "Balance your responsibilities with time to rest. Share a useful idea."
+        },
+        {
+          "ar": "وازن بين واجباتك ووقت الراحة. احتفل بتقدمك مهما كان بسيطاً.",
+          "en": "Balance your responsibilities with time to rest. Appreciate even small progress."
+        },
+        {
+          "ar": "وازن بين واجباتك ووقت الراحة. استمع قبل أن تجيب.",
+          "en": "Balance your responsibilities with time to rest. Listen before responding."
+        },
+        {
+          "ar": "وازن بين واجباتك ووقت الراحة. اجعل اللطف أساس تعاملك.",
+          "en": "Balance your responsibilities with time to rest. Let kindness guide your actions."
+        },
+        {
+          "ar": "وازن بين واجباتك ووقت الراحة. ابدأ بالمهمة الأهم.",
+          "en": "Balance your responsibilities with time to rest. Start with the most important task."
+        },
+        {
+          "ar": "وازن بين واجباتك ووقت الراحة. راجع ما أنجزته بهدوء.",
+          "en": "Balance your responsibilities with time to rest. Review your progress calmly."
+        },
+        {
+          "ar": "وازن بين واجباتك ووقت الراحة. ضع هدفاً واضحاً لخطوتك التالية.",
+          "en": "Balance your responsibilities with time to rest. Set a clear next step."
+        },
+        {
+          "ar": "وازن بين واجباتك ووقت الراحة. رتّب وقتك قبل الانشغال.",
+          "en": "Balance your responsibilities with time to rest. Plan your time before getting busy."
+        },
+        {
+          "ar": "وازن بين واجباتك ووقت الراحة. امنح نفسك استراحة قصيرة.",
+          "en": "Balance your responsibilities with time to rest. Take a short restorative break."
+        }
+      ],
+      "day": 6,
+      "words": {
+        "title": "تحدي الكلمات رقم 6",
+        "shared_letter": "ح",
+        "across": {
+          "clue": "مكان تكثر فيه النباتات",
+          "answer": "حديقة"
+        },
+        "down": {
+          "clue": "قول موجز يحمل معنى نافعاً",
+          "answer": "حكمة"
+        },
+        "instruction": "حل الكلمتين؛ تشتركان في الحرف الأول داخل المربع المشترك."
+      },
+      "differences": {
+        "title": "تحدي الفروقات رقم 6",
+        "image_original": "/assets/five-differences/day_06/original.jpg",
+        "image_differences": "/assets/five-differences/day_06/differences.jpg",
+        "find_count": 5,
+        "note": "قارن الصورتين واكتشف الفروقات الخمسة."
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "horoscope": [
+        {
+          "ar": "اختر كلماتك بلطف ووضوح. اطلب المعلومة من مصدر موثوق.",
+          "en": "Choose your words with kindness and clarity. Seek information from a reliable source."
+        },
+        {
+          "ar": "اختر كلماتك بلطف ووضوح. تجنّب التسرع في الحكم.",
+          "en": "Choose your words with kindness and clarity. Avoid rushing to judgment."
+        },
+        {
+          "ar": "اختر كلماتك بلطف ووضوح. شارك فكرة نافعة.",
+          "en": "Choose your words with kindness and clarity. Share a useful idea."
+        },
+        {
+          "ar": "اختر كلماتك بلطف ووضوح. احتفل بتقدمك مهما كان بسيطاً.",
+          "en": "Choose your words with kindness and clarity. Appreciate even small progress."
+        },
+        {
+          "ar": "اختر كلماتك بلطف ووضوح. استمع قبل أن تجيب.",
+          "en": "Choose your words with kindness and clarity. Listen before responding."
+        },
+        {
+          "ar": "اختر كلماتك بلطف ووضوح. اجعل اللطف أساس تعاملك.",
+          "en": "Choose your words with kindness and clarity. Let kindness guide your actions."
+        },
+        {
+          "ar": "اختر كلماتك بلطف ووضوح. ابدأ بالمهمة الأهم.",
+          "en": "Choose your words with kindness and clarity. Start with the most important task."
+        },
+        {
+          "ar": "اختر كلماتك بلطف ووضوح. راجع ما أنجزته بهدوء.",
+          "en": "Choose your words with kindness and clarity. Review your progress calmly."
+        },
+        {
+          "ar": "اختر كلماتك بلطف ووضوح. ضع هدفاً واضحاً لخطوتك التالية.",
+          "en": "Choose your words with kindness and clarity. Set a clear next step."
+        },
+        {
+          "ar": "اختر كلماتك بلطف ووضوح. رتّب وقتك قبل الانشغال.",
+          "en": "Choose your words with kindness and clarity. Plan your time before getting busy."
+        },
+        {
+          "ar": "اختر كلماتك بلطف ووضوح. امنح نفسك استراحة قصيرة.",
+          "en": "Choose your words with kindness and clarity. Take a short restorative break."
+        },
+        {
+          "ar": "اختر كلماتك بلطف ووضوح. دوّن فكرة تستحق التجربة.",
+          "en": "Choose your words with kindness and clarity. Write down an idea worth trying."
+        }
+      ],
+      "day": 7,
+      "words": {
+        "title": "تحدي الكلمات رقم 7",
+        "shared_letter": "خ",
+        "across": {
+          "clue": "رسم يوضح الأماكن",
+          "answer": "خريطة"
+        },
+        "down": {
+          "clue": "غذاء يصنع من الدقيق",
+          "answer": "خبز"
+        },
+        "instruction": "حل الكلمتين؛ تشتركان في الحرف الأول داخل المربع المشترك."
+      },
+      "differences": {
+        "title": "تحدي الفروقات رقم 7",
+        "image_original": "/assets/five-differences/day_07/original.jpg",
+        "image_differences": "/assets/five-differences/day_07/differences.jpg",
+        "find_count": 5,
+        "note": "قارن الصورتين واكتشف الفروقات الخمسة."
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "horoscope": [
+        {
+          "ar": "اسأل وتعلّم قبل أن تحكم. تجنّب التسرع في الحكم.",
+          "en": "Ask and learn before making a judgment. Avoid rushing to judgment."
+        },
+        {
+          "ar": "اسأل وتعلّم قبل أن تحكم. شارك فكرة نافعة.",
+          "en": "Ask and learn before making a judgment. Share a useful idea."
+        },
+        {
+          "ar": "اسأل وتعلّم قبل أن تحكم. احتفل بتقدمك مهما كان بسيطاً.",
+          "en": "Ask and learn before making a judgment. Appreciate even small progress."
+        },
+        {
+          "ar": "اسأل وتعلّم قبل أن تحكم. استمع قبل أن تجيب.",
+          "en": "Ask and learn before making a judgment. Listen before responding."
+        },
+        {
+          "ar": "اسأل وتعلّم قبل أن تحكم. اجعل اللطف أساس تعاملك.",
+          "en": "Ask and learn before making a judgment. Let kindness guide your actions."
+        },
+        {
+          "ar": "اسأل وتعلّم قبل أن تحكم. ابدأ بالمهمة الأهم.",
+          "en": "Ask and learn before making a judgment. Start with the most important task."
+        },
+        {
+          "ar": "اسأل وتعلّم قبل أن تحكم. راجع ما أنجزته بهدوء.",
+          "en": "Ask and learn before making a judgment. Review your progress calmly."
+        },
+        {
+          "ar": "اسأل وتعلّم قبل أن تحكم. ضع هدفاً واضحاً لخطوتك التالية.",
+          "en": "Ask and learn before making a judgment. Set a clear next step."
+        },
+        {
+          "ar": "اسأل وتعلّم قبل أن تحكم. رتّب وقتك قبل الانشغال.",
+          "en": "Ask and learn before making a judgment. Plan your time before getting busy."
+        },
+        {
+          "ar": "اسأل وتعلّم قبل أن تحكم. امنح نفسك استراحة قصيرة.",
+          "en": "Ask and learn before making a judgment. Take a short restorative break."
+        },
+        {
+          "ar": "اسأل وتعلّم قبل أن تحكم. دوّن فكرة تستحق التجربة.",
+          "en": "Ask and learn before making a judgment. Write down an idea worth trying."
+        },
+        {
+          "ar": "اسأل وتعلّم قبل أن تحكم. اطلب المعلومة من مصدر موثوق.",
+          "en": "Ask and learn before making a judgment. Seek information from a reliable source."
+        }
+      ],
+      "day": 8,
+      "words": {
+        "title": "تحدي الكلمات رقم 8",
+        "shared_letter": "د",
+        "across": {
+          "clue": "أوراق مجلدة للكتابة",
+          "answer": "دفتر"
+        },
+        "down": {
+          "clue": "طريق أو مسلك",
+          "answer": "درب"
+        },
+        "instruction": "حل الكلمتين؛ تشتركان في الحرف الأول داخل المربع المشترك."
+      },
+      "differences": {
+        "title": "تحدي الفروقات رقم 8",
+        "image_original": "/assets/five-differences/day_08/original.jpg",
+        "image_differences": "/assets/five-differences/day_08/differences.jpg",
+        "find_count": 5,
+        "note": "قارن الصورتين واكتشف الفروقات الخمسة."
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "horoscope": [
+        {
+          "ar": "أنصت جيداً؛ فالفهم يبدأ بالاستماع. شارك فكرة نافعة.",
+          "en": "Listen carefully; understanding begins with listening. Share a useful idea."
+        },
+        {
+          "ar": "أنصت جيداً؛ فالفهم يبدأ بالاستماع. احتفل بتقدمك مهما كان بسيطاً.",
+          "en": "Listen carefully; understanding begins with listening. Appreciate even small progress."
+        },
+        {
+          "ar": "أنصت جيداً؛ فالفهم يبدأ بالاستماع. استمع قبل أن تجيب.",
+          "en": "Listen carefully; understanding begins with listening. Listen before responding."
+        },
+        {
+          "ar": "أنصت جيداً؛ فالفهم يبدأ بالاستماع. اجعل اللطف أساس تعاملك.",
+          "en": "Listen carefully; understanding begins with listening. Let kindness guide your actions."
+        },
+        {
+          "ar": "أنصت جيداً؛ فالفهم يبدأ بالاستماع. ابدأ بالمهمة الأهم.",
+          "en": "Listen carefully; understanding begins with listening. Start with the most important task."
+        },
+        {
+          "ar": "أنصت جيداً؛ فالفهم يبدأ بالاستماع. راجع ما أنجزته بهدوء.",
+          "en": "Listen carefully; understanding begins with listening. Review your progress calmly."
+        },
+        {
+          "ar": "أنصت جيداً؛ فالفهم يبدأ بالاستماع. ضع هدفاً واضحاً لخطوتك التالية.",
+          "en": "Listen carefully; understanding begins with listening. Set a clear next step."
+        },
+        {
+          "ar": "أنصت جيداً؛ فالفهم يبدأ بالاستماع. رتّب وقتك قبل الانشغال.",
+          "en": "Listen carefully; understanding begins with listening. Plan your time before getting busy."
+        },
+        {
+          "ar": "أنصت جيداً؛ فالفهم يبدأ بالاستماع. امنح نفسك استراحة قصيرة.",
+          "en": "Listen carefully; understanding begins with listening. Take a short restorative break."
+        },
+        {
+          "ar": "أنصت جيداً؛ فالفهم يبدأ بالاستماع. دوّن فكرة تستحق التجربة.",
+          "en": "Listen carefully; understanding begins with listening. Write down an idea worth trying."
+        },
+        {
+          "ar": "أنصت جيداً؛ فالفهم يبدأ بالاستماع. اطلب المعلومة من مصدر موثوق.",
+          "en": "Listen carefully; understanding begins with listening. Seek information from a reliable source."
+        },
+        {
+          "ar": "أنصت جيداً؛ فالفهم يبدأ بالاستماع. تجنّب التسرع في الحكم.",
+          "en": "Listen carefully; understanding begins with listening. Avoid rushing to judgment."
+        }
+      ],
+      "day": 9,
+      "words": {
+        "title": "تحدي الكلمات رقم 9",
+        "shared_letter": "ذ",
+        "across": {
+          "clue": "معدن نفيس أصفر",
+          "answer": "ذهب"
+        },
+        "down": {
+          "clue": "حيوان بري من فصيلة الكلبيات",
+          "answer": "ذئب"
+        },
+        "instruction": "حل الكلمتين؛ تشتركان في الحرف الأول داخل المربع المشترك."
+      },
+      "differences": {
+        "title": "تحدي الفروقات رقم 9",
+        "image_original": "/assets/five-differences/day_09/original.jpg",
+        "image_differences": "/assets/five-differences/day_09/differences.jpg",
+        "find_count": 5,
+        "note": "قارن الصورتين واكتشف الفروقات الخمسة."
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "horoscope": [
+        {
+          "ar": "لا تؤجل خطوة نافعة تستطيع البدء بها. احتفل بتقدمك مهما كان بسيطاً.",
+          "en": "Do not postpone a useful step you can take now. Appreciate even small progress."
+        },
+        {
+          "ar": "لا تؤجل خطوة نافعة تستطيع البدء بها. استمع قبل أن تجيب.",
+          "en": "Do not postpone a useful step you can take now. Listen before responding."
+        },
+        {
+          "ar": "لا تؤجل خطوة نافعة تستطيع البدء بها. اجعل اللطف أساس تعاملك.",
+          "en": "Do not postpone a useful step you can take now. Let kindness guide your actions."
+        },
+        {
+          "ar": "لا تؤجل خطوة نافعة تستطيع البدء بها. ابدأ بالمهمة الأهم.",
+          "en": "Do not postpone a useful step you can take now. Start with the most important task."
+        },
+        {
+          "ar": "لا تؤجل خطوة نافعة تستطيع البدء بها. راجع ما أنجزته بهدوء.",
+          "en": "Do not postpone a useful step you can take now. Review your progress calmly."
+        },
+        {
+          "ar": "لا تؤجل خطوة نافعة تستطيع البدء بها. ضع هدفاً واضحاً لخطوتك التالية.",
+          "en": "Do not postpone a useful step you can take now. Set a clear next step."
+        },
+        {
+          "ar": "لا تؤجل خطوة نافعة تستطيع البدء بها. رتّب وقتك قبل الانشغال.",
+          "en": "Do not postpone a useful step you can take now. Plan your time before getting busy."
+        },
+        {
+          "ar": "لا تؤجل خطوة نافعة تستطيع البدء بها. امنح نفسك استراحة قصيرة.",
+          "en": "Do not postpone a useful step you can take now. Take a short restorative break."
+        },
+        {
+          "ar": "لا تؤجل خطوة نافعة تستطيع البدء بها. دوّن فكرة تستحق التجربة.",
+          "en": "Do not postpone a useful step you can take now. Write down an idea worth trying."
+        },
+        {
+          "ar": "لا تؤجل خطوة نافعة تستطيع البدء بها. اطلب المعلومة من مصدر موثوق.",
+          "en": "Do not postpone a useful step you can take now. Seek information from a reliable source."
+        },
+        {
+          "ar": "لا تؤجل خطوة نافعة تستطيع البدء بها. تجنّب التسرع في الحكم.",
+          "en": "Do not postpone a useful step you can take now. Avoid rushing to judgment."
+        },
+        {
+          "ar": "لا تؤجل خطوة نافعة تستطيع البدء بها. شارك فكرة نافعة.",
+          "en": "Do not postpone a useful step you can take now. Share a useful idea."
+        }
+      ],
+      "day": 10,
+      "words": {
+        "title": "تحدي الكلمات رقم 10",
+        "shared_letter": "ر",
+        "across": {
+          "clue": "فصل تتفتح فيه الأزهار",
+          "answer": "ربيع"
+        },
+        "down": {
+          "clue": "غطاء جسم الطائر",
+          "answer": "ريشة"
+        },
+        "instruction": "حل الكلمتين؛ تشتركان في الحرف الأول داخل المربع المشترك."
+      },
+      "differences": {
+        "title": "تحدي الفروقات رقم 10",
+        "image_original": "/assets/five-differences/day_10/original.jpg",
+        "image_differences": "/assets/five-differences/day_10/differences.jpg",
+        "find_count": 5,
+        "note": "قارن الصورتين واكتشف الفروقات الخمسة."
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "horoscope": [
+        {
+          "ar": "امنح وقتك لما يستحق اهتمامك. استمع قبل أن تجيب.",
+          "en": "Give your time to what deserves your attention. Listen before responding."
+        },
+        {
+          "ar": "امنح وقتك لما يستحق اهتمامك. اجعل اللطف أساس تعاملك.",
+          "en": "Give your time to what deserves your attention. Let kindness guide your actions."
+        },
+        {
+          "ar": "امنح وقتك لما يستحق اهتمامك. ابدأ بالمهمة الأهم.",
+          "en": "Give your time to what deserves your attention. Start with the most important task."
+        },
+        {
+          "ar": "امنح وقتك لما يستحق اهتمامك. راجع ما أنجزته بهدوء.",
+          "en": "Give your time to what deserves your attention. Review your progress calmly."
+        },
+        {
+          "ar": "امنح وقتك لما يستحق اهتمامك. ضع هدفاً واضحاً لخطوتك التالية.",
+          "en": "Give your time to what deserves your attention. Set a clear next step."
+        },
+        {
+          "ar": "امنح وقتك لما يستحق اهتمامك. رتّب وقتك قبل الانشغال.",
+          "en": "Give your time to what deserves your attention. Plan your time before getting busy."
+        },
+        {
+          "ar": "امنح وقتك لما يستحق اهتمامك. امنح نفسك استراحة قصيرة.",
+          "en": "Give your time to what deserves your attention. Take a short restorative break."
+        },
+        {
+          "ar": "امنح وقتك لما يستحق اهتمامك. دوّن فكرة تستحق التجربة.",
+          "en": "Give your time to what deserves your attention. Write down an idea worth trying."
+        },
+        {
+          "ar": "امنح وقتك لما يستحق اهتمامك. اطلب المعلومة من مصدر موثوق.",
+          "en": "Give your time to what deserves your attention. Seek information from a reliable source."
+        },
+        {
+          "ar": "امنح وقتك لما يستحق اهتمامك. تجنّب التسرع في الحكم.",
+          "en": "Give your time to what deserves your attention. Avoid rushing to judgment."
+        },
+        {
+          "ar": "امنح وقتك لما يستحق اهتمامك. شارك فكرة نافعة.",
+          "en": "Give your time to what deserves your attention. Share a useful idea."
+        },
+        {
+          "ar": "امنح وقتك لما يستحق اهتمامك. احتفل بتقدمك مهما كان بسيطاً.",
+          "en": "Give your time to what deserves your attention. Appreciate even small progress."
+        }
+      ],
+      "day": 11,
+      "words": {
+        "title": "تحدي الكلمات رقم 11",
+        "shared_letter": "ز",
+        "across": {
+          "clue": "جزء جميل من النبات",
+          "answer": "زهرة"
+        },
+        "down": {
+          "clue": "امتداد الأحداث وتعاقبها",
+          "answer": "زمن"
+        },
+        "instruction": "حل الكلمتين؛ تشتركان في الحرف الأول داخل المربع المشترك."
+      },
+      "differences": {
+        "title": "تحدي الفروقات رقم 11",
+        "image_original": "/assets/five-differences/day_11/original.jpg",
+        "image_differences": "/assets/five-differences/day_11/differences.jpg",
+        "find_count": 5,
+        "note": "قارن الصورتين واكتشف الفروقات الخمسة."
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "horoscope": [
+        {
+          "ar": "راجع خطتك وعدّلها دون قسوة على نفسك. اجعل اللطف أساس تعاملك.",
+          "en": "Review your plan and adjust it without being hard on yourself. Let kindness guide your actions."
+        },
+        {
+          "ar": "راجع خطتك وعدّلها دون قسوة على نفسك. ابدأ بالمهمة الأهم.",
+          "en": "Review your plan and adjust it without being hard on yourself. Start with the most important task."
+        },
+        {
+          "ar": "راجع خطتك وعدّلها دون قسوة على نفسك. راجع ما أنجزته بهدوء.",
+          "en": "Review your plan and adjust it without being hard on yourself. Review your progress calmly."
+        },
+        {
+          "ar": "راجع خطتك وعدّلها دون قسوة على نفسك. ضع هدفاً واضحاً لخطوتك التالية.",
+          "en": "Review your plan and adjust it without being hard on yourself. Set a clear next step."
+        },
+        {
+          "ar": "راجع خطتك وعدّلها دون قسوة على نفسك. رتّب وقتك قبل الانشغال.",
+          "en": "Review your plan and adjust it without being hard on yourself. Plan your time before getting busy."
+        },
+        {
+          "ar": "راجع خطتك وعدّلها دون قسوة على نفسك. امنح نفسك استراحة قصيرة.",
+          "en": "Review your plan and adjust it without being hard on yourself. Take a short restorative break."
+        },
+        {
+          "ar": "راجع خطتك وعدّلها دون قسوة على نفسك. دوّن فكرة تستحق التجربة.",
+          "en": "Review your plan and adjust it without being hard on yourself. Write down an idea worth trying."
+        },
+        {
+          "ar": "راجع خطتك وعدّلها دون قسوة على نفسك. اطلب المعلومة من مصدر موثوق.",
+          "en": "Review your plan and adjust it without being hard on yourself. Seek information from a reliable source."
+        },
+        {
+          "ar": "راجع خطتك وعدّلها دون قسوة على نفسك. تجنّب التسرع في الحكم.",
+          "en": "Review your plan and adjust it without being hard on yourself. Avoid rushing to judgment."
+        },
+        {
+          "ar": "راجع خطتك وعدّلها دون قسوة على نفسك. شارك فكرة نافعة.",
+          "en": "Review your plan and adjust it without being hard on yourself. Share a useful idea."
+        },
+        {
+          "ar": "راجع خطتك وعدّلها دون قسوة على نفسك. احتفل بتقدمك مهما كان بسيطاً.",
+          "en": "Review your plan and adjust it without being hard on yourself. Appreciate even small progress."
+        },
+        {
+          "ar": "راجع خطتك وعدّلها دون قسوة على نفسك. استمع قبل أن تجيب.",
+          "en": "Review your plan and adjust it without being hard on yourself. Listen before responding."
+        }
+      ],
+      "day": 12,
+      "words": {
+        "title": "تحدي الكلمات رقم 12",
+        "shared_letter": "س",
+        "across": {
+          "clue": "ما نراه فوقنا نهاراً وليلاً",
+          "answer": "سماء"
+        },
+        "down": {
+          "clue": "وسيلة نقل تسير في البحر",
+          "answer": "سفينة"
+        },
+        "instruction": "حل الكلمتين؛ تشتركان في الحرف الأول داخل المربع المشترك."
+      },
+      "differences": {
+        "title": "تحدي الفروقات رقم 12",
+        "image_original": "/assets/five-differences/day_12/original.jpg",
+        "image_differences": "/assets/five-differences/day_12/differences.jpg",
+        "find_count": 5,
+        "note": "قارن الصورتين واكتشف الفروقات الخمسة."
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "horoscope": [
+        {
+          "ar": "التعاون يجعل الأعمال الصعبة أيسر. ابدأ بالمهمة الأهم.",
+          "en": "Cooperation makes difficult tasks easier. Start with the most important task."
+        },
+        {
+          "ar": "التعاون يجعل الأعمال الصعبة أيسر. راجع ما أنجزته بهدوء.",
+          "en": "Cooperation makes difficult tasks easier. Review your progress calmly."
+        },
+        {
+          "ar": "التعاون يجعل الأعمال الصعبة أيسر. ضع هدفاً واضحاً لخطوتك التالية.",
+          "en": "Cooperation makes difficult tasks easier. Set a clear next step."
+        },
+        {
+          "ar": "التعاون يجعل الأعمال الصعبة أيسر. رتّب وقتك قبل الانشغال.",
+          "en": "Cooperation makes difficult tasks easier. Plan your time before getting busy."
+        },
+        {
+          "ar": "التعاون يجعل الأعمال الصعبة أيسر. امنح نفسك استراحة قصيرة.",
+          "en": "Cooperation makes difficult tasks easier. Take a short restorative break."
+        },
+        {
+          "ar": "التعاون يجعل الأعمال الصعبة أيسر. دوّن فكرة تستحق التجربة.",
+          "en": "Cooperation makes difficult tasks easier. Write down an idea worth trying."
+        },
+        {
+          "ar": "التعاون يجعل الأعمال الصعبة أيسر. اطلب المعلومة من مصدر موثوق.",
+          "en": "Cooperation makes difficult tasks easier. Seek information from a reliable source."
+        },
+        {
+          "ar": "التعاون يجعل الأعمال الصعبة أيسر. تجنّب التسرع في الحكم.",
+          "en": "Cooperation makes difficult tasks easier. Avoid rushing to judgment."
+        },
+        {
+          "ar": "التعاون يجعل الأعمال الصعبة أيسر. شارك فكرة نافعة.",
+          "en": "Cooperation makes difficult tasks easier. Share a useful idea."
+        },
+        {
+          "ar": "التعاون يجعل الأعمال الصعبة أيسر. احتفل بتقدمك مهما كان بسيطاً.",
+          "en": "Cooperation makes difficult tasks easier. Appreciate even small progress."
+        },
+        {
+          "ar": "التعاون يجعل الأعمال الصعبة أيسر. استمع قبل أن تجيب.",
+          "en": "Cooperation makes difficult tasks easier. Listen before responding."
+        },
+        {
+          "ar": "التعاون يجعل الأعمال الصعبة أيسر. اجعل اللطف أساس تعاملك.",
+          "en": "Cooperation makes difficult tasks easier. Let kindness guide your actions."
+        }
+      ],
+      "day": 13,
+      "words": {
+        "title": "تحدي الكلمات رقم 13",
+        "shared_letter": "ش",
+        "across": {
+          "clue": "نجم يمد الأرض بالضوء",
+          "answer": "شمس"
+        },
+        "down": {
+          "clue": "نبات له جذع وفروع",
+          "answer": "شجرة"
+        },
+        "instruction": "حل الكلمتين؛ تشتركان في الحرف الأول داخل المربع المشترك."
+      },
+      "differences": {
+        "title": "تحدي الفروقات رقم 13",
+        "image_original": "/assets/five-differences/day_13/original.jpg",
+        "image_differences": "/assets/five-differences/day_13/differences.jpg",
+        "find_count": 5,
+        "note": "قارن الصورتين واكتشف الفروقات الخمسة."
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "horoscope": [
+        {
+          "ar": "استفد من خبرتك وشاركها مع غيرك. راجع ما أنجزته بهدوء.",
+          "en": "Use your experience and share it with others. Review your progress calmly."
+        },
+        {
+          "ar": "استفد من خبرتك وشاركها مع غيرك. ضع هدفاً واضحاً لخطوتك التالية.",
+          "en": "Use your experience and share it with others. Set a clear next step."
+        },
+        {
+          "ar": "استفد من خبرتك وشاركها مع غيرك. رتّب وقتك قبل الانشغال.",
+          "en": "Use your experience and share it with others. Plan your time before getting busy."
+        },
+        {
+          "ar": "استفد من خبرتك وشاركها مع غيرك. امنح نفسك استراحة قصيرة.",
+          "en": "Use your experience and share it with others. Take a short restorative break."
+        },
+        {
+          "ar": "استفد من خبرتك وشاركها مع غيرك. دوّن فكرة تستحق التجربة.",
+          "en": "Use your experience and share it with others. Write down an idea worth trying."
+        },
+        {
+          "ar": "استفد من خبرتك وشاركها مع غيرك. اطلب المعلومة من مصدر موثوق.",
+          "en": "Use your experience and share it with others. Seek information from a reliable source."
+        },
+        {
+          "ar": "استفد من خبرتك وشاركها مع غيرك. تجنّب التسرع في الحكم.",
+          "en": "Use your experience and share it with others. Avoid rushing to judgment."
+        },
+        {
+          "ar": "استفد من خبرتك وشاركها مع غيرك. شارك فكرة نافعة.",
+          "en": "Use your experience and share it with others. Share a useful idea."
+        },
+        {
+          "ar": "استفد من خبرتك وشاركها مع غيرك. احتفل بتقدمك مهما كان بسيطاً.",
+          "en": "Use your experience and share it with others. Appreciate even small progress."
+        },
+        {
+          "ar": "استفد من خبرتك وشاركها مع غيرك. استمع قبل أن تجيب.",
+          "en": "Use your experience and share it with others. Listen before responding."
+        },
+        {
+          "ar": "استفد من خبرتك وشاركها مع غيرك. اجعل اللطف أساس تعاملك.",
+          "en": "Use your experience and share it with others. Let kindness guide your actions."
+        },
+        {
+          "ar": "استفد من خبرتك وشاركها مع غيرك. ابدأ بالمهمة الأهم.",
+          "en": "Use your experience and share it with others. Start with the most important task."
+        }
+      ],
+      "day": 14,
+      "words": {
+        "title": "تحدي الكلمات رقم 14",
+        "shared_letter": "ص",
+        "across": {
+          "clue": "طائر جارح سريع",
+          "answer": "صقر"
+        },
+        "down": {
+          "clue": "وعاء لحفظ الأشياء",
+          "answer": "صندوق"
+        },
+        "instruction": "حل الكلمتين؛ تشتركان في الحرف الأول داخل المربع المشترك."
+      },
+      "differences": {
+        "title": "تحدي الفروقات رقم 14",
+        "image_original": "/assets/five-differences/day_14/original.jpg",
+        "image_differences": "/assets/five-differences/day_14/differences.jpg",
+        "find_count": 5,
+        "note": "قارن الصورتين واكتشف الفروقات الخمسة."
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "horoscope": [
+        {
+          "ar": "كن مرناً عندما تتغير الظروف. ضع هدفاً واضحاً لخطوتك التالية.",
+          "en": "Stay flexible when circumstances change. Set a clear next step."
+        },
+        {
+          "ar": "كن مرناً عندما تتغير الظروف. رتّب وقتك قبل الانشغال.",
+          "en": "Stay flexible when circumstances change. Plan your time before getting busy."
+        },
+        {
+          "ar": "كن مرناً عندما تتغير الظروف. امنح نفسك استراحة قصيرة.",
+          "en": "Stay flexible when circumstances change. Take a short restorative break."
+        },
+        {
+          "ar": "كن مرناً عندما تتغير الظروف. دوّن فكرة تستحق التجربة.",
+          "en": "Stay flexible when circumstances change. Write down an idea worth trying."
+        },
+        {
+          "ar": "كن مرناً عندما تتغير الظروف. اطلب المعلومة من مصدر موثوق.",
+          "en": "Stay flexible when circumstances change. Seek information from a reliable source."
+        },
+        {
+          "ar": "كن مرناً عندما تتغير الظروف. تجنّب التسرع في الحكم.",
+          "en": "Stay flexible when circumstances change. Avoid rushing to judgment."
+        },
+        {
+          "ar": "كن مرناً عندما تتغير الظروف. شارك فكرة نافعة.",
+          "en": "Stay flexible when circumstances change. Share a useful idea."
+        },
+        {
+          "ar": "كن مرناً عندما تتغير الظروف. احتفل بتقدمك مهما كان بسيطاً.",
+          "en": "Stay flexible when circumstances change. Appreciate even small progress."
+        },
+        {
+          "ar": "كن مرناً عندما تتغير الظروف. استمع قبل أن تجيب.",
+          "en": "Stay flexible when circumstances change. Listen before responding."
+        },
+        {
+          "ar": "كن مرناً عندما تتغير الظروف. اجعل اللطف أساس تعاملك.",
+          "en": "Stay flexible when circumstances change. Let kindness guide your actions."
+        },
+        {
+          "ar": "كن مرناً عندما تتغير الظروف. ابدأ بالمهمة الأهم.",
+          "en": "Stay flexible when circumstances change. Start with the most important task."
+        },
+        {
+          "ar": "كن مرناً عندما تتغير الظروف. راجع ما أنجزته بهدوء.",
+          "en": "Stay flexible when circumstances change. Review your progress calmly."
+        }
+      ],
+      "day": 15,
+      "words": {
+        "title": "تحدي الكلمات رقم 15",
+        "shared_letter": "ض",
+        "across": {
+          "clue": "ما يساعدنا على الرؤية",
+          "answer": "ضوء"
+        },
+        "down": {
+          "clue": "جانب النهر أو الوادي",
+          "answer": "ضفة"
+        },
+        "instruction": "حل الكلمتين؛ تشتركان في الحرف الأول داخل المربع المشترك."
+      },
+      "differences": {
+        "title": "تحدي الفروقات رقم 15",
+        "image_original": "/assets/five-differences/day_15/original.jpg",
+        "image_differences": "/assets/five-differences/day_15/differences.jpg",
+        "find_count": 5,
+        "note": "قارن الصورتين واكتشف الفروقات الخمسة."
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "horoscope": [
+        {
+          "ar": "خصص وقتاً لفكرة جديدة. رتّب وقتك قبل الانشغال.",
+          "en": "Make time for a new idea. Plan your time before getting busy."
+        },
+        {
+          "ar": "خصص وقتاً لفكرة جديدة. امنح نفسك استراحة قصيرة.",
+          "en": "Make time for a new idea. Take a short restorative break."
+        },
+        {
+          "ar": "خصص وقتاً لفكرة جديدة. دوّن فكرة تستحق التجربة.",
+          "en": "Make time for a new idea. Write down an idea worth trying."
+        },
+        {
+          "ar": "خصص وقتاً لفكرة جديدة. اطلب المعلومة من مصدر موثوق.",
+          "en": "Make time for a new idea. Seek information from a reliable source."
+        },
+        {
+          "ar": "خصص وقتاً لفكرة جديدة. تجنّب التسرع في الحكم.",
+          "en": "Make time for a new idea. Avoid rushing to judgment."
+        },
+        {
+          "ar": "خصص وقتاً لفكرة جديدة. شارك فكرة نافعة.",
+          "en": "Make time for a new idea. Share a useful idea."
+        },
+        {
+          "ar": "خصص وقتاً لفكرة جديدة. احتفل بتقدمك مهما كان بسيطاً.",
+          "en": "Make time for a new idea. Appreciate even small progress."
+        },
+        {
+          "ar": "خصص وقتاً لفكرة جديدة. استمع قبل أن تجيب.",
+          "en": "Make time for a new idea. Listen before responding."
+        },
+        {
+          "ar": "خصص وقتاً لفكرة جديدة. اجعل اللطف أساس تعاملك.",
+          "en": "Make time for a new idea. Let kindness guide your actions."
+        },
+        {
+          "ar": "خصص وقتاً لفكرة جديدة. ابدأ بالمهمة الأهم.",
+          "en": "Make time for a new idea. Start with the most important task."
+        },
+        {
+          "ar": "خصص وقتاً لفكرة جديدة. راجع ما أنجزته بهدوء.",
+          "en": "Make time for a new idea. Review your progress calmly."
+        },
+        {
+          "ar": "خصص وقتاً لفكرة جديدة. ضع هدفاً واضحاً لخطوتك التالية.",
+          "en": "Make time for a new idea. Set a clear next step."
+        }
+      ],
+      "day": 16,
+      "words": {
+        "title": "تحدي الكلمات رقم 16",
+        "shared_letter": "ط",
+        "across": {
+          "clue": "مسلك يصل بين الأماكن",
+          "answer": "طريق"
+        },
+        "down": {
+          "clue": "مخلوق له جناحان وريش",
+          "answer": "طائر"
+        },
+        "instruction": "حل الكلمتين؛ تشتركان في الحرف الأول داخل المربع المشترك."
+      },
+      "differences": {
+        "title": "تحدي الفروقات رقم 16",
+        "image_original": "/assets/five-differences/day_16/original.jpg",
+        "image_differences": "/assets/five-differences/day_16/differences.jpg",
+        "find_count": 5,
+        "note": "قارن الصورتين واكتشف الفروقات الخمسة."
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "horoscope": [
+        {
+          "ar": "رتّب مكانك لتصفو أفكارك. امنح نفسك استراحة قصيرة.",
+          "en": "Organize your space to clear your thoughts. Take a short restorative break."
+        },
+        {
+          "ar": "رتّب مكانك لتصفو أفكارك. دوّن فكرة تستحق التجربة.",
+          "en": "Organize your space to clear your thoughts. Write down an idea worth trying."
+        },
+        {
+          "ar": "رتّب مكانك لتصفو أفكارك. اطلب المعلومة من مصدر موثوق.",
+          "en": "Organize your space to clear your thoughts. Seek information from a reliable source."
+        },
+        {
+          "ar": "رتّب مكانك لتصفو أفكارك. تجنّب التسرع في الحكم.",
+          "en": "Organize your space to clear your thoughts. Avoid rushing to judgment."
+        },
+        {
+          "ar": "رتّب مكانك لتصفو أفكارك. شارك فكرة نافعة.",
+          "en": "Organize your space to clear your thoughts. Share a useful idea."
+        },
+        {
+          "ar": "رتّب مكانك لتصفو أفكارك. احتفل بتقدمك مهما كان بسيطاً.",
+          "en": "Organize your space to clear your thoughts. Appreciate even small progress."
+        },
+        {
+          "ar": "رتّب مكانك لتصفو أفكارك. استمع قبل أن تجيب.",
+          "en": "Organize your space to clear your thoughts. Listen before responding."
+        },
+        {
+          "ar": "رتّب مكانك لتصفو أفكارك. اجعل اللطف أساس تعاملك.",
+          "en": "Organize your space to clear your thoughts. Let kindness guide your actions."
+        },
+        {
+          "ar": "رتّب مكانك لتصفو أفكارك. ابدأ بالمهمة الأهم.",
+          "en": "Organize your space to clear your thoughts. Start with the most important task."
+        },
+        {
+          "ar": "رتّب مكانك لتصفو أفكارك. راجع ما أنجزته بهدوء.",
+          "en": "Organize your space to clear your thoughts. Review your progress calmly."
+        },
+        {
+          "ar": "رتّب مكانك لتصفو أفكارك. ضع هدفاً واضحاً لخطوتك التالية.",
+          "en": "Organize your space to clear your thoughts. Set a clear next step."
+        },
+        {
+          "ar": "رتّب مكانك لتصفو أفكارك. رتّب وقتك قبل الانشغال.",
+          "en": "Organize your space to clear your thoughts. Plan your time before getting busy."
+        }
+      ],
+      "day": 17,
+      "words": {
+        "title": "تحدي الكلمات رقم 17",
+        "shared_letter": "ظ",
+        "across": {
+          "clue": "منطقة تحجب عنها أشعة الشمس",
+          "answer": "ظِل"
+        },
+        "down": {
+          "clue": "وعاء ورقي للرسائل",
+          "answer": "ظرف"
+        },
+        "instruction": "حل الكلمتين؛ تشتركان في الحرف الأول داخل المربع المشترك."
+      },
+      "differences": {
+        "title": "تحدي الفروقات رقم 17",
+        "image_original": "/assets/five-differences/day_17/original.jpg",
+        "image_differences": "/assets/five-differences/day_17/differences.jpg",
+        "find_count": 5,
+        "note": "قارن الصورتين واكتشف الفروقات الخمسة."
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "horoscope": [
+        {
+          "ar": "تقبّل الاختلاف وابحث عن نقطة مشتركة. دوّن فكرة تستحق التجربة.",
+          "en": "Accept differences and look for common ground. Write down an idea worth trying."
+        },
+        {
+          "ar": "تقبّل الاختلاف وابحث عن نقطة مشتركة. اطلب المعلومة من مصدر موثوق.",
+          "en": "Accept differences and look for common ground. Seek information from a reliable source."
+        },
+        {
+          "ar": "تقبّل الاختلاف وابحث عن نقطة مشتركة. تجنّب التسرع في الحكم.",
+          "en": "Accept differences and look for common ground. Avoid rushing to judgment."
+        },
+        {
+          "ar": "تقبّل الاختلاف وابحث عن نقطة مشتركة. شارك فكرة نافعة.",
+          "en": "Accept differences and look for common ground. Share a useful idea."
+        },
+        {
+          "ar": "تقبّل الاختلاف وابحث عن نقطة مشتركة. احتفل بتقدمك مهما كان بسيطاً.",
+          "en": "Accept differences and look for common ground. Appreciate even small progress."
+        },
+        {
+          "ar": "تقبّل الاختلاف وابحث عن نقطة مشتركة. استمع قبل أن تجيب.",
+          "en": "Accept differences and look for common ground. Listen before responding."
+        },
+        {
+          "ar": "تقبّل الاختلاف وابحث عن نقطة مشتركة. اجعل اللطف أساس تعاملك.",
+          "en": "Accept differences and look for common ground. Let kindness guide your actions."
+        },
+        {
+          "ar": "تقبّل الاختلاف وابحث عن نقطة مشتركة. ابدأ بالمهمة الأهم.",
+          "en": "Accept differences and look for common ground. Start with the most important task."
+        },
+        {
+          "ar": "تقبّل الاختلاف وابحث عن نقطة مشتركة. راجع ما أنجزته بهدوء.",
+          "en": "Accept differences and look for common ground. Review your progress calmly."
+        },
+        {
+          "ar": "تقبّل الاختلاف وابحث عن نقطة مشتركة. ضع هدفاً واضحاً لخطوتك التالية.",
+          "en": "Accept differences and look for common ground. Set a clear next step."
+        },
+        {
+          "ar": "تقبّل الاختلاف وابحث عن نقطة مشتركة. رتّب وقتك قبل الانشغال.",
+          "en": "Accept differences and look for common ground. Plan your time before getting busy."
+        },
+        {
+          "ar": "تقبّل الاختلاف وابحث عن نقطة مشتركة. امنح نفسك استراحة قصيرة.",
+          "en": "Accept differences and look for common ground. Take a short restorative break."
+        }
+      ],
+      "day": 18,
+      "words": {
+        "title": "تحدي الكلمات رقم 18",
+        "shared_letter": "ع",
+        "across": {
+          "clue": "معرفة أو راية",
+          "answer": "علم"
+        },
+        "down": {
+          "clue": "عضو الإبصار",
+          "answer": "عين"
+        },
+        "instruction": "حل الكلمتين؛ تشتركان في الحرف الأول داخل المربع المشترك."
+      },
+      "differences": {
+        "title": "تحدي الفروقات رقم 18",
+        "image_original": "/assets/five-differences/day_18/original.jpg",
+        "image_differences": "/assets/five-differences/day_18/differences.jpg",
+        "find_count": 5,
+        "note": "قارن الصورتين واكتشف الفروقات الخمسة."
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "horoscope": [
+        {
+          "ar": "اجعل الامتنان عادة يومية. اطلب المعلومة من مصدر موثوق.",
+          "en": "Make gratitude a daily habit. Seek information from a reliable source."
+        },
+        {
+          "ar": "اجعل الامتنان عادة يومية. تجنّب التسرع في الحكم.",
+          "en": "Make gratitude a daily habit. Avoid rushing to judgment."
+        },
+        {
+          "ar": "اجعل الامتنان عادة يومية. شارك فكرة نافعة.",
+          "en": "Make gratitude a daily habit. Share a useful idea."
+        },
+        {
+          "ar": "اجعل الامتنان عادة يومية. احتفل بتقدمك مهما كان بسيطاً.",
+          "en": "Make gratitude a daily habit. Appreciate even small progress."
+        },
+        {
+          "ar": "اجعل الامتنان عادة يومية. استمع قبل أن تجيب.",
+          "en": "Make gratitude a daily habit. Listen before responding."
+        },
+        {
+          "ar": "اجعل الامتنان عادة يومية. اجعل اللطف أساس تعاملك.",
+          "en": "Make gratitude a daily habit. Let kindness guide your actions."
+        },
+        {
+          "ar": "اجعل الامتنان عادة يومية. ابدأ بالمهمة الأهم.",
+          "en": "Make gratitude a daily habit. Start with the most important task."
+        },
+        {
+          "ar": "اجعل الامتنان عادة يومية. راجع ما أنجزته بهدوء.",
+          "en": "Make gratitude a daily habit. Review your progress calmly."
+        },
+        {
+          "ar": "اجعل الامتنان عادة يومية. ضع هدفاً واضحاً لخطوتك التالية.",
+          "en": "Make gratitude a daily habit. Set a clear next step."
+        },
+        {
+          "ar": "اجعل الامتنان عادة يومية. رتّب وقتك قبل الانشغال.",
+          "en": "Make gratitude a daily habit. Plan your time before getting busy."
+        },
+        {
+          "ar": "اجعل الامتنان عادة يومية. امنح نفسك استراحة قصيرة.",
+          "en": "Make gratitude a daily habit. Take a short restorative break."
+        },
+        {
+          "ar": "اجعل الامتنان عادة يومية. دوّن فكرة تستحق التجربة.",
+          "en": "Make gratitude a daily habit. Write down an idea worth trying."
+        }
+      ],
+      "day": 19,
+      "words": {
+        "title": "تحدي الكلمات رقم 19",
+        "shared_letter": "غ",
+        "across": {
+          "clue": "سحابة في السماء",
+          "answer": "غيمة"
+        },
+        "down": {
+          "clue": "أرض واسعة كثيرة الأشجار",
+          "answer": "غابة"
+        },
+        "instruction": "حل الكلمتين؛ تشتركان في الحرف الأول داخل المربع المشترك."
+      },
+      "differences": {
+        "title": "تحدي الفروقات رقم 19",
+        "image_original": "/assets/five-differences/day_19/original.jpg",
+        "image_differences": "/assets/five-differences/day_19/differences.jpg",
+        "find_count": 5,
+        "note": "قارن الصورتين واكتشف الفروقات الخمسة."
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "horoscope": [
+        {
+          "ar": "أكمل ما بدأت به ولو بخطوة قصيرة. تجنّب التسرع في الحكم.",
+          "en": "Finish what you started, even with one small step. Avoid rushing to judgment."
+        },
+        {
+          "ar": "أكمل ما بدأت به ولو بخطوة قصيرة. شارك فكرة نافعة.",
+          "en": "Finish what you started, even with one small step. Share a useful idea."
+        },
+        {
+          "ar": "أكمل ما بدأت به ولو بخطوة قصيرة. احتفل بتقدمك مهما كان بسيطاً.",
+          "en": "Finish what you started, even with one small step. Appreciate even small progress."
+        },
+        {
+          "ar": "أكمل ما بدأت به ولو بخطوة قصيرة. استمع قبل أن تجيب.",
+          "en": "Finish what you started, even with one small step. Listen before responding."
+        },
+        {
+          "ar": "أكمل ما بدأت به ولو بخطوة قصيرة. اجعل اللطف أساس تعاملك.",
+          "en": "Finish what you started, even with one small step. Let kindness guide your actions."
+        },
+        {
+          "ar": "أكمل ما بدأت به ولو بخطوة قصيرة. ابدأ بالمهمة الأهم.",
+          "en": "Finish what you started, even with one small step. Start with the most important task."
+        },
+        {
+          "ar": "أكمل ما بدأت به ولو بخطوة قصيرة. راجع ما أنجزته بهدوء.",
+          "en": "Finish what you started, even with one small step. Review your progress calmly."
+        },
+        {
+          "ar": "أكمل ما بدأت به ولو بخطوة قصيرة. ضع هدفاً واضحاً لخطوتك التالية.",
+          "en": "Finish what you started, even with one small step. Set a clear next step."
+        },
+        {
+          "ar": "أكمل ما بدأت به ولو بخطوة قصيرة. رتّب وقتك قبل الانشغال.",
+          "en": "Finish what you started, even with one small step. Plan your time before getting busy."
+        },
+        {
+          "ar": "أكمل ما بدأت به ولو بخطوة قصيرة. امنح نفسك استراحة قصيرة.",
+          "en": "Finish what you started, even with one small step. Take a short restorative break."
+        },
+        {
+          "ar": "أكمل ما بدأت به ولو بخطوة قصيرة. دوّن فكرة تستحق التجربة.",
+          "en": "Finish what you started, even with one small step. Write down an idea worth trying."
+        },
+        {
+          "ar": "أكمل ما بدأت به ولو بخطوة قصيرة. اطلب المعلومة من مصدر موثوق.",
+          "en": "Finish what you started, even with one small step. Seek information from a reliable source."
+        }
+      ],
+      "day": 20,
+      "words": {
+        "title": "تحدي الكلمات رقم 20",
+        "shared_letter": "ف",
+        "across": {
+          "clue": "بداية ظهور ضوء الصباح",
+          "answer": "فجر"
+        },
+        "down": {
+          "clue": "حشرة جميلة متعددة الألوان",
+          "answer": "فراشة"
+        },
+        "instruction": "حل الكلمتين؛ تشتركان في الحرف الأول داخل المربع المشترك."
+      },
+      "differences": {
+        "title": "تحدي الفروقات رقم 20",
+        "image_original": "/assets/five-differences/day_20/original.jpg",
+        "image_differences": "/assets/five-differences/day_20/differences.jpg",
+        "find_count": 5,
+        "note": "قارن الصورتين واكتشف الفروقات الخمسة."
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "horoscope": [
+        {
+          "ar": "لا تقارن بدايتك بإنجازات الآخرين. شارك فكرة نافعة.",
+          "en": "Do not compare your beginning with someone else's achievements. Share a useful idea."
+        },
+        {
+          "ar": "لا تقارن بدايتك بإنجازات الآخرين. احتفل بتقدمك مهما كان بسيطاً.",
+          "en": "Do not compare your beginning with someone else's achievements. Appreciate even small progress."
+        },
+        {
+          "ar": "لا تقارن بدايتك بإنجازات الآخرين. استمع قبل أن تجيب.",
+          "en": "Do not compare your beginning with someone else's achievements. Listen before responding."
+        },
+        {
+          "ar": "لا تقارن بدايتك بإنجازات الآخرين. اجعل اللطف أساس تعاملك.",
+          "en": "Do not compare your beginning with someone else's achievements. Let kindness guide your actions."
+        },
+        {
+          "ar": "لا تقارن بدايتك بإنجازات الآخرين. ابدأ بالمهمة الأهم.",
+          "en": "Do not compare your beginning with someone else's achievements. Start with the most important task."
+        },
+        {
+          "ar": "لا تقارن بدايتك بإنجازات الآخرين. راجع ما أنجزته بهدوء.",
+          "en": "Do not compare your beginning with someone else's achievements. Review your progress calmly."
+        },
+        {
+          "ar": "لا تقارن بدايتك بإنجازات الآخرين. ضع هدفاً واضحاً لخطوتك التالية.",
+          "en": "Do not compare your beginning with someone else's achievements. Set a clear next step."
+        },
+        {
+          "ar": "لا تقارن بدايتك بإنجازات الآخرين. رتّب وقتك قبل الانشغال.",
+          "en": "Do not compare your beginning with someone else's achievements. Plan your time before getting busy."
+        },
+        {
+          "ar": "لا تقارن بدايتك بإنجازات الآخرين. امنح نفسك استراحة قصيرة.",
+          "en": "Do not compare your beginning with someone else's achievements. Take a short restorative break."
+        },
+        {
+          "ar": "لا تقارن بدايتك بإنجازات الآخرين. دوّن فكرة تستحق التجربة.",
+          "en": "Do not compare your beginning with someone else's achievements. Write down an idea worth trying."
+        },
+        {
+          "ar": "لا تقارن بدايتك بإنجازات الآخرين. اطلب المعلومة من مصدر موثوق.",
+          "en": "Do not compare your beginning with someone else's achievements. Seek information from a reliable source."
+        },
+        {
+          "ar": "لا تقارن بدايتك بإنجازات الآخرين. تجنّب التسرع في الحكم.",
+          "en": "Do not compare your beginning with someone else's achievements. Avoid rushing to judgment."
+        }
+      ],
+      "day": 21,
+      "words": {
+        "title": "تحدي الكلمات رقم 21",
+        "shared_letter": "ق",
+        "across": {
+          "clue": "جرم يضيء ليلاً",
+          "answer": "قمر"
+        },
+        "down": {
+          "clue": "أداة للكتابة",
+          "answer": "قلم"
+        },
+        "instruction": "حل الكلمتين؛ تشتركان في الحرف الأول داخل المربع المشترك."
+      },
+      "differences": {
+        "title": "تحدي الفروقات رقم 21",
+        "image_original": "/assets/five-differences/day_21/original.jpg",
+        "image_differences": "/assets/five-differences/day_21/differences.jpg",
+        "find_count": 5,
+        "note": "قارن الصورتين واكتشف الفروقات الخمسة."
+      }
+    },
+    {
+      "date": "2027-01-03",
+      "horoscope": [
+        {
+          "ar": "خذ استراحة قصيرة ثم عد بتركيز. احتفل بتقدمك مهما كان بسيطاً.",
+          "en": "Take a short break, then return with focus. Appreciate even small progress."
+        },
+        {
+          "ar": "خذ استراحة قصيرة ثم عد بتركيز. استمع قبل أن تجيب.",
+          "en": "Take a short break, then return with focus. Listen before responding."
+        },
+        {
+          "ar": "خذ استراحة قصيرة ثم عد بتركيز. اجعل اللطف أساس تعاملك.",
+          "en": "Take a short break, then return with focus. Let kindness guide your actions."
+        },
+        {
+          "ar": "خذ استراحة قصيرة ثم عد بتركيز. ابدأ بالمهمة الأهم.",
+          "en": "Take a short break, then return with focus. Start with the most important task."
+        },
+        {
+          "ar": "خذ استراحة قصيرة ثم عد بتركيز. راجع ما أنجزته بهدوء.",
+          "en": "Take a short break, then return with focus. Review your progress calmly."
+        },
+        {
+          "ar": "خذ استراحة قصيرة ثم عد بتركيز. ضع هدفاً واضحاً لخطوتك التالية.",
+          "en": "Take a short break, then return with focus. Set a clear next step."
+        },
+        {
+          "ar": "خذ استراحة قصيرة ثم عد بتركيز. رتّب وقتك قبل الانشغال.",
+          "en": "Take a short break, then return with focus. Plan your time before getting busy."
+        },
+        {
+          "ar": "خذ استراحة قصيرة ثم عد بتركيز. امنح نفسك استراحة قصيرة.",
+          "en": "Take a short break, then return with focus. Take a short restorative break."
+        },
+        {
+          "ar": "خذ استراحة قصيرة ثم عد بتركيز. دوّن فكرة تستحق التجربة.",
+          "en": "Take a short break, then return with focus. Write down an idea worth trying."
+        },
+        {
+          "ar": "خذ استراحة قصيرة ثم عد بتركيز. اطلب المعلومة من مصدر موثوق.",
+          "en": "Take a short break, then return with focus. Seek information from a reliable source."
+        },
+        {
+          "ar": "خذ استراحة قصيرة ثم عد بتركيز. تجنّب التسرع في الحكم.",
+          "en": "Take a short break, then return with focus. Avoid rushing to judgment."
+        },
+        {
+          "ar": "خذ استراحة قصيرة ثم عد بتركيز. شارك فكرة نافعة.",
+          "en": "Take a short break, then return with focus. Share a useful idea."
+        }
+      ],
+      "day": 22,
+      "words": {
+        "title": "تحدي الكلمات رقم 22",
+        "shared_letter": "ك",
+        "across": {
+          "clue": "مؤلف يضم صفحات",
+          "answer": "كتاب"
+        },
+        "down": {
+          "clue": "مال أو شيء ثمين مخبوء",
+          "answer": "كنز"
+        },
+        "instruction": "حل الكلمتين؛ تشتركان في الحرف الأول داخل المربع المشترك."
+      },
+      "differences": {
+        "title": "تحدي الفروقات رقم 22",
+        "image_original": "/assets/five-differences/day_22/original.jpg",
+        "image_differences": "/assets/five-differences/day_22/differences.jpg",
+        "find_count": 5,
+        "note": "قارن الصورتين واكتشف الفروقات الخمسة."
+      }
+    },
+    {
+      "date": "2027-01-04",
+      "horoscope": [
+        {
+          "ar": "الصدق والوضوح يبنيان الثقة. استمع قبل أن تجيب.",
+          "en": "Honesty and clarity build trust. Listen before responding."
+        },
+        {
+          "ar": "الصدق والوضوح يبنيان الثقة. اجعل اللطف أساس تعاملك.",
+          "en": "Honesty and clarity build trust. Let kindness guide your actions."
+        },
+        {
+          "ar": "الصدق والوضوح يبنيان الثقة. ابدأ بالمهمة الأهم.",
+          "en": "Honesty and clarity build trust. Start with the most important task."
+        },
+        {
+          "ar": "الصدق والوضوح يبنيان الثقة. راجع ما أنجزته بهدوء.",
+          "en": "Honesty and clarity build trust. Review your progress calmly."
+        },
+        {
+          "ar": "الصدق والوضوح يبنيان الثقة. ضع هدفاً واضحاً لخطوتك التالية.",
+          "en": "Honesty and clarity build trust. Set a clear next step."
+        },
+        {
+          "ar": "الصدق والوضوح يبنيان الثقة. رتّب وقتك قبل الانشغال.",
+          "en": "Honesty and clarity build trust. Plan your time before getting busy."
+        },
+        {
+          "ar": "الصدق والوضوح يبنيان الثقة. امنح نفسك استراحة قصيرة.",
+          "en": "Honesty and clarity build trust. Take a short restorative break."
+        },
+        {
+          "ar": "الصدق والوضوح يبنيان الثقة. دوّن فكرة تستحق التجربة.",
+          "en": "Honesty and clarity build trust. Write down an idea worth trying."
+        },
+        {
+          "ar": "الصدق والوضوح يبنيان الثقة. اطلب المعلومة من مصدر موثوق.",
+          "en": "Honesty and clarity build trust. Seek information from a reliable source."
+        },
+        {
+          "ar": "الصدق والوضوح يبنيان الثقة. تجنّب التسرع في الحكم.",
+          "en": "Honesty and clarity build trust. Avoid rushing to judgment."
+        },
+        {
+          "ar": "الصدق والوضوح يبنيان الثقة. شارك فكرة نافعة.",
+          "en": "Honesty and clarity build trust. Share a useful idea."
+        },
+        {
+          "ar": "الصدق والوضوح يبنيان الثقة. احتفل بتقدمك مهما كان بسيطاً.",
+          "en": "Honesty and clarity build trust. Appreciate even small progress."
+        }
+      ],
+      "day": 23,
+      "words": {
+        "title": "تحدي الكلمات رقم 23",
+        "shared_letter": "ل",
+        "across": {
+          "clue": "وقت الظلام بعد النهار",
+          "answer": "ليل"
+        },
+        "down": {
+          "clue": "حبات ثمينة تستخرج من المحار",
+          "answer": "لؤلؤ"
+        },
+        "instruction": "حل الكلمتين؛ تشتركان في الحرف الأول داخل المربع المشترك."
+      },
+      "differences": {
+        "title": "تحدي الفروقات رقم 23",
+        "image_original": "/assets/five-differences/day_23/original.jpg",
+        "image_differences": "/assets/five-differences/day_23/differences.jpg",
+        "find_count": 5,
+        "note": "قارن الصورتين واكتشف الفروقات الخمسة."
+      }
+    },
+    {
+      "date": "2027-01-05",
+      "horoscope": [
+        {
+          "ar": "تعامل مع العقبات بهدوء وتدرّج. اجعل اللطف أساس تعاملك.",
+          "en": "Approach obstacles calmly and gradually. Let kindness guide your actions."
+        },
+        {
+          "ar": "تعامل مع العقبات بهدوء وتدرّج. ابدأ بالمهمة الأهم.",
+          "en": "Approach obstacles calmly and gradually. Start with the most important task."
+        },
+        {
+          "ar": "تعامل مع العقبات بهدوء وتدرّج. راجع ما أنجزته بهدوء.",
+          "en": "Approach obstacles calmly and gradually. Review your progress calmly."
+        },
+        {
+          "ar": "تعامل مع العقبات بهدوء وتدرّج. ضع هدفاً واضحاً لخطوتك التالية.",
+          "en": "Approach obstacles calmly and gradually. Set a clear next step."
+        },
+        {
+          "ar": "تعامل مع العقبات بهدوء وتدرّج. رتّب وقتك قبل الانشغال.",
+          "en": "Approach obstacles calmly and gradually. Plan your time before getting busy."
+        },
+        {
+          "ar": "تعامل مع العقبات بهدوء وتدرّج. امنح نفسك استراحة قصيرة.",
+          "en": "Approach obstacles calmly and gradually. Take a short restorative break."
+        },
+        {
+          "ar": "تعامل مع العقبات بهدوء وتدرّج. دوّن فكرة تستحق التجربة.",
+          "en": "Approach obstacles calmly and gradually. Write down an idea worth trying."
+        },
+        {
+          "ar": "تعامل مع العقبات بهدوء وتدرّج. اطلب المعلومة من مصدر موثوق.",
+          "en": "Approach obstacles calmly and gradually. Seek information from a reliable source."
+        },
+        {
+          "ar": "تعامل مع العقبات بهدوء وتدرّج. تجنّب التسرع في الحكم.",
+          "en": "Approach obstacles calmly and gradually. Avoid rushing to judgment."
+        },
+        {
+          "ar": "تعامل مع العقبات بهدوء وتدرّج. شارك فكرة نافعة.",
+          "en": "Approach obstacles calmly and gradually. Share a useful idea."
+        },
+        {
+          "ar": "تعامل مع العقبات بهدوء وتدرّج. احتفل بتقدمك مهما كان بسيطاً.",
+          "en": "Approach obstacles calmly and gradually. Appreciate even small progress."
+        },
+        {
+          "ar": "تعامل مع العقبات بهدوء وتدرّج. استمع قبل أن تجيب.",
+          "en": "Approach obstacles calmly and gradually. Listen before responding."
+        }
+      ],
+      "day": 24,
+      "words": {
+        "title": "تحدي الكلمات رقم 24",
+        "shared_letter": "م",
+        "across": {
+          "clue": "ماء ينزل من السحب",
+          "answer": "مطر"
+        },
+        "down": {
+          "clue": "أداة لفتح الأقفال",
+          "answer": "مفتاح"
+        },
+        "instruction": "حل الكلمتين؛ تشتركان في الحرف الأول داخل المربع المشترك."
+      },
+      "differences": {
+        "title": "تحدي الفروقات رقم 24",
+        "image_original": "/assets/five-differences/day_24/original.jpg",
+        "image_differences": "/assets/five-differences/day_24/differences.jpg",
+        "find_count": 5,
+        "note": "قارن الصورتين واكتشف الفروقات الخمسة."
+      }
+    },
+    {
+      "date": "2027-01-06",
+      "horoscope": [
+        {
+          "ar": "امنح نفسك فرصة ثانية للمحاولة. ابدأ بالمهمة الأهم.",
+          "en": "Give yourself another chance to try. Start with the most important task."
+        },
+        {
+          "ar": "امنح نفسك فرصة ثانية للمحاولة. راجع ما أنجزته بهدوء.",
+          "en": "Give yourself another chance to try. Review your progress calmly."
+        },
+        {
+          "ar": "امنح نفسك فرصة ثانية للمحاولة. ضع هدفاً واضحاً لخطوتك التالية.",
+          "en": "Give yourself another chance to try. Set a clear next step."
+        },
+        {
+          "ar": "امنح نفسك فرصة ثانية للمحاولة. رتّب وقتك قبل الانشغال.",
+          "en": "Give yourself another chance to try. Plan your time before getting busy."
+        },
+        {
+          "ar": "امنح نفسك فرصة ثانية للمحاولة. امنح نفسك استراحة قصيرة.",
+          "en": "Give yourself another chance to try. Take a short restorative break."
+        },
+        {
+          "ar": "امنح نفسك فرصة ثانية للمحاولة. دوّن فكرة تستحق التجربة.",
+          "en": "Give yourself another chance to try. Write down an idea worth trying."
+        },
+        {
+          "ar": "امنح نفسك فرصة ثانية للمحاولة. اطلب المعلومة من مصدر موثوق.",
+          "en": "Give yourself another chance to try. Seek information from a reliable source."
+        },
+        {
+          "ar": "امنح نفسك فرصة ثانية للمحاولة. تجنّب التسرع في الحكم.",
+          "en": "Give yourself another chance to try. Avoid rushing to judgment."
+        },
+        {
+          "ar": "امنح نفسك فرصة ثانية للمحاولة. شارك فكرة نافعة.",
+          "en": "Give yourself another chance to try. Share a useful idea."
+        },
+        {
+          "ar": "امنح نفسك فرصة ثانية للمحاولة. احتفل بتقدمك مهما كان بسيطاً.",
+          "en": "Give yourself another chance to try. Appreciate even small progress."
+        },
+        {
+          "ar": "امنح نفسك فرصة ثانية للمحاولة. استمع قبل أن تجيب.",
+          "en": "Give yourself another chance to try. Listen before responding."
+        },
+        {
+          "ar": "امنح نفسك فرصة ثانية للمحاولة. اجعل اللطف أساس تعاملك.",
+          "en": "Give yourself another chance to try. Let kindness guide your actions."
+        }
+      ],
+      "day": 25,
+      "words": {
+        "title": "تحدي الكلمات رقم 25",
+        "shared_letter": "ن",
+        "across": {
+          "clue": "جرم مضيء في السماء",
+          "answer": "نجم"
+        },
+        "down": {
+          "clue": "مجرى ماء عذب",
+          "answer": "نهر"
+        },
+        "instruction": "حل الكلمتين؛ تشتركان في الحرف الأول داخل المربع المشترك."
+      },
+      "differences": {
+        "title": "تحدي الفروقات رقم 25",
+        "image_original": "/assets/five-differences/day_25/original.jpg",
+        "image_differences": "/assets/five-differences/day_25/differences.jpg",
+        "find_count": 5,
+        "note": "قارن الصورتين واكتشف الفروقات الخمسة."
+      }
+    },
+    {
+      "date": "2027-01-07",
+      "horoscope": [
+        {
+          "ar": "اجعل المعرفة عادة لا مناسبة عابرة. راجع ما أنجزته بهدوء.",
+          "en": "Make learning a habit, not an occasional event. Review your progress calmly."
+        },
+        {
+          "ar": "اجعل المعرفة عادة لا مناسبة عابرة. ضع هدفاً واضحاً لخطوتك التالية.",
+          "en": "Make learning a habit, not an occasional event. Set a clear next step."
+        },
+        {
+          "ar": "اجعل المعرفة عادة لا مناسبة عابرة. رتّب وقتك قبل الانشغال.",
+          "en": "Make learning a habit, not an occasional event. Plan your time before getting busy."
+        },
+        {
+          "ar": "اجعل المعرفة عادة لا مناسبة عابرة. امنح نفسك استراحة قصيرة.",
+          "en": "Make learning a habit, not an occasional event. Take a short restorative break."
+        },
+        {
+          "ar": "اجعل المعرفة عادة لا مناسبة عابرة. دوّن فكرة تستحق التجربة.",
+          "en": "Make learning a habit, not an occasional event. Write down an idea worth trying."
+        },
+        {
+          "ar": "اجعل المعرفة عادة لا مناسبة عابرة. اطلب المعلومة من مصدر موثوق.",
+          "en": "Make learning a habit, not an occasional event. Seek information from a reliable source."
+        },
+        {
+          "ar": "اجعل المعرفة عادة لا مناسبة عابرة. تجنّب التسرع في الحكم.",
+          "en": "Make learning a habit, not an occasional event. Avoid rushing to judgment."
+        },
+        {
+          "ar": "اجعل المعرفة عادة لا مناسبة عابرة. شارك فكرة نافعة.",
+          "en": "Make learning a habit, not an occasional event. Share a useful idea."
+        },
+        {
+          "ar": "اجعل المعرفة عادة لا مناسبة عابرة. احتفل بتقدمك مهما كان بسيطاً.",
+          "en": "Make learning a habit, not an occasional event. Appreciate even small progress."
+        },
+        {
+          "ar": "اجعل المعرفة عادة لا مناسبة عابرة. استمع قبل أن تجيب.",
+          "en": "Make learning a habit, not an occasional event. Listen before responding."
+        },
+        {
+          "ar": "اجعل المعرفة عادة لا مناسبة عابرة. اجعل اللطف أساس تعاملك.",
+          "en": "Make learning a habit, not an occasional event. Let kindness guide your actions."
+        },
+        {
+          "ar": "اجعل المعرفة عادة لا مناسبة عابرة. ابدأ بالمهمة الأهم.",
+          "en": "Make learning a habit, not an occasional event. Start with the most important task."
+        }
+      ],
+      "day": 26,
+      "words": {
+        "title": "تحدي الكلمات رقم 26",
+        "shared_letter": "هـ",
+        "across": {
+          "clue": "شكل القمر في أول الشهر",
+          "answer": "هلال"
+        },
+        "down": {
+          "clue": "شيء يقدم تعبيراً عن المحبة",
+          "answer": "هدية"
+        },
+        "instruction": "حل الكلمتين؛ تشتركان في الحرف الأول داخل المربع المشترك."
+      },
+      "differences": {
+        "title": "تحدي الفروقات رقم 26",
+        "image_original": "/assets/five-differences/day_26/original.jpg",
+        "image_differences": "/assets/five-differences/day_26/differences.jpg",
+        "find_count": 5,
+        "note": "قارن الصورتين واكتشف الفروقات الخمسة."
+      }
+    },
+    {
+      "date": "2027-01-08",
+      "horoscope": [
+        {
+          "ar": "احفظ طاقتك لما هو مهم. ضع هدفاً واضحاً لخطوتك التالية.",
+          "en": "Save your energy for what matters. Set a clear next step."
+        },
+        {
+          "ar": "احفظ طاقتك لما هو مهم. رتّب وقتك قبل الانشغال.",
+          "en": "Save your energy for what matters. Plan your time before getting busy."
+        },
+        {
+          "ar": "احفظ طاقتك لما هو مهم. امنح نفسك استراحة قصيرة.",
+          "en": "Save your energy for what matters. Take a short restorative break."
+        },
+        {
+          "ar": "احفظ طاقتك لما هو مهم. دوّن فكرة تستحق التجربة.",
+          "en": "Save your energy for what matters. Write down an idea worth trying."
+        },
+        {
+          "ar": "احفظ طاقتك لما هو مهم. اطلب المعلومة من مصدر موثوق.",
+          "en": "Save your energy for what matters. Seek information from a reliable source."
+        },
+        {
+          "ar": "احفظ طاقتك لما هو مهم. تجنّب التسرع في الحكم.",
+          "en": "Save your energy for what matters. Avoid rushing to judgment."
+        },
+        {
+          "ar": "احفظ طاقتك لما هو مهم. شارك فكرة نافعة.",
+          "en": "Save your energy for what matters. Share a useful idea."
+        },
+        {
+          "ar": "احفظ طاقتك لما هو مهم. احتفل بتقدمك مهما كان بسيطاً.",
+          "en": "Save your energy for what matters. Appreciate even small progress."
+        },
+        {
+          "ar": "احفظ طاقتك لما هو مهم. استمع قبل أن تجيب.",
+          "en": "Save your energy for what matters. Listen before responding."
+        },
+        {
+          "ar": "احفظ طاقتك لما هو مهم. اجعل اللطف أساس تعاملك.",
+          "en": "Save your energy for what matters. Let kindness guide your actions."
+        },
+        {
+          "ar": "احفظ طاقتك لما هو مهم. ابدأ بالمهمة الأهم.",
+          "en": "Save your energy for what matters. Start with the most important task."
+        },
+        {
+          "ar": "احفظ طاقتك لما هو مهم. راجع ما أنجزته بهدوء.",
+          "en": "Save your energy for what matters. Review your progress calmly."
+        }
+      ],
+      "day": 27,
+      "words": {
+        "title": "تحدي الكلمات رقم 27",
+        "shared_letter": "و",
+        "across": {
+          "clue": "بلد ينتمي إليه الإنسان",
+          "answer": "وطن"
+        },
+        "down": {
+          "clue": "زهرة جميلة الرائحة",
+          "answer": "وردة"
+        },
+        "instruction": "حل الكلمتين؛ تشتركان في الحرف الأول داخل المربع المشترك."
+      },
+      "differences": {
+        "title": "تحدي الفروقات رقم 27",
+        "image_original": "/assets/five-differences/day_27/original.jpg",
+        "image_differences": "/assets/five-differences/day_27/differences.jpg",
+        "find_count": 5,
+        "note": "قارن الصورتين واكتشف الفروقات الخمسة."
+      }
+    },
+    {
+      "date": "2027-01-09",
+      "horoscope": [
+        {
+          "ar": "قدّم المساعدة حين تستطيع. رتّب وقتك قبل الانشغال.",
+          "en": "Offer help when you can. Plan your time before getting busy."
+        },
+        {
+          "ar": "قدّم المساعدة حين تستطيع. امنح نفسك استراحة قصيرة.",
+          "en": "Offer help when you can. Take a short restorative break."
+        },
+        {
+          "ar": "قدّم المساعدة حين تستطيع. دوّن فكرة تستحق التجربة.",
+          "en": "Offer help when you can. Write down an idea worth trying."
+        },
+        {
+          "ar": "قدّم المساعدة حين تستطيع. اطلب المعلومة من مصدر موثوق.",
+          "en": "Offer help when you can. Seek information from a reliable source."
+        },
+        {
+          "ar": "قدّم المساعدة حين تستطيع. تجنّب التسرع في الحكم.",
+          "en": "Offer help when you can. Avoid rushing to judgment."
+        },
+        {
+          "ar": "قدّم المساعدة حين تستطيع. شارك فكرة نافعة.",
+          "en": "Offer help when you can. Share a useful idea."
+        },
+        {
+          "ar": "قدّم المساعدة حين تستطيع. احتفل بتقدمك مهما كان بسيطاً.",
+          "en": "Offer help when you can. Appreciate even small progress."
+        },
+        {
+          "ar": "قدّم المساعدة حين تستطيع. استمع قبل أن تجيب.",
+          "en": "Offer help when you can. Listen before responding."
+        },
+        {
+          "ar": "قدّم المساعدة حين تستطيع. اجعل اللطف أساس تعاملك.",
+          "en": "Offer help when you can. Let kindness guide your actions."
+        },
+        {
+          "ar": "قدّم المساعدة حين تستطيع. ابدأ بالمهمة الأهم.",
+          "en": "Offer help when you can. Start with the most important task."
+        },
+        {
+          "ar": "قدّم المساعدة حين تستطيع. راجع ما أنجزته بهدوء.",
+          "en": "Offer help when you can. Review your progress calmly."
+        },
+        {
+          "ar": "قدّم المساعدة حين تستطيع. ضع هدفاً واضحاً لخطوتك التالية.",
+          "en": "Offer help when you can. Set a clear next step."
+        }
+      ],
+      "day": 28,
+      "words": {
+        "title": "تحدي الكلمات رقم 28",
+        "shared_letter": "ي",
+        "across": {
+          "clue": "طائر أليف",
+          "answer": "يمامة"
+        },
+        "down": {
+          "clue": "نبات عطري أبيض الزهر",
+          "answer": "ياسمين"
+        },
+        "instruction": "حل الكلمتين؛ تشتركان في الحرف الأول داخل المربع المشترك."
+      },
+      "differences": {
+        "title": "تحدي الفروقات رقم 28",
+        "image_original": "/assets/five-differences/day_28/original.jpg",
+        "image_differences": "/assets/five-differences/day_28/differences.jpg",
+        "find_count": 5,
+        "note": "قارن الصورتين واكتشف الفروقات الخمسة."
+      }
+    },
+    {
+      "date": "2027-01-10",
+      "horoscope": [
+        {
+          "ar": "خطّط للغد دون أن تنسى يومك. امنح نفسك استراحة قصيرة.",
+          "en": "Plan for tomorrow without forgetting today. Take a short restorative break."
+        },
+        {
+          "ar": "خطّط للغد دون أن تنسى يومك. دوّن فكرة تستحق التجربة.",
+          "en": "Plan for tomorrow without forgetting today. Write down an idea worth trying."
+        },
+        {
+          "ar": "خطّط للغد دون أن تنسى يومك. اطلب المعلومة من مصدر موثوق.",
+          "en": "Plan for tomorrow without forgetting today. Seek information from a reliable source."
+        },
+        {
+          "ar": "خطّط للغد دون أن تنسى يومك. تجنّب التسرع في الحكم.",
+          "en": "Plan for tomorrow without forgetting today. Avoid rushing to judgment."
+        },
+        {
+          "ar": "خطّط للغد دون أن تنسى يومك. شارك فكرة نافعة.",
+          "en": "Plan for tomorrow without forgetting today. Share a useful idea."
+        },
+        {
+          "ar": "خطّط للغد دون أن تنسى يومك. احتفل بتقدمك مهما كان بسيطاً.",
+          "en": "Plan for tomorrow without forgetting today. Appreciate even small progress."
+        },
+        {
+          "ar": "خطّط للغد دون أن تنسى يومك. استمع قبل أن تجيب.",
+          "en": "Plan for tomorrow without forgetting today. Listen before responding."
+        },
+        {
+          "ar": "خطّط للغد دون أن تنسى يومك. اجعل اللطف أساس تعاملك.",
+          "en": "Plan for tomorrow without forgetting today. Let kindness guide your actions."
+        },
+        {
+          "ar": "خطّط للغد دون أن تنسى يومك. ابدأ بالمهمة الأهم.",
+          "en": "Plan for tomorrow without forgetting today. Start with the most important task."
+        },
+        {
+          "ar": "خطّط للغد دون أن تنسى يومك. راجع ما أنجزته بهدوء.",
+          "en": "Plan for tomorrow without forgetting today. Review your progress calmly."
+        },
+        {
+          "ar": "خطّط للغد دون أن تنسى يومك. ضع هدفاً واضحاً لخطوتك التالية.",
+          "en": "Plan for tomorrow without forgetting today. Set a clear next step."
+        },
+        {
+          "ar": "خطّط للغد دون أن تنسى يومك. رتّب وقتك قبل الانشغال.",
+          "en": "Plan for tomorrow without forgetting today. Plan your time before getting busy."
+        }
+      ],
+      "day": 29,
+      "words": {
+        "title": "تحدي الكلمات رقم 29",
+        "shared_letter": "أ",
+        "across": {
+          "clue": "طمأنينة وغياب الخوف",
+          "answer": "أمان"
+        },
+        "down": {
+          "clue": "علامة تبقى من شيء",
+          "answer": "أثر"
+        },
+        "instruction": "حل الكلمتين؛ تشتركان في الحرف الأول داخل المربع المشترك."
+      },
+      "differences": {
+        "title": "تحدي الفروقات رقم 29",
+        "image_original": "/assets/five-differences/day_29/original.jpg",
+        "image_differences": "/assets/five-differences/day_29/differences.jpg",
+        "find_count": 5,
+        "note": "قارن الصورتين واكتشف الفروقات الخمسة."
+      }
+    },
+    {
+      "date": "2027-01-11",
+      "horoscope": [
+        {
+          "ar": "اختم يومك بمراجعة ما تعلمته. دوّن فكرة تستحق التجربة.",
+          "en": "End your day by reviewing what you learned. Write down an idea worth trying."
+        },
+        {
+          "ar": "اختم يومك بمراجعة ما تعلمته. اطلب المعلومة من مصدر موثوق.",
+          "en": "End your day by reviewing what you learned. Seek information from a reliable source."
+        },
+        {
+          "ar": "اختم يومك بمراجعة ما تعلمته. تجنّب التسرع في الحكم.",
+          "en": "End your day by reviewing what you learned. Avoid rushing to judgment."
+        },
+        {
+          "ar": "اختم يومك بمراجعة ما تعلمته. شارك فكرة نافعة.",
+          "en": "End your day by reviewing what you learned. Share a useful idea."
+        },
+        {
+          "ar": "اختم يومك بمراجعة ما تعلمته. احتفل بتقدمك مهما كان بسيطاً.",
+          "en": "End your day by reviewing what you learned. Appreciate even small progress."
+        },
+        {
+          "ar": "اختم يومك بمراجعة ما تعلمته. استمع قبل أن تجيب.",
+          "en": "End your day by reviewing what you learned. Listen before responding."
+        },
+        {
+          "ar": "اختم يومك بمراجعة ما تعلمته. اجعل اللطف أساس تعاملك.",
+          "en": "End your day by reviewing what you learned. Let kindness guide your actions."
+        },
+        {
+          "ar": "اختم يومك بمراجعة ما تعلمته. ابدأ بالمهمة الأهم.",
+          "en": "End your day by reviewing what you learned. Start with the most important task."
+        },
+        {
+          "ar": "اختم يومك بمراجعة ما تعلمته. راجع ما أنجزته بهدوء.",
+          "en": "End your day by reviewing what you learned. Review your progress calmly."
+        },
+        {
+          "ar": "اختم يومك بمراجعة ما تعلمته. ضع هدفاً واضحاً لخطوتك التالية.",
+          "en": "End your day by reviewing what you learned. Set a clear next step."
+        },
+        {
+          "ar": "اختم يومك بمراجعة ما تعلمته. رتّب وقتك قبل الانشغال.",
+          "en": "End your day by reviewing what you learned. Plan your time before getting busy."
+        },
+        {
+          "ar": "اختم يومك بمراجعة ما تعلمته. امنح نفسك استراحة قصيرة.",
+          "en": "End your day by reviewing what you learned. Take a short restorative break."
+        }
+      ],
+      "day": 30,
+      "words": {
+        "title": "تحدي الكلمات رقم 30",
+        "shared_letter": "ب",
+        "across": {
+          "clue": "أداة تحدد الاتجاهات",
+          "answer": "بوصلة"
+        },
+        "down": {
+          "clue": "ابتسامة لطيفة",
+          "answer": "بسمة"
+        },
+        "instruction": "حل الكلمتين؛ تشتركان في الحرف الأول داخل المربع المشترك."
+      },
+      "differences": {
+        "title": "تحدي الفروقات رقم 30",
+        "image_original": "/assets/five-differences/day_30/original.jpg",
+        "image_differences": "/assets/five-differences/day_30/differences.jpg",
+        "find_count": 5,
+        "note": "قارن الصورتين واكتشف الفروقات الخمسة."
+      }
+    }
+  ]
+}

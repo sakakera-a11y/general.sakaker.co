@@ -1,21 +1,35 @@
 {
-  "id": "./",
-  "name": "SAKAKER",
+  "id": "/",
+  "name": "SAKAKER OFFICIAL",
   "short_name": "SAKAKER",
-  "description": "بوابة سكاكر",
-  "lang": "ar",
-  "dir": "rtl",
-  "start_url": "./",
-  "scope": "./",
+  "description": "سكاكر أوفيكل",
+  "start_url": "/?source=homescreen",
+  "scope": "/",
   "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
   "orientation": "any",
-  "background_color": "#061b21",
-  "theme_color": "#061b21",
+  "background_color": "#021218",
+  "theme_color": "#067b6a",
   "icons": [
     {
-      "src": "./sakaker-pwa.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
+      "src": "/sakaker-zamrud-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/sakaker-zamrud-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/ic_launcher_round.png",
+      "sizes": "512x512",
+      "type": "image/png",
       "purpose": "any"
     }
   ]
