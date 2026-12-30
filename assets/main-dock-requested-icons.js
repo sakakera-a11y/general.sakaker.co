@@ -455,15 +455,7 @@
    }
    html body #${DOCK_ID}>:empty,html body #${DOCK_ID}>[hidden],html body #${DOCK_ID}>[aria-hidden="true"]{display:none!important}
    html body #${DOCK_ID} .icon-card,html body #${DOCK_ID} .sakaker-utility-slot{margin-inline:0!important}
-   html body #sakChatIcon#sakChatIcon,
-   html body #${DOCK_ID} #sakChatIcon#sakChatIcon,
-   html body #${DOCK_ID} #sakThoughtsStoriesDockIcon#sakThoughtsStoriesDockIcon,
-   html body [data-sak-index-only="1"],
-   html body :is(#facebookVideoIcon,#shipIcon_new,#sakTitanicShipLauncher,#sakCreativeIcon,#castleStoriesIndexCard,#sakThoughtsStoriesDockIcon)[data-sak-index-only="1"]{
-    display:none!important;visibility:hidden!important;opacity:0!important;pointer-events:none!important;
-    width:0!important;height:0!important;min-width:0!important;min-height:0!important;
-    margin:0!important;padding:0!important;border:0!important;overflow:hidden!important;flex:0 0 0!important
-   }
+   /* Active launchers remain visible in the unified dock and on their assigned page positions. */
   `;
   (document.head||document.documentElement).appendChild(style);
  }
@@ -475,11 +467,14 @@
    dock.id=DOCK_ID;
    dock.setAttribute('role','group');
    dock.setAttribute('aria-label','أيقونات الموقع | Website icons');
-   dock.classList.add('sakaker-main-menu-collapsed');
+   dock.classList.add('sakaker-main-menu-open');
    document.body.appendChild(dock);
-  }else if(!dock.classList.contains('sakaker-main-menu-open')){
-   dock.classList.add('sakaker-main-menu-collapsed');
+  }else if(!dock.dataset.sakDockDefaultState){
+   dock.classList.remove('sakaker-main-menu-collapsed');
+   dock.classList.add('sakaker-main-menu-open');
   }
+  /* Set the default once; later manual close/open actions are respected. */
+  dock.dataset.sakDockDefaultState='ready';
   return dock;
  }
  function insideExcludedLayer(node){
