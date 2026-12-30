@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>فيديو أبوالقمر زمرد</title>
+<style>
+/* 📺 تنسيق الفيديوين */
+.video-top-container {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  z-index: 1;
+}
+.video-circle {
+  position: absolute;
+  top: 40px;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid rgba(0,255,255,0.8);
+  box-shadow: 0 0 20px #00ffff;
+  animation: pulse 3s infinite ease-in-out;
+}
+.video-circle.left { left: 40px; }
+.video-circle.right { right: 40px; }
+.video-circle iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+@keyframes pulse {
+  0% { box-shadow: 0 0 10px #00ffff; }
+  50% { box-shadow: 0 0 25px #00ffff; }
+  100% { box-shadow: 0 0 10px #00ffff; }
+}
+
+/* 🌌 خلفية زمردية */
+#video-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: -10;
+}
+#video-background iframe {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 120%;
+  height: 120%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  border: none;
+}
+.emerald-glow {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  background: radial-gradient(circle at center, rgba(80,200,120,0.15) 0%, rgba(0,0,0,0.85) 90%);
+  box-shadow: inset 0 0 100px 40px rgba(80,200,120,0.2);
+  z-index: -9;
+  animation: glowPulse 5s ease-in-out infinite;
+}
+@keyframes glowPulse {
+  0% { box-shadow: inset 0 0 80px 30px rgba(80,200,120,0.25); }
+  50% { box-shadow: inset 0 0 120px 50px rgba(80,200,120,0.35); }
+  100% { box-shadow: inset 0 0 80px 30px rgba(80,200,120,0.25); }
+}
+.icon-circle {
+  padding: 6px;
+  border-radius: 8px;
+  margin: 4px 0;
+  cursor: pointer;
+  text-align: center;
+  transition: 0.3s;
+}
+.icon-circle:hover {
+  background: rgba(0,255,255,0.2);
+}
+</style>
+</head>
+<body>
+
+<!-- 🎬 خلفية الفيديو الزمردي -->
+<div id="video-background">
+  <div id="player"></div>
+  <div class="emerald-glow"></div>
+</div>
+<script>
+  let tag = document.createElement('script');
+  tag.src = "https://www.youtube.com/iframe_api";
+  document.body.appendChild(tag);
+
+  let player;
+  function onYouTubeIframeAPIReady() {
+    player = new YT.Player('player', {
+      videoId: 'mWp02s6Mjhs',
+      playerVars: {
+        autoplay: 1,
+        mute: 1,
+        loop: 1,
+        playlist: 'mWp02s6Mjhs',
+        controls: 0,
+        showinfo: 0,
+        modestbranding: 1,
+        rel: 0
+      },
+      events: {
+        onReady: (event) => { event.target.mute(); event.target.playVideo(); }
+      }
+    });
+  }
+</script>
+
+<!-- 🎥 الفيديوين في الأعلى -->
+<div class="video-top-container">
+  <div class="video-circle left">
+    <iframe src="https://www.youtube.com/embed/n7eQejkXbnM?mute=1&autoplay=1&loop=1&playlist=n7eQejkXbnM"
+      frameborder="0" allowfullscreen></iframe>
+  </div>
+  <div class="video-circle right">
+    <iframe src="https://www.youtube.com/embed/zq6ohxTDNZY?mute=1&autoplay=1&loop=1&playlist=zq6ohxTDNZY"
+      frameborder="0" allowfullscreen></iframe>
+  </div>
+</div>
