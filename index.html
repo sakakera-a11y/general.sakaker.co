@@ -41,11 +41,18 @@
 #entry #gmt-time{font-size:35px;margin-top:6px}
 #entry #gmt-date{font-size:14px}
 #entry[hidden]{display:none}
+#entry .loginNav{display:flex;align-items:center;justify-content:space-between;margin:-14px 0 12px;gap:10px}
+#entry #businessLink{position:relative;isolation:isolate;display:grid;place-items:center;width:68px;height:68px;filter:drop-shadow(0 2px 4px #001826aa);border-radius:10px}
+#businessLink::before,#businessLink::after{content:"";position:absolute;inset:0;z-index:-2;clip-path:polygon(50% 0%,63% 32%,98% 35%,72% 58%,80% 95%,50% 76%,20% 95%,28% 58%,2% 35%,37% 32%);background:linear-gradient(145deg,#fff7c8,#e8b83f 48%,#fff0a1 75%,#8e5a13)}
+#businessLink::after{inset:3px;z-index:-1;background:linear-gradient(145deg,#153c42,#061a29)}
+#businessLink img{width:64%;height:64%;object-fit:cover;border-radius:50%}
+#entry #businessLink:hover,#entry #businessLink:focus-visible{filter:drop-shadow(0 0 7px #efc25996)}
+#entry #locale{display:inline-grid;place-items:center;min-height:44px;color:#acf8ff}
 </style>
 <main id="entry">
 <div id="bg1"></div><div id="bg2"></div>
 <section class="panel">
-<a id="locale" href="?lang=en" style="display:block;color:#acf8ff;margin-bottom:16px">English</a><small dir="ltr">GENERAL SAKAKER</small>
+<nav class="loginNav"><a id="locale" href="?lang=en">English</a><a id="businessLink" href="https://business.sakaker.co/" target="_blank" rel="noopener noreferrer" aria-label="سكاكر بزنس" title="سكاكر بزنس"><img width="44" height="44" decoding="async" fetchpriority="low" alt="" src="/file_00000000e530821086e1b6135c3db20e.png"></a></nav><small dir="ltr">GENERAL SAKAKER</small>
 <svg style="display:block;margin:24px auto 0" width="122" height="64" viewBox="0 0 122 64" aria-hidden="true">
 <rect x="1" y="1" width="120" height="62" rx="13" fill="#092344" stroke="#73e5ff88"/>
 <path d="M61 4V60" stroke="#fff7" stroke-dasharray="4 4"/>
@@ -402,8 +409,8 @@ if(!window.firebaseAuth?.currentUser)return;
  Object.assign(text.en,{title:pro?'Pong 3 — Aurora Arena':'Pong 3 — Classic',home:'Sign out',format:'Format',timed:'Timed match',seven:'First to 7',eleven:'First to 11',powerMatch:'Power rally (7 points)',local:'Local two-player',online:'Online play',onlineRules:'Online matches are timed (10 or 20 minutes). Choose the duration above.',powerLeft:'Power shot • Space',powerRight:'Power shot • K',chargeHelp:'Three returns charge your next power shot',player1:'Player 1',player2:'Player 2',computer:'Computer',target:'Target',help:'Solo: drag or use W/S or ↑/↓. Local: W/S on the left, ↑/↓ on the right, or drag your half of the court. P pauses. A gamepad stick also works.',idle:'Choose a solo match, local two-player or an online room.',sound:'Sound effects on',mute:'Sound effects off',guest:'Guest',host:'Host',hold:'Get ready!',record:'Local best rally'});
  Object.assign(text.ar,{adaptive:'يتكيّف مع مستواك',training:'تدريب موجّه',surface:'الملعب',aurora:'الشفق',sunset:'الغروب',jade:'الزمرد',screen:'ملء الشاشة',exitScreen:'تصغير الشاشة',again:'مباراة جديدة',replay:'إعادة آخر نقطة',returns:'الصدّات',peak:'أقصى سرعة',slow:'إعادة بطيئة',guide:'حرّك المضرب الأيسر نحو نهاية الخط المنقّط. أول من يسجل 7 نقاط يفوز.',screenFail:'تعذّر تفعيل ملء الشاشة'});
  Object.assign(text.en,{adaptive:'Adaptive',training:'Guided training',surface:'Court',aurora:'Aurora',sunset:'Sunset',jade:'Jade',screen:'Full screen',exitScreen:'Exit full screen',again:'Play again',replay:'Replay last point',returns:'Returns',peak:'Top speed',slow:'Slow replay',guide:'Move the left paddle to the end of the dotted line. First to 7 wins.',screenFail:'Full screen unavailable'});
- Object.assign(text.ar,{chat:'دردشة المباراة الخاصة',publicTitle:'الدردشة العامة',publicNote:'يرى جميع المسجّلين اسمك ورسالتك. لا تنشر رمز غرفتك الخاصة.',publicMessage:'اكتب رسالة عامة',publicFail:'تعذّر الاتصال بالدردشة العامة',publicEmpty:'لا توجد رسائل بعد',chatBusy:'انتظر قليلًا قبل الإرسال',chatFailed:'تعذّر الإرسال. حاول مجددًا.'});
- Object.assign(text.en,{chat:'Private match chat',publicTitle:'Public chat',publicNote:'All signed-in players can see your name and message. Keep private room codes out of chat.',publicMessage:'Write a public message',publicFail:'Public chat unavailable',publicEmpty:'No messages yet',chatBusy:'Wait a moment before sending again',chatFailed:'Could not send. Try again.'});
+ Object.assign(text.ar,{chat:'دردشة المباراة الخاصة',publicTitle:'الدردشة العامة',publicNote:'تظهر رسالتك واسمك للمسجّلين لمدة دقيقة. تبقى الرسالة محفوظة بعد اختفائها.',publicMessage:'اكتب رسالة عامة',publicFail:'تعذّر الاتصال بالدردشة العامة',publicEmpty:'لا توجد رسائل بعد',chatBusy:'انتظر قليلًا قبل الإرسال',chatFailed:'تعذّر الإرسال. حاول مجددًا.'});
+ Object.assign(text.en,{chat:'Private match chat',publicTitle:'Public chat',publicNote:'Signed-in players see your name and message for one minute. Messages stay stored after they disappear.',publicMessage:'Write a public message',publicFail:'Public chat unavailable',publicEmpty:'No messages yet',chatBusy:'Wait a moment before sending again',chatFailed:'Could not send. Try again.'});
  const lang=()=>document.documentElement.lang==='en'?'en':'ar',t=k=>text[lang()][k];
  const canvas=$('sakPongCourt'),ctx=canvas.getContext('2d');let statusKey='idle',statusExtra='',mode='',role='',room='',api,db,uid,unsubs=[],disconnectHook,lobbyDisconnectHook,lobbyUnsub=null,lobbyRooms={},chatCache={},heartbeat,offset=0,roomData=null,busy=false,generation=0,ended=false,endAt=0,lastFrame=0,lastSend=0,raf=0,lastChat=0,stateWritePending=false;
  const keys=new Set(),STATE_INTERVAL=45,clamp=Core.clamp,aiProfiles=Core.profiles;
@@ -578,16 +585,39 @@ if(!window.firebaseAuth?.currentUser)return;
  function commonStatus(key){const el=$('commonStatus');el.dataset.key=key;el.textContent=key?t(key):''}
  function openCommon(){
  if(commonOff)return;
- commonOff=api.onValue(api.query(api.ref(db,'publicChat'),api.limitToLast(50)),snap=>{
- const log=$('commonLog'),follow=log.scrollHeight-log.scrollTop-log.clientHeight<45;
- log.replaceChildren();snap.forEach(row=>{
- const m=row.val();if(!m||typeof m.text!=='string')return;
- const p=document.createElement('p'),name=document.createElement('b'),when=document.createElement('time'),body=document.createElement('div');
- name.dir=body.dir='auto';name.textContent=String(m.name||'Player').slice(0,30);
- if(Number.isFinite(m.timestamp))when.textContent=new Date(m.timestamp).toLocaleTimeString(lang(),{hour:'2-digit',minute:'2-digit'});
- body.textContent=m.text.slice(0,150);p.append(when,name,body);log.append(p)
- });if(follow)log.scrollTop=log.scrollHeight;commonStatus(log.childElementCount?'':'publicEmpty');$('commonSend').disabled=false;
- },()=>{commonStatus('publicFail');$('commonSend').disabled=true});
+ const log=$('commonLog'),ttl=60000;
+ let delta=0,clockReady=false,rows=[],timer,closed=false,loaded=false;
+ function redraw(){
+  clearTimeout(timer);
+  if(closed||!clockReady||!loaded)return;
+  const now=Date.now()+delta,follow=log.scrollHeight-log.scrollTop-log.clientHeight<45;
+  let nextExpiry=Infinity;
+  const batch=document.createDocumentFragment();
+  for(const m of rows){
+   const age=now-m.timestamp;
+   if(age>=ttl)continue;
+   if(age<0){if(age>=-5000)nextExpiry=Math.min(nextExpiry,-age);continue}
+   nextExpiry=Math.min(nextExpiry,ttl-age);
+   const p=document.createElement('p'),name=document.createElement('b'),when=document.createElement('time'),body=document.createElement('div');
+   name.dir=body.dir='auto';name.textContent=String(m.name||'Player').slice(0,30);
+   when.textContent=new Date(m.timestamp).toLocaleTimeString(lang(),{hour:'2-digit',minute:'2-digit'});
+   body.textContent=m.text.slice(0,150);p.append(when,name,body);batch.append(p)
+  }
+  log.replaceChildren(batch);
+  if(follow)log.scrollTop=log.scrollHeight;
+  commonStatus(log.childElementCount?'':'publicEmpty');
+  if(Number.isFinite(nextExpiry))timer=setTimeout(redraw,Math.max(1,Math.ceil(nextExpiry)));
+ }
+ const offClock=api.onValue(api.ref(db,'.info/serverTimeOffset'),snap=>{
+  delta=Number(snap.val())||0;clockReady=true;redraw()
+ });
+ const offMessages=api.onValue(api.query(api.ref(db,'publicChat'),api.limitToLast(50)),snap=>{
+  rows=[];snap.forEach(row=>{const m=row.val();if(m&&typeof m.text==='string'&&Number.isFinite(m.timestamp))rows.push(m)});
+  loaded=true;redraw();$('commonSend').disabled=false
+ },()=>{loaded=false;rows=[];clearTimeout(timer);log.replaceChildren();commonStatus('publicFail');$('commonSend').disabled=true});
+ document.addEventListener('visibilitychange',redraw);window.addEventListener('pageshow',redraw);
+ commonOff=()=>{closed=true;clearTimeout(timer);offClock();offMessages();rows=[];
+ document.removeEventListener('visibilitychange',redraw);window.removeEventListener('pageshow',redraw)};
  }
  $('commonForm').onsubmit=async e=>{
  e.preventDefault();const field=$('commonText'),message=field.value.trim(),user=window.firebaseAuth.currentUser;
@@ -832,6 +862,8 @@ messagingSenderId:"999891768564",
 appId:"1:999891768564:web:a652c41f9acfe7d0b93aa1",
 measurementId:"G-2SHJ6T8J23"};
 const el=id=>document.getElementById(id),en=document.documentElement.lang==='en',msg=(a,b)=>en?b:a;
+const businessLink=el('businessLink');
+businessLink.title=msg('سكاكر بزنس','Sakaker Business');businessLink.setAttribute('aria-label',businessLink.title);
 const other=new URL(location.href);other.searchParams.set('lang',en?'ar':'en');
 el('locale').href=other.href;el('locale').textContent=en?'العربية':'English';
 document.title='Pong Online';
