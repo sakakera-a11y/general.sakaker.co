@@ -14,7 +14,45 @@
 #commonLog time{font-size:.8em;opacity:.8;float:inline-end}
 #commonForm{display:flex;gap:5px;margin-top:8px}#commonText{min-width:0;flex:1}
 #commonStatus{color:#ffc986}
-</style></head><body><script>const pongQuery=new URLSearchParams(location.search);document.documentElement.dataset.pongEdition=pongQuery.get("edition")==="classic"?"classic":"arena";document.documentElement.lang=pongQuery.get("lang")==="en"?"en":"ar";document.documentElement.dir=document.documentElement.lang==="en"?"ltr":"rtl";</script><style>html,body{margin:0;min-height:100%;background:#041016;color:#fff;font-family:Tahoma,Arial,sans-serif}#back{position:fixed;top:10px;left:10px;z-index:2147483647;padding:10px 14px;border-radius:12px;border:1px solid #7fffd4;background:#092a2d;color:#fff;cursor:pointer}</style><button id="back" onclick="window.logoutGame()">↩ الرئيسية / Home</button><button id="pongGame-btn" style="position:fixed;top:70px;left:50%;transform:translateX(-50%);padding:12px 18px;z-index:10">🏓 PONG</button><style>#bg1, #bg2 {
+</style></head><body>
+<script id="sak-tv-recovery">
+(function(){
+ var tv=document.documentElement.hasAttribute('data-sak-tv') ||
+  /nadco|nadko|ben[ _-]?browser|open[ _-]?browser|puffin[ _-]?tv|been[ _-]?browser|browsehere|tv[ _-]?bro|smart[-_ ]?tv|tizen|web0s|webos|hbbtv|googletv|android[ _-]?tv|bravia|\bAFT[a-z0-9]+\b|\bTV\b/i.test(navigator.userAgent) ||
+  /[?&]tv=1(?:&|$)/.test(location.search);
+ if(!tv)return;
+ document.documentElement.setAttribute('data-sak-tv','1');
+ var panel=document.createElement('div');
+ panel.id='sakTvRecovery';
+ panel.style.cssText='position:fixed;top:0;right:0;left:0;z-index:2147483647;background:#062b3d;color:white;text-align:center;padding:15px;font:20px/1.6 Tahoma,Arial';
+ var en=document.documentElement.lang==='en'||/[?&]lang=en/.test(location.search);
+ panel.textContent=en?'Sakaker TV — Loading…':'سكاكر TV — جارٍ التحميل…';
+ document.body.appendChild(panel);
+ var count=0;
+ function visible(id){
+  var el=document.getElementById(id);
+  if(!el||el.disabled||!el.getClientRects().length)return false;
+  var css=getComputedStyle(el);
+  return css.visibility!=='hidden'&&css.opacity!=='0';
+ }
+ function check(){
+  if(visible('signin')||visible('sakPongSolo')){
+   panel.remove();return;
+  }
+  if(++count===40){
+   panel.textContent=en?'Loading is taking longer than expected. ':'تأخر تحميل الموقع. ';
+   var retry=document.createElement('a');
+   retry.href=location.href;retry.style.cssText='color:#ffdc73;padding:8px';
+   retry.textContent=en?'Reload':'إعادة التحميل';
+   retry.onclick=function(e){e.preventDefault();location.reload()};
+   panel.appendChild(retry);retry.focus();
+  }
+  if(count<120)setTimeout(check,300);
+ }
+ setTimeout(check,300);
+})();
+</script>
+<script>const pongQuery=new URLSearchParams(location.search);document.documentElement.dataset.pongEdition=pongQuery.get("edition")==="classic"?"classic":"arena";document.documentElement.lang=pongQuery.get("lang")==="en"?"en":"ar";document.documentElement.dir=document.documentElement.lang==="en"?"ltr":"rtl";</script><style>html,body{margin:0;min-height:100%;background:#041016;color:#fff;font-family:Tahoma,Arial,sans-serif}#back{position:fixed;top:10px;left:10px;z-index:2147483647;padding:10px 14px;border-radius:12px;border:1px solid #7fffd4;background:#092a2d;color:#fff;cursor:pointer}</style><button id="back" onclick="window.logoutGame()">↩ الرئيسية / Home</button><button id="pongGame-btn" style="position:fixed;top:70px;left:50%;transform:translateX(-50%);padding:12px 18px;z-index:10">🏓 PONG</button><style>#bg1, #bg2 {
     position: fixed;
     top: 0;
     left: 0;
@@ -695,7 +733,7 @@ if(!window.firebaseAuth?.currentUser)return;
  $('sakPongFormat').addEventListener('change',()=>{drawnTimer='';draw()});
  new MutationObserver(()=>{labels();controls();draw()}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
  labels();controls();draw();$('sakPongDifficulty').addEventListener('change',refreshAiOffset);$('sakPongDuration').addEventListener('change',()=>{drawnTimer='';draw()});
- arena.show();$('sakPongSolo').focus({preventScroll:true});reset();labels();controls();draw();ensureGameAccount().then(()=>{if(window.firebaseAuth?.currentUser)return startLobby()}).catch(()=>{});raf=requestAnimationFrame(frame);
+ if(typeof arena.show==='function')arena.show();else{arena.setAttribute('open','');arena.open=true;arena.style.display='block'}$('sakPongSolo').focus({preventScroll:true});reset();labels();controls();draw();ensureGameAccount().then(()=>{if(window.firebaseAuth?.currentUser)return startLobby()}).catch(()=>{});raf=requestAnimationFrame(frame);
  if(invitation){arena.querySelector('.sp-online').open=true;requestAnimationFrame(()=>$('spxJoinInvite')?.focus())}
 })();
 
@@ -889,18 +927,18 @@ async function boot(){
  window.firebaseAuth=auth;window.firebaseRTDB=getDatabase(app);
  try{await sdk.setPersistence(auth,sdk.browserLocalPersistence)}catch{}
 // Keep the Firebase callback in the TV tab even when window.opener is unavailable.
-const tvAuth = document.documentElement.hasAttribute('data-sak-tv') ||
-  /nadco|nadko|ben[ _-]?browser|been[ _-]?browser|browsehere|tv[ _-]?bro|smart[-_ ]?tv|tizen|web0s|webos|hbbtv|googletv|android[ _-]?tv|bravia|\bAFT[a-z0-9]+\b|\bTV\b/i.test(navigator.userAgent) ||
-  /[?&]tv=1(?:&|$)/.test(location.search);
+const tvAuth = document.documentElement.hasAttribute('data-sak-tv');
 const tvReturnKey = 'sak.tv.auth.pending.v1';
 let tvPopupFallback = false;
 async function signInForDevice(provider) {
   if (!tvAuth || tvPopupFallback) return sdk.signInWithPopup(auth, provider);
   try {
-    sessionStorage.setItem(tvReturnKey, '1');
-    return await sdk.signInWithRedirect(auth, provider);
+    sessionStorage.setItem('sak.tv.home', location.pathname+location.search+location.hash);
+    sessionStorage.setItem('sak.tv.start', provider.providerId);
+    location.assign('/tv-return.html'+(document.documentElement.lang==='en'?'?lang=en':''));
+    return;
   } catch (error) {
-    try { sessionStorage.removeItem(tvReturnKey); } catch {}
+    try { sessionStorage.removeItem('sak.tv.start'); } catch {}
     tvPopupFallback = true;
     throw error;
   }
@@ -930,7 +968,16 @@ async function finishTvLogin() {
  sdk.onAuthStateChanged(auth,user=>{
  if(!user){if(playing){document.body.hidden=true;location.reload();return}ms.disabled=btn.disabled=false;btn.focus({preventScroll:true});return}
  if(playing)return;
- playing=true;clearInterval(window.bgTimer);clearInterval(window.clockTimer);el('entry').hidden=true;startPong();
+ try{
+  startPong();
+  if(!el('sakPongArena')?.open)throw Error('Arena unavailable');
+  playing=true;clearInterval(window.bgTimer);clearInterval(window.clockTimer);el('entry').hidden=true;
+ }catch(error){
+  el('sakPongArena')?.remove();
+  note.textContent=msg('تعذر فتح اللعبة. أعد التحميل.','Game unavailable. Reload to retry.');
+  el('caption').textContent=msg('إعادة التحميل','Reload');
+  btn.disabled=false;btn.onclick=()=>location.reload();btn.focus();return;
+ }
  import(base+'analytics.js').then(async m=>{if(await m.isSupported())m.getAnalytics(app)}).catch(()=>{});
  });
  void finishTvLogin();
