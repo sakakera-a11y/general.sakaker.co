@@ -42,9 +42,17 @@
 #entry #gmt-date{font-size:14px}
 #entry[hidden]{display:none}
 #entry .loginNav{display:flex;align-items:center;justify-content:space-between;margin:-14px 0 12px;gap:10px}
-#entry #businessLink{position:relative;isolation:isolate;display:grid;place-items:center;width:68px;height:68px;filter:drop-shadow(0 2px 4px #001826aa);border-radius:10px}
-#businessLink::before,#businessLink::after{content:"";position:absolute;inset:0;z-index:-2;clip-path:polygon(50% 0%,63% 32%,98% 35%,72% 58%,80% 95%,50% 76%,20% 95%,28% 58%,2% 35%,37% 32%);background:linear-gradient(145deg,#fff7c8,#e8b83f 48%,#fff0a1 75%,#8e5a13)}
-#businessLink::after{inset:3px;z-index:-1;background:linear-gradient(145deg,#153c42,#061a29)}
+#entry #businessLink{display:flex;align-items:center;gap:3px;min-width:0;text-decoration:none;border-radius:10px;filter:drop-shadow(0 2px 4px #001826aa)}
+#entry .visitArrow{position:relative;isolation:isolate;box-sizing:border-box;display:grid;place-items:center;min-height:48px;min-width:0;padding:5px 12px;padding-inline-end:24px;color:#fff1b6;font:bold 14px/1.3 Tahoma,Arial,sans-serif;text-align:center;text-wrap:balance}
+#entry .visitArrow::before,#entry .visitArrow::after{position:absolute;content:"";inset:0;z-index:-2;clip-path:polygon(0 15%,calc(100% - 20px) 15%,calc(100% - 20px) 0,100% 50%,calc(100% - 20px) 100%,calc(100% - 20px) 85%,0 85%,6px 50%);background:linear-gradient(145deg,#fff7c8,#e8b83f 48%,#fff0a1 75%,#8e5a13)}
+#entry .visitArrow::after{inset:3px 3px 3px 2px;clip-path:polygon(1px 15%,calc(100% - 19px) 15%,calc(100% - 19px) 4%,100% 50%,calc(100% - 19px) 96%,calc(100% - 19px) 85%,1px 85%,7px 50%);z-index:-1;background:linear-gradient(145deg,#153c42,#061a29)}
+html[dir=rtl] #entry .visitArrow::before,html[dir=rtl] #entry .visitArrow::after{transform:scaleX(-1)}
+#entry #locale{flex:none}
+@media(max-width:395px){#entry .loginNav{gap:4px}#entry .visitArrow{font-size:12px;min-height:54px}#entry #businessLink .businessStar{width:56px;height:56px}}
+@media(max-width:320px){#entry .loginNav{flex-wrap:wrap;justify-content:center}}
+#entry .businessStar{flex:none;position:relative;isolation:isolate;display:grid;place-items:center;width:68px;height:68px;filter:drop-shadow(0 2px 4px #001826aa);border-radius:10px}
+.businessStar::before,.businessStar::after{content:"";position:absolute;inset:0;z-index:-2;clip-path:polygon(50% 0%,63% 32%,98% 35%,72% 58%,80% 95%,50% 76%,20% 95%,28% 58%,2% 35%,37% 32%);background:linear-gradient(145deg,#fff7c8,#e8b83f 48%,#fff0a1 75%,#8e5a13)}
+.businessStar::after{inset:3px;z-index:-1;background:linear-gradient(145deg,#153c42,#061a29)}
 #businessLink img{width:64%;height:64%;object-fit:cover;border-radius:50%}
 #entry #businessLink:hover,#entry #businessLink:focus-visible{filter:drop-shadow(0 0 7px #efc25996)}
 #entry #locale{display:inline-grid;place-items:center;min-height:44px;color:#acf8ff}
@@ -52,7 +60,7 @@
 <main id="entry">
 <div id="bg1"></div><div id="bg2"></div>
 <section class="panel">
-<nav class="loginNav"><a id="locale" href="?lang=en">English</a><a id="businessLink" href="https://business.sakaker.co/" target="_blank" rel="noopener noreferrer" aria-label="سكاكر بزنس" title="سكاكر بزنس"><img width="44" height="44" decoding="async" fetchpriority="low" alt="" src="/file_00000000e530821086e1b6135c3db20e.png"></a></nav><small dir="ltr">GENERAL SAKAKER</small>
+<nav class="loginNav"><a id="locale" href="?lang=en">English</a><a id="businessLink" href="https://business.sakaker.co/" target="_blank" rel="noopener noreferrer" aria-label="سكاكر بزنس" title="سكاكر بزنس"><span class="visitArrow">قم بزيارة هذا الموقع</span><span class="businessStar"><img width="44" height="44" decoding="async" fetchpriority="low" alt="" src="/file_00000000e530821086e1b6135c3db20e.png"></span></a></nav><small dir="ltr">GENERAL SAKAKER</small>
 <svg style="display:block;margin:24px auto 0" width="122" height="64" viewBox="0 0 122 64" aria-hidden="true">
 <rect x="1" y="1" width="120" height="62" rx="13" fill="#092344" stroke="#73e5ff88"/>
 <path d="M61 4V60" stroke="#fff7" stroke-dasharray="4 4"/>
@@ -863,7 +871,9 @@ appId:"1:999891768564:web:a652c41f9acfe7d0b93aa1",
 measurementId:"G-2SHJ6T8J23"};
 const el=id=>document.getElementById(id),en=document.documentElement.lang==='en',msg=(a,b)=>en?b:a;
 const businessLink=el('businessLink');
-businessLink.title=msg('سكاكر بزنس','Sakaker Business');businessLink.setAttribute('aria-label',businessLink.title);
+businessLink.title=msg('سكاكر بزنس','Sakaker Business');const visit=businessLink.querySelector('.visitArrow');
+visit.textContent=msg('قم بزيارة هذا الموقع','Visit this website');
+businessLink.setAttribute('aria-label',visit.textContent+' — '+businessLink.title);
 const other=new URL(location.href);other.searchParams.set('lang',en?'ar':'en');
 el('locale').href=other.href;el('locale').textContent=en?'العربية':'English';
 document.title='Pong Online';
