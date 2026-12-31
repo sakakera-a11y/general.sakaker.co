@@ -1,4 +1,4 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SAKAKER — Pong 3</title><style>
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pong Online</title><style>
 #sakPongArena #p3results:not([hidden]){display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:10px;margin:12px 0;color:#91efff}
 #sakPongArena #again{background:#8df6db!important;color:#071d2b!important}
 #sakPongArena #training{border-color:#ffcb83!important}
@@ -6,7 +6,15 @@
 #sakPongArena[data-in-match=true] .sp-settings label,#sakPongArena[data-in-match=true] #training,#sakPongArena[data-in-match=true] #sakPongSolo,#sakPongArena[data-in-match=true] #sakPongLocal{display:none!important}
 #sakPongArena[data-in-match=true] .sp-settings{justify-content:center}
 #sakPongArena [hidden]{display:none!important}
-</style><style>.tv-guide{display:none}@media(min-width:1200px){.tv-guide{display:block;color:#bbe9fd;font-size:1vw;margin:.6vh 0}}</style></head><body><script>const pongQuery=new URLSearchParams(location.search);document.documentElement.dataset.pongEdition=pongQuery.get("edition")==="classic"?"classic":"arena";document.documentElement.lang=pongQuery.get("lang")==="en"?"en":"ar";document.documentElement.dir=document.documentElement.lang==="en"?"ltr":"rtl";</script><style>html,body{margin:0;min-height:100%;background:#041016;color:#fff;font-family:Tahoma,Arial,sans-serif}#back{position:fixed;top:10px;left:10px;z-index:2147483647;padding:10px 14px;border-radius:12px;border:1px solid #7fffd4;background:#092a2d;color:#fff;cursor:pointer}</style><button id="back" onclick="window.logoutGame()">↩ الرئيسية / Home</button><button id="pongGame-btn" style="position:fixed;top:70px;left:50%;transform:translateX(-50%);padding:12px 18px;z-index:10">🏓 PONG</button><style>#bg1, #bg2 {
+</style><style>.tv-guide{display:none}@media(min-width:1200px){.tv-guide{display:block;color:#bbe9fd;font-size:1vw;margin:.6vh 0}}</style><style>
+#common{margin:14px 0;padding:12px;background:var(--pong-bg);border:1px solid var(--pong-line);border-radius:14px}
+#commonLog{max-height:24vh;overflow:auto;overflow-wrap:anywhere;scrollbar-width:thin}
+#commonLog p{background:var(--pong-surface);border-radius:9px;padding:9px;margin:6px 0}
+#commonLog b{color:var(--pong-accent);display:block;font-size:.9em}
+#commonLog time{font-size:.8em;opacity:.8;float:inline-end}
+#commonForm{display:flex;gap:5px;margin-top:8px}#commonText{min-width:0;flex:1}
+#commonStatus{color:#ffc986}
+</style></head><body><script>const pongQuery=new URLSearchParams(location.search);document.documentElement.dataset.pongEdition=pongQuery.get("edition")==="classic"?"classic":"arena";document.documentElement.lang=pongQuery.get("lang")==="en"?"en":"ar";document.documentElement.dir=document.documentElement.lang==="en"?"ltr":"rtl";</script><style>html,body{margin:0;min-height:100%;background:#041016;color:#fff;font-family:Tahoma,Arial,sans-serif}#back{position:fixed;top:10px;left:10px;z-index:2147483647;padding:10px 14px;border-radius:12px;border:1px solid #7fffd4;background:#092a2d;color:#fff;cursor:pointer}</style><button id="back" onclick="window.logoutGame()">↩ الرئيسية / Home</button><button id="pongGame-btn" style="position:fixed;top:70px;left:50%;transform:translateX(-50%);padding:12px 18px;z-index:10">🏓 PONG</button><style>#bg1, #bg2 {
     position: fixed;
     top: 0;
     left: 0;
@@ -386,7 +394,7 @@ if(!window.firebaseAuth?.currentUser)return;
  arena.innerHTML=`<header class="sp-row"><h2 id="sakPongTitle"></h2><a id="sakPongSwitch" class="sp-edition-switch"></a><button id="sakPongLanguage" type="button"></button><button id="sakPongAudio" type="button"></button><button id="screen" data-sp="screen"></button><button id="sakPongExit" type="button" data-sp="home"></button></header>
 <div class="sp-settings"><label><span data-sp="format"></span> <select id="sakPongFormat"><option value="timed" data-sp="timed"></option><option value="7" data-sp="seven"></option><option value="11" data-sp="eleven"></option><option value="power" data-sp="powerMatch"></option></select></label><label id="sakPongDurationWrap"><span data-sp="duration"></span> <select id="sakPongDuration"><option value="10">10</option><option value="20">20</option></select></label><label id="sakPongDifficultyWrap"><span data-sp="difficulty"></span> <select id="sakPongDifficulty"><option value="easy" data-sp="easy"></option><option value="normal" selected data-sp="normal"></option><option value="hard" data-sp="hard"></option><option value="adaptive" data-sp="adaptive"></option></select></label><label><span data-sp="surface"></span><select id="theme"><option data-sp="aurora" value="0"></option><option data-sp="sunset" value="1"></option><option data-sp="jade" value="2"></option></select></label>
 <button id="training" data-sp="training"></button><button id="sakPongSolo" data-sp="solo"></button><button id="sakPongLocal" data-sp="local"></button><button id="sakPongPause" type="button" data-sp="pause"></button><button id="sakPongLeave" data-sp="leave"></button></div>
-<div class="sp-layout"><div><div class="sp-scoreboard"><div class="sp-team" id="sakPongLeft"></div><div><div id="sakPongScore">0 : 0</div><div id="sakPongTimer">10:00</div></div><div class="sp-team" id="sakPongRight"></div></div><div id="sakPongStats"><span id="sakPongDifficultyLevel"></span><span id="sakPongSpeed"></span><span id="sakPongRally"></span><span id="sakPongBestRally"></span></div><div class="sp-charge" id="sakPongCharge" hidden><span class="sp-charge-hint" data-sp="chargeHelp"></span><progress id="sakPongChargeLeft" max="3" value="0"></progress><button id="sakPongPowerLeft" data-sp="powerLeft"></button><button id="sakPongPowerRight" data-sp="powerRight"></button><progress id="sakPongChargeRight" max="3" value="0"></progress></div><canvas id="sakPongCourt" width="800" height="500" tabindex="0"></canvas><div id="p3results" hidden><strong id="summary"></strong><button id="again" data-sp="again"></button><button id="replay" data-sp="replay"></button></div><div id="sakPongStatus" role="status"></div><p class="sp-help" data-sp="help"></p></div><details class="sp-online" open><summary data-sp="online"></summary><div id="sakPongAccountSlot"></div><p class="sp-help" data-sp="onlineRules"></p><div class="sp-row"><button id="sakPongCreate" data-sp="create"></button><input id="sakPongCode" maxlength="12" autocomplete="off" spellcheck="false" dir="ltr"><button id="sakPongJoin" data-sp="join"></button><button id="sakPongCopy" data-sp="copy"></button></div><section id="sakPongPublicLobby"><div class="sp-public-head"><b data-sp="publicRooms"></b><span id="sakPongPublicCount">0</span></div><form id="sakPongPublicForm"><input id="sakPongPublicCode" maxlength="12" autocomplete="off" spellcheck="false" dir="ltr"><button type="submit" data-sp="publishRoom"></button></form><div id="sakPongPublicList" aria-live="polite"></div><p data-sp="publicHint"></p></section><aside><b data-sp="chat"></b><div id="sakPongMessages" role="log" aria-live="polite"></div><form id="sakPongSendForm"><input id="sakPongMessage" maxlength="240" autocomplete="off"><button type="submit" data-sp="send"></button></form></aside></details></div>`;
+<div class="sp-layout"><div><div class="sp-scoreboard"><div class="sp-team" id="sakPongLeft"></div><div><div id="sakPongScore">0 : 0</div><div id="sakPongTimer">10:00</div></div><div class="sp-team" id="sakPongRight"></div></div><div id="sakPongStats"><span id="sakPongDifficultyLevel"></span><span id="sakPongSpeed"></span><span id="sakPongRally"></span><span id="sakPongBestRally"></span></div><div class="sp-charge" id="sakPongCharge" hidden><span class="sp-charge-hint" data-sp="chargeHelp"></span><progress id="sakPongChargeLeft" max="3" value="0"></progress><button id="sakPongPowerLeft" data-sp="powerLeft"></button><button id="sakPongPowerRight" data-sp="powerRight"></button><progress id="sakPongChargeRight" max="3" value="0"></progress></div><canvas id="sakPongCourt" width="800" height="500" tabindex="0"></canvas><div id="p3results" hidden><strong id="summary"></strong><button id="again" data-sp="again"></button><button id="replay" data-sp="replay"></button></div><div id="sakPongStatus" role="status"></div><p class="sp-help" data-sp="help"></p></div><details class="sp-online" open><summary data-sp="online"></summary><div id="sakPongAccountSlot"></div><p class="sp-help" data-sp="onlineRules"></p><div class="sp-row"><button id="sakPongCreate" data-sp="create"></button><input id="sakPongCode" maxlength="12" autocomplete="off" spellcheck="false" dir="ltr"><button id="sakPongJoin" data-sp="join"></button><button id="sakPongCopy" data-sp="copy"></button></div><section id="sakPongPublicLobby"><div class="sp-public-head"><b data-sp="publicRooms"></b><span id="sakPongPublicCount">0</span></div><form id="sakPongPublicForm"><input id="sakPongPublicCode" maxlength="12" autocomplete="off" spellcheck="false" dir="ltr"><button type="submit" data-sp="publishRoom"></button></form><div id="sakPongPublicList" aria-live="polite"></div><p data-sp="publicHint"></p></section><details id="common" open><summary data-sp="publicTitle"></summary><p class="sp-help" data-sp="publicNote"></p><div id="commonLog" role="log" aria-live="polite"></div><form id="commonForm"><input dir="auto" id="commonText" maxlength="150" required autocomplete="off"><button id="commonSend" data-sp="send" disabled></button></form><div id="commonStatus" role="status"></div></details><aside><b data-sp="chat"></b><div id="sakPongMessages" role="log" aria-live="polite"></div><form id="sakPongSendForm"><input id="sakPongMessage" maxlength="240" autocomplete="off"><button type="submit" data-sp="send"></button></form></aside></details></div>`;
  document.body.append(arena);
  const text={ar:{title:'🏓 بونج',duration:'المدة بالدقائق',difficulty:'الصعوبة',easy:'سهل',normal:'متوسط',hard:'صعب',level:'مستوى الصعوبة',speed:'سرعة الكرة',rally:'الرالي',best:'أفضل رالي',pause:'إيقاف مؤقت',resume:'متابعة',paused:'متوقف مؤقتًا',solo:'ضد الكمبيوتر',create:'إنشاء غرفة',join:'انضمام',copy:'نسخ الرمز',leave:'إنهاء / مغادرة',chat:'محادثة المباراة الخاصة',publicRooms:'الغرف العامة المتاحة',publishRoom:'نشر رقم الغرفة',publicHint:'هذه الخانة لأرقام الغرف فقط بدون محادثة عامة. أنشئ غرفتك ثم انسخ رقمها والصقه هنا ليظهر للجميع، وتبقى محادثة كل غرفة خاصة باللاعبين داخلها.',publicCode:'الصق رقم الغرفة هنا',publicEmpty:'لا توجد غرف منشورة حاليًا',copyPublic:'نسخ',roomPublished:'تم نشر رقم الغرفة للعامة',ownRoomOnly:'يمكنك نشر غرفة أنشأتها أنت وهي بانتظار لاعب فقط.',lobbyError:'تعذر تحديث الغرف العامة.',send:'إرسال',help:'حرّك المضرب بالسحب أو الفأرة أو ↑ ↓ / W S. صاحب الغرفة يسار، والضيف يمين. تنتهي المباراة حسب التوقيت حتى عند إخفاء الصفحة.',idle:'اختر التدريب أو أنشئ غرفة، ويمكنك نشر رقمها في الغرف العامة.',waiting:'بانتظار لاعب — رمز الغرفة: ',playing:'المباراة جارية',ended:'انتهت المباراة',offline:'انقطع اتصال أحد اللاعبين. أُوقفت المباراة.',error:'تعذر الاتصال. تحقق من تسجيل الدخول والإنترنت وقواعد غرف البونج في Firebase.',login:'سجّل الدخول أولًا ثم أعد المحاولة.',invalid:'الرمز غير صالح أو الغرفة ممتلئة أو منتهية.',busy:'جارٍ الاتصال…',copied:'تم نسخ الرمز',copyFail:'انسخ رمز الغرفة من الحقل يدويًا.',sound:'🔊 تشغيل صوت الخلفية',mute:'🔇 إيقاف الصوت',code:'رمز الغرفة',message:'اكتب رسالة…',draw:'تعادل',left:'فاز اللاعب الأيسر',right:'فاز اللاعب الأيمن'},en:{title:'🏓 Pong',duration:'Minutes',difficulty:'Difficulty',easy:'Easy',normal:'Normal',hard:'Hard',level:'Difficulty level',speed:'Ball speed',rally:'Rally',best:'Best rally',pause:'Pause',resume:'Resume',paused:'Paused',solo:'Vs computer',create:'Create room',join:'Join',copy:'Copy code',leave:'End / leave',chat:'Private match chat',publicRooms:'Public rooms available',publishRoom:'Publish room number',publicHint:'Room numbers only — no public chat. Create your room, copy its number and paste it here so everyone can see it; each room chat stays private to its two players.',publicCode:'Paste room number here',publicEmpty:'No rooms are published right now',copyPublic:'Copy',roomPublished:'Room number published publicly',ownRoomOnly:'You can publish only a room you created that is waiting for a player.',lobbyError:'Could not update public rooms.',send:'Send',help:'Drag, move the mouse, or use ↑ ↓ / W S. Host plays left; guest plays right. The match clock continues in background tabs.',idle:'Practice or create a room; you can publish its number in the public rooms board.',waiting:'Waiting for a player — room: ',playing:'Match in progress',ended:'Match ended',offline:'A player disconnected. The match has stopped.',error:'Connection failed. Check sign-in, internet and Firebase Pong room rules.',login:'Sign in first, then try again.',invalid:'Invalid code, or the room is full or closed.',busy:'Connecting…',copied:'Code copied',copyFail:'Copy the code manually from the field.',sound:'🔊 Play background audio',mute:'🔇 Stop audio',code:'Room code',message:'Type a message…',draw:'Draw',left:'Left player wins',right:'Right player wins'}};
  const edition=document.documentElement.dataset.pongEdition,pro=edition==='arena',Core=window.SakPongCore;
@@ -394,6 +402,8 @@ if(!window.firebaseAuth?.currentUser)return;
  Object.assign(text.en,{title:pro?'Pong 3 — Aurora Arena':'Pong 3 — Classic',home:'Sign out',format:'Format',timed:'Timed match',seven:'First to 7',eleven:'First to 11',powerMatch:'Power rally (7 points)',local:'Local two-player',online:'Online play',onlineRules:'Online matches are timed (10 or 20 minutes). Choose the duration above.',powerLeft:'Power shot • Space',powerRight:'Power shot • K',chargeHelp:'Three returns charge your next power shot',player1:'Player 1',player2:'Player 2',computer:'Computer',target:'Target',help:'Solo: drag or use W/S or ↑/↓. Local: W/S on the left, ↑/↓ on the right, or drag your half of the court. P pauses. A gamepad stick also works.',idle:'Choose a solo match, local two-player or an online room.',sound:'Sound effects on',mute:'Sound effects off',guest:'Guest',host:'Host',hold:'Get ready!',record:'Local best rally'});
  Object.assign(text.ar,{adaptive:'يتكيّف مع مستواك',training:'تدريب موجّه',surface:'الملعب',aurora:'الشفق',sunset:'الغروب',jade:'الزمرد',screen:'ملء الشاشة',exitScreen:'تصغير الشاشة',again:'مباراة جديدة',replay:'إعادة آخر نقطة',returns:'الصدّات',peak:'أقصى سرعة',slow:'إعادة بطيئة',guide:'حرّك المضرب الأيسر نحو نهاية الخط المنقّط. أول من يسجل 7 نقاط يفوز.',screenFail:'تعذّر تفعيل ملء الشاشة'});
  Object.assign(text.en,{adaptive:'Adaptive',training:'Guided training',surface:'Court',aurora:'Aurora',sunset:'Sunset',jade:'Jade',screen:'Full screen',exitScreen:'Exit full screen',again:'Play again',replay:'Replay last point',returns:'Returns',peak:'Top speed',slow:'Slow replay',guide:'Move the left paddle to the end of the dotted line. First to 7 wins.',screenFail:'Full screen unavailable'});
+ Object.assign(text.ar,{chat:'دردشة المباراة الخاصة',publicTitle:'الدردشة العامة',publicNote:'يرى جميع المسجّلين اسمك ورسالتك. لا تنشر رمز غرفتك الخاصة.',publicMessage:'اكتب رسالة عامة',publicFail:'تعذّر الاتصال بالدردشة العامة',publicEmpty:'لا توجد رسائل بعد',chatBusy:'انتظر قليلًا قبل الإرسال',chatFailed:'تعذّر الإرسال. حاول مجددًا.'});
+ Object.assign(text.en,{chat:'Private match chat',publicTitle:'Public chat',publicNote:'All signed-in players can see your name and message. Keep private room codes out of chat.',publicMessage:'Write a public message',publicFail:'Public chat unavailable',publicEmpty:'No messages yet',chatBusy:'Wait a moment before sending again',chatFailed:'Could not send. Try again.'});
  const lang=()=>document.documentElement.lang==='en'?'en':'ar',t=k=>text[lang()][k];
  const canvas=$('sakPongCourt'),ctx=canvas.getContext('2d');let statusKey='idle',statusExtra='',mode='',role='',room='',api,db,uid,unsubs=[],disconnectHook,lobbyDisconnectHook,lobbyUnsub=null,lobbyRooms={},chatCache={},heartbeat,offset=0,roomData=null,busy=false,generation=0,ended=false,endAt=0,lastFrame=0,lastSend=0,raf=0,lastChat=0,stateWritePending=false;
  const keys=new Set(),STATE_INTERVAL=45,clamp=Core.clamp,aiProfiles=Core.profiles;
@@ -460,7 +470,10 @@ if(!window.firebaseAuth?.currentUser)return;
  function remember(){if(!offline()||bestRally<=record)return;record=bestRally;try{localStorage.setItem('sak-pong-best-'+edition,String(record))}catch(e){}}
  function arm(side){if(power&&offline()&&!ended&&!paused&&charge[side]>=3){armed[side]=true;drawnStats='';controls();tone('power')}}
  function status(key,extra=''){statusKey=key;statusExtra=extra;$('sakPongStatus').textContent=t(key)+extra;}
- function labels(){arena.dir=lang()==='ar'?'rtl':'ltr';document.documentElement.dir=arena.dir;document.title='SAKAKER — '+t('title');$('sakPongLanguage').textContent=lang()==='ar'?'English':'العربية';$('sakPongSwitch').textContent=pro?(lang()==='ar'?'بونج كلاسيك':'Pong Classic'):(lang()==='ar'?'بونج 3':'Pong 3');$('sakPongSwitch').href='?edition='+(pro?'classic':'arena')+'&lang='+lang();drawnStats=drawnLevel=drawnTimer='';$('sakPongTitle').textContent=t('title');arena.querySelectorAll('[data-sp]').forEach(el=>el.textContent=t(el.dataset.sp));$('sakPongCode').placeholder=t('code');$('sakPongCode').setAttribute('aria-label',t('code'));$('sakPongPublicCode').placeholder=t('publicCode');$('sakPongPublicCode').setAttribute('aria-label',t('publicCode'));$('sakPongMessage').placeholder=t('message');$('sakPongMessage').setAttribute('aria-label',t('message'));$('sakPongExit').setAttribute('aria-label',t('home'));canvas.setAttribute('aria-label',t('help'));$('sakPongAudio').textContent=t(audio?'mute':'sound');renderLobby();status(statusKey,statusExtra);}
+ function labels(){
+ $('commonText').placeholder=t('publicMessage');$('commonText').setAttribute('aria-label',t('publicMessage'));
+ if($('commonStatus').dataset.key)$('commonStatus').textContent=t($('commonStatus').dataset.key);
+ arena.dir=lang()==='ar'?'rtl':'ltr';document.documentElement.dir=arena.dir;document.title='Pong Online';$('sakPongLanguage').textContent=lang()==='ar'?'English':'العربية';$('sakPongSwitch').textContent=pro?(lang()==='ar'?'بونج كلاسيك':'Pong Classic'):(lang()==='ar'?'بونج 3':'Pong 3');$('sakPongSwitch').href='?edition='+(pro?'classic':'arena')+'&lang='+lang();drawnStats=drawnLevel=drawnTimer='';$('sakPongTitle').textContent=t('title');arena.querySelectorAll('[data-sp]').forEach(el=>el.textContent=t(el.dataset.sp));$('sakPongCode').placeholder=t('code');$('sakPongCode').setAttribute('aria-label',t('code'));$('sakPongPublicCode').placeholder=t('publicCode');$('sakPongPublicCode').setAttribute('aria-label',t('publicCode'));$('sakPongMessage').placeholder=t('message');$('sakPongMessage').setAttribute('aria-label',t('message'));$('sakPongExit').setAttribute('aria-label',t('home'));canvas.setAttribute('aria-label',t('help'));$('sakPongAudio').textContent=t(audio?'mute':'sound');renderLobby();status(statusKey,statusExtra);}
  function controls(){
  $('training').disabled=!!mode||busy;
  $('p3results').hidden=!(offline()&&ended);
@@ -559,17 +572,40 @@ if(!window.firebaseAuth?.currentUser)return;
  const lobbyRoot=()=>api.ref(db,'pongLobbyV1');
  const lobbyPath=code=>api.ref(db,'pongLobbyV1/'+code);
  function renderLobby(){const box=$('sakPongPublicList');if(!box)return;box.replaceChildren();const rooms=Object.entries(lobbyRooms||{}).filter(([code,data])=>/^[A-F0-9]{12}$/.test(code)&&data&&data.status==='waiting').sort((a,b)=>(Number(b[1].created)||0)-(Number(a[1].created)||0)).slice(0,40);$('sakPongPublicCount').textContent=String(rooms.length);if(!rooms.length){const empty=document.createElement('div');empty.id='sakPongPublicEmpty';empty.textContent=t('publicEmpty');box.append(empty);return}for(const [code] of rooms){const item=document.createElement('div');item.className='sp-public-room';const value=document.createElement('code');value.textContent=code;const copy=document.createElement('button');copy.type='button';copy.textContent=t('copyPublic');copy.onclick=async()=>{try{await navigator.clipboard.writeText(code);$('sakPongCode').value=code;status('copied')}catch(e){$('sakPongCode').value=code;$('sakPongCode').focus();$('sakPongCode').select();status('copyFail')}};item.append(value,copy);box.append(item)}}
- function stopLobby(){if(lobbyUnsub){try{lobbyUnsub()}catch(e){}lobbyUnsub=null}lobbyRooms={};renderLobby();}
+ function stopLobby(){commonOff?.();commonOff=null;$('commonLog').replaceChildren();$('commonSend').disabled=true;if(lobbyUnsub){try{lobbyUnsub()}catch(e){}lobbyUnsub=null}lobbyRooms={};renderLobby();}
  function renderPrivateChat(){const box=$('sakPongMessages');if(!box)return;box.replaceChildren();const allowed=new Set([roomData?.host,roomData?.guest].filter(Boolean));Object.values(chatCache||{}).forEach(m=>{if(!allowed.has(m.uid))return;const p=document.createElement('p');p.textContent=String(m.name||'Player').slice(0,40)+': '+String(m.text||'').slice(0,240);box.append(p)});box.scrollTop=box.scrollHeight;}
- async function startLobby(){await connect();if(lobbyUnsub)return;lobbyUnsub=api.onValue(api.query(lobbyRoot(),api.limitToLast(50)),snap=>{lobbyRooms=snap.val()||{};renderLobby()},()=>{lobbyRooms={};renderLobby();if(!offline())status('lobbyError')});}
+ let commonOff=null,lastPublic=0;
+ function commonStatus(key){const el=$('commonStatus');el.dataset.key=key;el.textContent=key?t(key):''}
+ function openCommon(){
+ if(commonOff)return;
+ commonOff=api.onValue(api.query(api.ref(db,'publicChat'),api.limitToLast(50)),snap=>{
+ const log=$('commonLog'),follow=log.scrollHeight-log.scrollTop-log.clientHeight<45;
+ log.replaceChildren();snap.forEach(row=>{
+ const m=row.val();if(!m||typeof m.text!=='string')return;
+ const p=document.createElement('p'),name=document.createElement('b'),when=document.createElement('time'),body=document.createElement('div');
+ name.dir=body.dir='auto';name.textContent=String(m.name||'Player').slice(0,30);
+ if(Number.isFinite(m.timestamp))when.textContent=new Date(m.timestamp).toLocaleTimeString(lang(),{hour:'2-digit',minute:'2-digit'});
+ body.textContent=m.text.slice(0,150);p.append(when,name,body);log.append(p)
+ });if(follow)log.scrollTop=log.scrollHeight;commonStatus(log.childElementCount?'':'publicEmpty');$('commonSend').disabled=false;
+ },()=>{commonStatus('publicFail');$('commonSend').disabled=true});
+ }
+ $('commonForm').onsubmit=async e=>{
+ e.preventDefault();const field=$('commonText'),message=field.value.trim(),user=window.firebaseAuth.currentUser;
+ if(!user||!message||!api||$('commonSend').disabled)return;
+ if(Date.now()-lastPublic<1500){commonStatus('chatBusy');return}
+ lastPublic=Date.now();$('commonSend').disabled=true;
+ try{await api.push(api.ref(db,'publicChat'),{uid:user.uid,name:(user.displayName?.trim()||'Player').slice(0,30),text:message.slice(0,150),timestamp:api.serverTimestamp()});if(field.value.trim()===message)field.value='';commonStatus('')}
+ catch{commonStatus('chatFailed')}finally{$('commonSend').disabled=false}
+ };
+ async function startLobby(){await connect();openCommon();if(lobbyUnsub)return;lobbyUnsub=api.onValue(api.query(lobbyRoot(),api.limitToLast(50)),snap=>{lobbyRooms=snap.val()||{};renderLobby()},()=>{lobbyRooms={};renderLobby();if(!offline())status('lobbyError')});}
  async function removeLobbyCode(code){if(!api||!db||!/^[A-F0-9]{12}$/.test(code))return;try{await api.remove(lobbyPath(code))}catch(e){}}
- async function sendState(){if(!room||!api||stateWritePending)return;stateWritePending=true;const state=role==='host'?{x:clamp(ball.x,0,800),y:ball.y,left:y1,right:y2,a:scores[0],b:scores[1]}:{y:y2};try{await api.set(path(role==='host'?'state':'paddle'),state)}catch(e){finish('offline')}finally{stateWritePending=false}}
+ async function sendState(){if(!room||!api||stateWritePending||!endAt)return;stateWritePending=true;const state=role==='host'?{x:clamp(ball.x,0,800),y:ball.y,left:y1,right:y2,a:scores[0],b:scores[1]}:{y:y2};try{await api.set(path(role==='host'?'state':'paddle'),state)}catch(e){finish('offline')}finally{stateWritePending=false}}
  async function release(closeRemote=true){generation++;clearInterval(heartbeat);unsubs.forEach(fn=>fn());unsubs=[];replaying=0;const leavingRoom=room,leavingRole=role;if(disconnectHook){try{await disconnectHook.cancel()}catch(e){}disconnectHook=null}if(lobbyDisconnectHook){try{await lobbyDisconnectHook.cancel()}catch(e){}lobbyDisconnectHook=null}if(closeRemote&&leavingRoom&&api){if(leavingRole==='host')await removeLobbyCode(leavingRoom);try{await api.set(api.ref(db,'pongRoomsV1/'+leavingRoom+'/meta/status'),'closed')}catch(e){}}room='';mode='';role='';endAt=0;roomData=null;chatCache={};stateWritePending=false;$('sakPongMessages').replaceChildren();keys.clear();controls();}
  async function watch(token){
   unsubs.push(api.onValue(api.ref(db,'.info/serverTimeOffset'),s=>{offset=Number(s.val())||0}));
   disconnectHook=api.onDisconnect(path('meta/status'));await disconnectHook.set('closed');
   if(token!==generation)return;
-  unsubs.push(api.onValue(path('meta'),snap=>{if(token!==generation)return;const data=snap.val();if(!data){finish('offline');return}roomData=data;if(data.status==='closed'){finish('offline');return}if(data.guest&&data.start){endAt=data.start+data.minutes*60000;$('sakPongDuration').value=String(data.minutes);if(role==='host')removeLobbyCode(room);status('playing')}else status('waiting',room);renderPrivateChat();controls();},()=>finish('offline')));
+  unsubs.push(api.onValue(path('meta'),snap=>{if(token!==generation)return;const data=snap.val();if(!data){finish('offline');return}roomData=data;if(data.status==='closed'){finish('offline');return}if(data.guest&&data.start){if(!endAt){$('common').open=false;canvas.focus({preventScroll:true});canvas.scrollIntoView({block:'center'})}endAt=data.start+data.minutes*60000;$('sakPongDuration').value=String(data.minutes);if(role==='host')removeLobbyCode(room);status('playing')}else status('waiting',room);renderPrivateChat();controls();},()=>finish('offline')));
   unsubs.push(api.onValue(path(role==='host'?'paddle':'state'),snap=>{const s=snap.val();if(!s||token!==generation)return;if(role==='host'){if(Number.isFinite(s.y))y2=clamp(s.y,15,405)}else if([s.x,s.y,s.left,s.a,s.b].every(Number.isFinite)){netTarget={x:clamp(s.x,-10,810),y:clamp(s.y,0,500),left:clamp(s.left,15,405)};scores=[Math.max(0,s.a),Math.max(0,s.b)];}},()=>finish('offline')));
   unsubs.push(api.onValue(api.query(path('chat'),api.limitToLast(50)),snap=>{chatCache=snap.val()||{};renderPrivateChat()},()=>status('error')));
   unsubs.push(api.onValue(api.ref(db,'.info/connected'),s=>{if(s.val()===false&&endAt)finish('offline')}));
@@ -581,7 +617,9 @@ if(!window.firebaseAuth?.currentUser)return;
     $('sakPongCode').value=candidate;
     if(!/^[A-F0-9]{12}$/.test(candidate))throw Error('invalid');
     const metaRef=api.ref(db,'pongRoomsV1/'+candidate+'/meta');
-    const result=await api.runTransaction(metaRef,m=>{if(!m||m.status!=='waiting'||m.guest||m.host===uid)return;return {...m,guest:uid,status:'playing',start:api.serverTimestamp()};});
+    const current=await api.get(metaRef);
+    if(!current.exists())throw Error('invalid');
+    const result=await api.runTransaction(metaRef,m=>{if(!m)m=current.val();if(!m||m.status!=='waiting'||m.guest||m.host===uid)return;return {...m,guest:uid,status:'playing',start:api.serverTimestamp()};},{applyLocally:false});
     if(!result.committed||result.snapshot.val()?.guest!==uid)throw Error('invalid');
     room=candidate;role='guest';remoteSession=true;
    }else{
@@ -603,7 +641,12 @@ if(!window.firebaseAuth?.currentUser)return;
  $('sakPongCode').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();if(!busy&&!mode)online(true)}});
  $('sakPongPublicForm').onsubmit=async e=>{e.preventDefault();const code=$('sakPongPublicCode').value.trim().toUpperCase();if(!/^[A-F0-9]{12}$/.test(code)){status('invalid');return}try{await connect();const metaSnap=await api.get(api.ref(db,'pongRoomsV1/'+code+'/meta'));const meta=metaSnap.val();if(!meta||meta.host!==uid||meta.status!=='waiting'||meta.guest){status('ownRoomOnly');return}await api.set(lobbyPath(code),{code,status:'waiting',created:api.serverTimestamp()});if(room===code&&role==='host'){if(lobbyDisconnectHook){try{await lobbyDisconnectHook.cancel()}catch(err){}}lobbyDisconnectHook=api.onDisconnect(lobbyPath(code));await lobbyDisconnectHook.remove()}$('sakPongPublicCode').value='';status('roomPublished')}catch(err){status('lobbyError')}};
  $('sakPongCopy').onclick=async()=>{if(!room)return;try{await navigator.clipboard.writeText(room);$('sakPongCode').value=room;status('copied')}catch(e){$('sakPongCode').value=room;$('sakPongCode').focus();$('sakPongCode').select();status('copyFail')}};
- const updateShare=()=>{};
+ const updateShare=()=>{
+ const field=$('sakPongCode');field.readOnly=!!room;
+ if(room)field.value=room;
+ field.dataset.invitable=String(!!room&&role==='host'&&!endAt&&!ended&&!busy);
+ field.dispatchEvent(new Event('input'));
+ };
  const invitation=(new URL(location.href).searchParams.get('pongRoom')||'').replace(/[^A-Fa-f0-9]/g,'').slice(0,12).toUpperCase();
  if(/^[A-F0-9]{12}$/.test(invitation)){$('sakPongCode').value=invitation;}
  $('sakPongSendForm').onsubmit=async e=>{e.preventDefault();const message=$('sakPongMessage').value.trim();const me=window.firebaseAuth?.currentUser?.uid,allowed=me&&(me===roomData?.host||me===roomData?.guest);if(mode!=='online'||ended||!endAt||!allowed||!message||Date.now()-lastChat<1000)return;lastChat=Date.now();try{await api.push(path('chat'),{uid:me,name:String(window.firebaseAuth.currentUser.displayName||'Player').slice(0,40),text:message.slice(0,240),time:api.serverTimestamp()});$('sakPongMessage').value=''}catch(e){status('error')}};
@@ -615,7 +658,7 @@ if(!window.firebaseAuth?.currentUser)return;
  new MutationObserver(()=>{labels();controls();draw()}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
  labels();controls();draw();$('sakPongDifficulty').addEventListener('change',refreshAiOffset);$('sakPongDuration').addEventListener('change',()=>{drawnTimer='';draw()});
  arena.show();$('sakPongSolo').focus({preventScroll:true});reset();labels();controls();draw();ensureGameAccount().then(()=>{if(window.firebaseAuth?.currentUser)return startLobby()}).catch(()=>{});raf=requestAnimationFrame(frame);
- if(invitation)arena.querySelector('.sp-online').open=true;
+ if(invitation){arena.querySelector('.sp-online').open=true;requestAnimationFrame(()=>$('spxJoinInvite')?.focus())}
 })();
 
 ;
@@ -668,7 +711,7 @@ if(!window.firebaseAuth?.currentUser)return;
   joinButton.className = 'spx-join';
   joinButton.textContent = t('joinInvite');
   joinButton.title = t('joinInviteTitle');
-  joinButton.hidden = !inviteCode || codeInput.value.toUpperCase() !== inviteCode;
+  joinButton.hidden = codeInput.readOnly || !inviteCode || codeInput.value.toUpperCase() !== inviteCode;
   joinButton.addEventListener('click', () => document.getElementById('sakPongJoin')?.click());
   inviteButton.insertAdjacentElement('afterend', joinButton);
 
@@ -689,11 +732,11 @@ if(!window.firebaseAuth?.currentUser)return;
 
   let toastTimer;
   function refresh() {
-    const valid = /^[A-Fa-f0-9]{12}$/.test(codeInput.value.trim());
+    const valid = codeInput.dataset.invitable==='true' && /^[A-Fa-f0-9]{12}$/.test(codeInput.value.trim());
     inviteButton.disabled = !valid;
     inviteButton.title = valid ? t('inviteTitle') : t('inviteFirst');
     inviteButton.setAttribute('aria-label', t('inviteLabel'));
-    joinButton.hidden = !inviteCode || codeInput.value.toUpperCase() !== inviteCode;
+    joinButton.hidden = codeInput.readOnly || !inviteCode || codeInput.value.toUpperCase() !== inviteCode;
   }
   function notify(message) {
     toast.textContent = message;
@@ -743,7 +786,7 @@ if(!window.firebaseAuth?.currentUser)return;
       await copyText(url);
       notify(t('copied'));
     } catch {
-      notify(t('copyFallback'));
+      const manual=document.createElement('input');manual.readOnly=true;manual.value=url;manual.dir='ltr';manual.style.width='100%';inviteButton.after(manual);manual.select();manual.onblur=()=>manual.remove();
     }
   });
   codeInput.addEventListener('input', refresh);
@@ -781,7 +824,7 @@ measurementId:"G-2SHJ6T8J23"};
 const el=id=>document.getElementById(id),en=document.documentElement.lang==='en',msg=(a,b)=>en?b:a;
 const other=new URL(location.href);other.searchParams.set('lang',en?'ar':'en');
 el('locale').href=other.href;el('locale').textContent=en?'العربية':'English';
-document.title=msg('بونج 3 | تسجيل الدخول','Pong 3 | Sign in');
+document.title='Pong Online';
 if(en)el('msLabel').textContent='Sign in with Microsoft';
 const ms=el('ms'),btn=el('signin'),note=el('note');
 if(en){el('heading').textContent='Pong 3';el('intro').textContent='Sign in to play';el('caption').textContent='Sign in with Google'}
