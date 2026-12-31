@@ -17,11 +17,58 @@
 </style></head><body>
 <script id="sak-tv-recovery">
 (function(){
- var tv=document.documentElement.hasAttribute('data-sak-tv') ||
-  /nadco|nadko|ben[ _-]?browser|open[ _-]?browser|puffin[ _-]?tv|been[ _-]?browser|browsehere|tv[ _-]?bro|smart[-_ ]?tv|tizen|web0s|webos|hbbtv|googletv|android[ _-]?tv|bravia|\bAFT[a-z0-9]+\b|\bTV\b/i.test(navigator.userAgent) ||
+ var root=document.documentElement, ua=navigator.userAgent||'';
+ var tv=root.hasAttribute('data-sak-tv') ||
+  /nad[ck]o|be+in[ _-]?browser|bee?n[ _-]?browser|open[ _-]?browser|puffin[ _-]?tv|browsehere|tv[ _-]?bro|smart[-_ ]?tv|tizen|web[0o]s|hbbtv|google[ _-]?tv|android[ _-]?tv|bravia|\bAFT[a-z0-9]+\b|\bTV\b|netcast|viera|vidaa|hisense|leanback|crkey|aftmm|silk\/.*firetv/i.test(ua) ||
   /[?&]tv=1(?:&|$)/.test(location.search);
- if(!tv)return;
- document.documentElement.setAttribute('data-sak-tv','1');
+ if(!tv && /Android/i.test(ua) && !/Mobile|Tablet/i.test(ua) && navigator.maxTouchPoints===0){
+  tv=!!(window.matchMedia && matchMedia('(hover: none)').matches);
+ }
+ try{tv=tv||sessionStorage.getItem('sak.tv.remote')==='1'}catch(e){}
+ function activate(){
+  root.setAttribute('data-sak-tv','1');
+  try{sessionStorage.setItem('sak.tv.remote','1')}catch(e){}
+  var style=document.createElement('style');
+  style.textContent='html[data-sak-tv] body :focus{outline:3px solid #ffdf69!important;outline-offset:-3px!important}';
+  document.head.appendChild(style);
+ }
+ function remoteHint(e){
+  if(!/^(OK|Select|ChannelUp|ChannelDown|TVInput|ColorF0Red)$/.test(e.key)&&
+    ![10009,461,427,428].includes(e.keyCode)&&
+    !(/^Arrow/.test(e.key)&&navigator.maxTouchPoints===0&&window.matchMedia&&matchMedia('(pointer:none) and (hover:none)').matches))return;
+  window.removeEventListener('keydown',remoteHint,true);
+  activate();
+  window.dispatchEvent(new Event('sak-tv-ready'));
+  handleRemote(e);
+ }
+ function handleRemote(e){
+  if(e.defaultPrevented||e.altKey||e.metaKey||e.ctrlKey||e.isComposing)return;
+  var key=e.key,code=e.keyCode;
+  var back=/^(Back|GoBack|BrowserBack|Escape)$/.test(key)||code===10009||code===461;
+  var ok=/^(Enter|OK|Select|Accept)$/.test(key)||code===13;
+  var dir=/^Arrow(Up|Down|Left|Right)$/.test(key);
+  if(!ok&&!back&&!dir)return;
+  function take(){e.preventDefault();e.stopImmediatePropagation()}
+  function shown(n){
+   if(!n||n.disabled||!n.getClientRects().length||n.closest('[hidden],[inert],[aria-hidden="true"]'))return false;
+   var css=getComputedStyle(n);return css.visibility!=='hidden'&&css.opacity!=='0';
+  }
+  var current=document.activeElement;
+  // Pong owns arrows and gameplay. Map TV select to the focused menu control.
+  if(ok&&key!=='Enter'&&current&&current.matches('button,a[href],summary')&&shown(current)){
+   take();if(!e.repeat)current.click();
+  }
+  if(back&&key!=='Escape'&&shown(document.getElementById('sakPongLeave'))){
+   take();if(!e.repeat)document.getElementById('sakPongLeave').focus();
+  }
+ }
+ function install(){window.addEventListener('keydown',handleRemote,true)}
+ if(!tv){
+  window.addEventListener('keydown',remoteHint,true);
+  window.addEventListener('sak-tv-ready',install,{once:true});
+  return;
+ }
+ activate();install();
  var panel=document.createElement('div');
  panel.id='sakTvRecovery';
  panel.style.cssText='position:fixed;top:0;right:0;left:0;z-index:2147483647;background:#062b3d;color:white;text-align:center;padding:15px;font:20px/1.6 Tahoma,Arial';
@@ -927,11 +974,11 @@ async function boot(){
  window.firebaseAuth=auth;window.firebaseRTDB=getDatabase(app);
  try{await sdk.setPersistence(auth,sdk.browserLocalPersistence)}catch{}
 // Keep the Firebase callback in the TV tab even when window.opener is unavailable.
-const tvAuth = document.documentElement.hasAttribute('data-sak-tv');
+const tvAuth = () => document.documentElement.hasAttribute('data-sak-tv');
 const tvReturnKey = 'sak.tv.auth.pending.v1';
 let tvPopupFallback = false;
 async function signInForDevice(provider) {
-  if (!tvAuth || tvPopupFallback) return sdk.signInWithPopup(auth, provider);
+  if (!tvAuth() || tvPopupFallback) return sdk.signInWithPopup(auth, provider);
   try {
     sessionStorage.setItem('sak.tv.home', location.pathname+location.search+location.hash);
     sessionStorage.setItem('sak.tv.start', provider.providerId);
