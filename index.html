@@ -1,19 +1,12 @@
-
-<!DOCTYPE html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title></title>
-<style>
-  {
-    margin: 0;
-    padding: 0;
-    overflow: hidden;
-    font-family: Arial, sans-serif;
-    color: white;
-  }
-  #bg1, #bg2 {
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SAKAKER — Pong 3</title><style>
+#sakPongArena #p3results:not([hidden]){display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:10px;margin:12px 0;color:#91efff}
+#sakPongArena #again{background:#8df6db!important;color:#071d2b!important}
+#sakPongArena #training{border-color:#ffcb83!important}
+#sakPongArena #sakPongCourt{touch-action:none}
+#sakPongArena[data-in-match=true] .sp-settings label,#sakPongArena[data-in-match=true] #training,#sakPongArena[data-in-match=true] #sakPongSolo,#sakPongArena[data-in-match=true] #sakPongLocal{display:none!important}
+#sakPongArena[data-in-match=true] .sp-settings{justify-content:center}
+#sakPongArena [hidden]{display:none!important}
+</style><style>.tv-guide{display:none}@media(min-width:1200px){.tv-guide{display:block;color:#bbe9fd;font-size:1vw;margin:.6vh 0}}</style></head><body><script>const pongQuery=new URLSearchParams(location.search);document.documentElement.dataset.pongEdition=pongQuery.get("edition")==="classic"?"classic":"arena";document.documentElement.lang=pongQuery.get("lang")==="en"?"en":"ar";document.documentElement.dir=document.documentElement.lang==="en"?"ltr":"rtl";</script><style>html,body{margin:0;min-height:100%;background:#041016;color:#fff;font-family:Tahoma,Arial,sans-serif}#back{position:fixed;top:10px;left:10px;z-index:2147483647;padding:10px 14px;border-radius:12px;border:1px solid #7fffd4;background:#092a2d;color:#fff;cursor:pointer}</style><button id="back" onclick="window.logoutGame()">↩ الرئيسية / Home</button><button id="pongGame-btn" style="position:fixed;top:70px;left:50%;transform:translateX(-50%);padding:12px 18px;z-index:10">🏓 PONG</button><style>#bg1, #bg2 {
     position: fixed;
     top: 0;
     left: 0;
@@ -26,56 +19,35 @@
   }
   #bg1 { opacity: 1; }
   #bg2 { opacity: 0; }
-  .content {
-    position: relative;
-    z-index: 1;
-    padding: 20px;
-  }
+</style><style>
+#entry{position:relative;isolation:isolate;min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:20px;box-sizing:border-box;background:linear-gradient(145deg,#031727,#153953)}
+#entry:after{content:"";position:fixed;inset:0;background:linear-gradient(#04132888,#020b1ce0);z-index:-1}
+#entry .panel{box-sizing:border-box;width:min(412px,100%);text-align:center;border:1px solid #b5eeff42;border-radius:28px;padding:32px clamp(16px,5vw,38px);background:#06192bd9;box-shadow:0 26px 70px #00102199;backdrop-filter:blur(18px)}
+#entry small{font:700 11px Arial;letter-spacing:3px;color:#79f6dc}
+#entry h1{font-size:38px;margin:16px 0 6px}
+#entry p{font:15px/1.8 Tahoma,Arial;color:#d5e5f9;margin:0 0 20px}
+#entry button{display:flex;align-items:center;justify-content:center;gap:12px;font:bold 16px Arial;cursor:pointer;width:100%;border:0;background:white;color:#122537;min-height:50px;border-radius:14px}
+#entry button:disabled{opacity:.65;cursor:wait}
+#entry #note{margin:12px 0 0;color:#ffdf95;font-size:14px;overflow-wrap:anywhere}
+#entry #gmt-clock{margin-top:24px;padding:21px 0 0;border-top:1px solid #b5eeff35;width:100%}
+#entry #gmt-time{font-size:35px;margin-top:6px}
+#entry #gmt-date{font-size:14px}
+#entry[hidden]{display:none}
 </style>
-</head>
-<body>
-
-<div id="bg1"></div>
-<div id="bg2"></div>
-
-<div class="content">
-  <h1></h1>
-  <p></p>
-</div>
-
-<script>
-  const backgrounds = [
-    "https://cdn.pixabay.com/photo/2015/12/01/20/28/road-1072823_1280.jpg",
-    "https://cdn.pixabay.com/photo/2015/09/18/20/17/sunset-942308_1280.jpg"
-  ];
-  let index = 0;
-  let front = true;
-  const bg1 = document.getElementById('bg1');
-  const bg2 = document.getElementById('bg2');
-
-  function changeBackground() {
-    const nextImage = backgrounds[index];
-    if (front) {
-      bg2.style.backgroundImage = `url('${nextImage}')`;
-      bg2.style.opacity = 1;
-      bg1.style.opacity = 0;
-    } else {
-      bg1.style.backgroundImage = `url('${nextImage}')`;
-      bg1.style.opacity = 1;
-      bg2.style.opacity = 0;
-    }
-    front = !front;
-    index = (index + 1) % backgrounds.length;
-  }
-
-  bg1.style.backgroundImage = `url('${backgrounds[0]}')`;
-  index = 1;
-  setInterval(changeBackground, 10000);
-</script>
-
-</body>
-</html>
-
+<main id="entry">
+<div id="bg1"></div><div id="bg2"></div>
+<section class="panel">
+<a id="locale" href="?lang=en" style="display:block;color:#acf8ff;margin-bottom:16px">English</a><small dir="ltr">GENERAL SAKAKER</small>
+<svg style="display:block;margin:24px auto 0" width="122" height="64" viewBox="0 0 122 64" aria-hidden="true">
+<rect x="1" y="1" width="120" height="62" rx="13" fill="#092344" stroke="#73e5ff88"/>
+<path d="M61 4V60" stroke="#fff7" stroke-dasharray="4 4"/>
+<path d="M14 13V33" stroke="#50ffce" stroke-width="6" stroke-linecap="round"/>
+<path d="M108 31V51" stroke="#ff90bd" stroke-width="6" stroke-linecap="round"/>
+<path d="M29 16L75 35" stroke="#7bddff" stroke-dasharray="3 4"/><circle cx="80" cy="37" r="5" fill="white"/></svg>
+<h1 id="heading">بونج 3</h1><p id="intro">سجّل دخولك لبدء اللعب</p>
+<button id="signin" disabled><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.76h3.57c2.09-1.92 3.27-4.75 3.27-8.09Z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.29-2.66l-3.57-2.76c-.99.66-2.25 1.05-3.72 1.05-2.86 0-5.29-1.93-6.16-4.53H2.15v2.84A11 11 0 0 0 12 23Z"/><path fill="#FBBC05" d="M5.84 14.1a6.6 6.6 0 0 1 0-4.2V7.06H2.15a11 11 0 0 0 0 9.88Z"/><path fill="#EA4335" d="M12 5.37c1.62 0 3.06.56 4.2 1.64l3.15-3.15A10.55 10.55 0 0 0 12 1a11 11 0 0 0-9.85 6.06L5.84 9.9C6.71 7.3 9.14 5.37 12 5.37Z"/></svg><span id="caption">تسجيل الدخول باستخدام Google</span></button>
+<button id="ms" disabled style="margin-top:12px;background:#162943;color:white;border:1px solid #6883a2"><svg width="20" height="20" viewBox="0 0 21 21" aria-hidden="true"><path fill="#f25022" d="M0 0h10v10H0z"/><path fill="#7fba00" d="M11 0h10v10H11z"/><path fill="#00a4ef" d="M0 11h10v10H0z"/><path fill="#ffb900" d="M11 11h10v10H11z"/></svg><span id="msLabel">تسجيل الدخول باستخدام Microsoft</span></button>
+<p id="note" role="status"></p>
 <div id="gmt-clock">
     <div class="gmt-title">GREENWICH · GMT</div>
     <div id="gmt-time">00:00:00</div>
@@ -134,7 +106,7 @@
     const time = document.getElementById("gmt-time");
     const date = document.getElementById("gmt-date");
 
-    const formatter = new Intl.DateTimeFormat("ar-SA", {
+    const formatter = new Intl.DateTimeFormat(new URLSearchParams(location.search).get("lang")==="en"?"en-GB":"ar-SA", {
         timeZone: "UTC",
         calendar: "gregory",
         numberingSystem: "latn",
@@ -152,6 +124,695 @@
     }
 
     updateClock();
-    setInterval(updateClock, 1000);
+    window.clockTimer=setInterval(updateClock,1000);
 })();
 </script>
+</section></main><script>
+  const backgrounds = [
+    "https://cdn.pixabay.com/photo/2015/12/01/20/28/road-1072823_1280.jpg",
+    "https://cdn.pixabay.com/photo/2015/09/18/20/17/sunset-942308_1280.jpg"
+  ];
+  let index = 0;
+  let front = true;
+  const bg1 = document.getElementById('bg1');
+  const bg2 = document.getElementById('bg2');
+
+  function changeBackground() {
+    const nextImage = backgrounds[index];
+    if (front) {
+      bg2.style.backgroundImage = `url('${nextImage}')`;
+      bg2.style.opacity = 1;
+      bg1.style.opacity = 0;
+    } else {
+      bg1.style.backgroundImage = `url('${nextImage}')`;
+      bg1.style.opacity = 1;
+      bg2.style.opacity = 0;
+    }
+    front = !front;
+    index = (index + 1) % backgrounds.length;
+  }
+
+  bg1.style.backgroundImage = `url('${backgrounds[0]}')`;
+  index = 1;
+  window.bgTimer=setInterval(changeBackground,10000);
+</script>
+
+<style id="sak-pong-arena-style">
+#sakPongArena{position:fixed!important;inset:0!important;margin:auto!important;width:min(1180px,96vw)!important;height:min(840px,94dvh)!important;max-width:96vw!important;max-height:94dvh!important;padding:12px!important;box-sizing:border-box!important;border:1px solid #8fdba9!important;border-radius:18px!important;background:linear-gradient(145deg,#09261d,#102e36)!important;color:#ecfff1!important;overflow:auto!important;font:13px/1.6 Tahoma,Arial,sans-serif}
+#sakPongArena::backdrop{background:#00110ee8;backdrop-filter:blur(5px)}
+#sakPongArena:not([open]){display:none!important}
+#sakPongArena button,#sakPongArena input,#sakPongArena select{font:inherit;padding:8px;border:1px solid #81cbaa;border-radius:8px;background:#133d36;color:white;box-sizing:border-box;min-height:40px;max-width:100%}
+#sakPongArena button{cursor:pointer}#sakPongArena button:disabled{opacity:.45;cursor:default}
+#sakPongArena .sp-row{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-bottom:8px}
+#sakPongArena h2{font-size:18px;margin:0;flex:1}
+#sakPongArena .sp-layout{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:12px;direction:ltr}
+#sakPongCourt{width:100%;height:auto;aspect-ratio:8/5;display:block;touch-action:none;border-radius:12px;box-shadow:0 8px 25px #0007;outline-offset:3px}
+#sakPongArena aside{min-width:0;display:flex;flex-direction:column;gap:6px;max-height:520px}
+#sakPongMessages{flex:1;min-height:120px;max-height:320px;overflow:auto;overscroll-behavior:contain;background:#031c1e88;border:1px solid #a6cfbf44;border-radius:10px;padding:8px;overflow-wrap:anywhere}
+#sakPongMessages p{margin:0 0 8px;border-bottom:1px solid #ffffff18;padding-bottom:6px}
+#sakPongSendForm{display:flex;gap:4px}#sakPongMessage{min-width:0;flex:1}
+#sakPongStatus{min-height:24px;color:#ffe3a8}#sakPongScore{font-size:20px;font-weight:bold;font-variant-numeric:tabular-nums;direction:ltr}#sakPongDifficultyLevel{font-size:12px;color:#ffe58b;font-weight:bold;white-space:nowrap}#sakPongTimer{font-size:18px;font-variant-numeric:tabular-nums}
+#sakPongStats{display:flex;flex-wrap:wrap;gap:6px;margin:-2px 0 9px}
+#sakPongStats span{padding:4px 8px;border:1px solid #7fe7bc55;border-radius:999px;background:#031c1e88;color:#dfffee;font-size:11px;font-variant-numeric:tabular-nums}
+#sakPongPause{border-color:#ffe58b!important}#sakPongPause[hidden]{display:none!important}
+#sakPongPublicLobby{margin:10px 0 12px;padding:10px;border:1px solid #ffd54f99;border-radius:14px;background:linear-gradient(145deg,#082f63dd,#0b3f82dd);box-shadow:inset 0 0 20px #ffd54f18,0 0 16px #0d6efd22}
+#sakPongPublicLobby .sp-public-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:7px;color:#fff7bf}
+#sakPongPublicCount{min-width:28px;text-align:center;padding:2px 8px;border:1px solid #ffd54faa;border-radius:999px;background:#072b59;font-variant-numeric:tabular-nums;color:#fff}
+#sakPongPublicForm{display:flex;gap:6px;align-items:center;margin-bottom:7px}
+#sakPongPublicCode{flex:1;min-width:0;text-transform:uppercase;letter-spacing:.08em}
+#sakPongPublicList{display:flex;flex-wrap:wrap;gap:6px;min-height:42px;max-height:120px;overflow:auto;padding:6px;border:1px solid #ffd54f33;border-radius:10px;background:#061d3f99}
+#sakPongPublicList .sp-public-room{display:inline-flex;align-items:center;gap:5px;padding:4px 6px;border:1px solid #ffd54f66;border-radius:9px;background:#0b356d;direction:ltr}
+#sakPongPublicList code{font:700 12px/1.2 ui-monospace,Consolas,monospace;color:#fff29a;letter-spacing:.05em}
+#sakPongPublicList button{min-height:30px!important;padding:4px 7px!important;font-size:11px!important}
+#sakPongPublicEmpty{width:100%;text-align:center;color:#cde2ff;padding:6px}
+#sakPongPublicLobby>p{margin:7px 0 0;color:#dbeaff;font-size:11px}
+#sakPongAudioFrame{position:absolute!important;width:1px!important;height:1px!important;opacity:0!important;pointer-events:none!important;left:0!important;bottom:0!important}
+@media(max-width:720px){#sakPongArena .sp-layout{grid-template-columns:1fr}#sakPongArena aside{max-height:230px}#sakPongMessages{min-height:70px}#sakPongArena{padding:8px!important}#sakPongArena button{font-size:11px}#sakPongPublicForm{flex-wrap:wrap}#sakPongPublicCode{flex:1 1 180px}#sakPongPublicList{max-height:96px}}
+html body #sakakerAllIconsDock#sakakerAllIconsDock#sakakerAllIconsDock .sak-shore-gull[data-sak-gull-colored="true"]::before{background-image:var(--sak-colored-gull)!important;animation:none!important}
+</style>
+<script type="module"></script>
+<style>
+/* Two original visual identities; responsive court-first layout. */
+:root{color-scheme:dark;--pong-bg:#061710;--pong-surface:#112b20;--pong-line:#47684e;--pong-accent:#e0ca84;--pong-ink:#eff7eb;--pong-muted:#b3c5b5}
+:root[data-pong-edition=arena]{--pong-bg:#090d21;--pong-surface:#161d37;--pong-line:#3a4f73;--pong-accent:#85e9ff;--pong-ink:#f3f7ff;--pong-muted:#bdc6df}
+html,body{background:var(--pong-bg)!important;color:var(--pong-ink);margin:0!important;min-height:100%;font-family:system-ui,Tahoma,Arial,sans-serif}
+#sakPongArena{position:relative!important;inset:auto!important;margin:0 auto!important;width:min(1280px,100%)!important;max-width:none!important;height:auto!important;max-height:none!important;min-height:100dvh;padding:clamp(12px,2.3vw,30px)!important;border:0!important;border-radius:0!important;background:radial-gradient(ellipse at 85% 0%,var(--pong-surface),transparent 60%),var(--pong-bg)!important;box-shadow:none!important;color:var(--pong-ink)!important;font:14px/1.45 system-ui,Tahoma,Arial,sans-serif!important;overflow:visible!important}
+#sakPongArena::backdrop{background:var(--pong-bg)}
+#sakPongArena .sp-row{gap:9px;margin:0 0 14px}
+#sakPongArena h2{font-size:clamp(23px,4vw,34px);font-weight:780;color:var(--pong-ink)!important;letter-spacing:-.04em}
+#sakPongArena button,#sakPongArena input,#sakPongArena select{border:1px solid var(--pong-line)!important;background:var(--pong-surface)!important;color:var(--pong-ink)!important;border-radius:9px!important;min-height:44px!important;padding:9px 12px!important;font-size:13px!important}
+#sakPongArena button:hover:not(:disabled){border-color:var(--pong-accent)!important;background:color-mix(in srgb,var(--pong-surface),var(--pong-accent) 13%)!important}
+#sakPongArena button:focus-visible,#sakPongArena select:focus-visible,#sakPongCourt:focus-visible,#sakPongArena input:focus-visible{outline:3px solid var(--pong-accent);outline-offset:3px}
+#sakPongArena #sakPongSolo,#sakPongArena #sakPongLocal{background:var(--pong-accent)!important;color:#091519!important;border-color:var(--pong-accent)!important;font-weight:750}
+#sakPongArena .sp-settings{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px;border:1px solid var(--pong-line);border-radius:12px;background:var(--pong-surface);margin-bottom:12px}
+#sakPongArena .sp-network{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#sakPongArena .sp-network summary,#sakPongArena .sp-online summary{cursor:pointer;color:var(--pong-accent);font-weight:700;margin-bottom:10px}
+#sakPongArena .sp-layout{grid-template-columns:minmax(0,1fr);gap:16px;direction:initial}
+#sakPongArena .sp-layout>div{min-width:0}
+#sakPongCourt{background:var(--pong-surface);border:1px solid var(--pong-line);box-sizing:border-box;border-radius:12px!important;width:100%;max-height:64dvh;object-fit:contain;box-shadow:0 12px 44px #0005;touch-action:none}
+#sakPongArena .sp-scoreboard{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;direction:ltr;gap:12px;border:1px solid var(--pong-line);border-radius:12px;padding:10px 15px;margin:12px 0 7px;background:var(--pong-surface);text-align:center}
+#sakPongArena .sp-scoreboard .sp-team{color:var(--pong-muted);font-weight:700;font-size:12px}
+#sakPongScore{font-size:clamp(27px,5.5vw,48px);line-height:1.15;font-weight:800;letter-spacing:.06em}
+#sakPongTimer{color:var(--pong-muted);font-size:17px;font-weight:650}
+#sakPongStats{margin:0 0 8px;justify-content:center}
+#sakPongStats span{border-radius:6px;border-color:var(--pong-line)!important;background:var(--pong-surface)!important;color:var(--pong-muted)!important}
+#sakPongStatus{color:var(--pong-accent)!important;text-align:center;margin:6px 0;min-height:22px}
+#sakPongArena .sp-online{margin-top:14px;border:1px solid var(--pong-line);padding:12px;border-radius:12px;background:var(--pong-surface)}
+#sakPongPublicLobby{background:var(--pong-bg)!important;border-color:var(--pong-line)!important;box-shadow:none!important}
+#sakPongArena aside{max-height:unset;border:1px solid var(--pong-line);border-radius:10px;padding:10px}
+#sakPongMessages{background:var(--pong-bg)!important;max-height:160px;min-height:72px}
+#sakPongArena .sp-charge{display:flex;gap:8px;align-items:center;justify-content:center;margin:8px 0}
+#sakPongArena .sp-charge[hidden],#sakPongArena [hidden]{display:none!important}
+#sakPongArena progress{width:min(160px,35vw);accent-color:var(--pong-accent)}
+#sakPongArena .sp-help{color:var(--pong-muted);font-size:12px;margin:10px 0}
+#sakPongArena .sp-edition-switch{font-size:12px;color:var(--pong-muted);text-decoration:none;border-bottom:1px solid var(--pong-line);padding:8px 0}
+#sakPongArena .sp-network .sp-row{margin-bottom:8px}
+#sakPongArena .sp-account{color:var(--pong-muted);font-size:12px}
+#back,#pongGame-btn{display:none!important}
+@media(min-width:960px){#sakPongArena .sp-layout{grid-template-columns:minmax(0,1fr) minmax(260px,300px)}#sakPongArena[data-in-match=true] .sp-layout{grid-template-columns:minmax(0,1fr)}#sakPongArena .sp-online{margin:0}#sakPongArena[data-in-match=true] .sp-online{margin-top:8px}}
+@media(max-width:600px){#sakPongArena{padding:10px!important}#sakPongArena .sp-row{gap:6px;margin-bottom:8px}#sakPongArena .sp-settings{gap:7px;padding:8px;margin-bottom:6px}#sakPongArena .sp-settings label{font-size:11px}#sakPongArena .sp-scoreboard{padding:6px;gap:5px}#sakPongArena button,#sakPongArena input,#sakPongArena select{padding:7px 8px!important;font-size:12px!important}#sakPongArena h2{flex:1 1 100%}#sakPongCourt{max-height:unset}}
+@media(prefers-reduced-motion:reduce){#sakPongArena *{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+#sakPongCourt{width:min(100%,calc(64dvh * 1.6));margin-inline:auto;max-height:none}
+@media(max-width:600px){#sakPongCourt{width:100%}}
+
+#sakPongArena .sp-charge{flex-wrap:wrap}
+#sakPongArena .sp-charge-hint{color:var(--pong-muted);font-size:12px;flex:1 1 100%;text-align:center}
+@media(min-width:601px){#sakPongArena[data-in-match=true] #sakPongCourt{width:min(100%,calc(max(230px,100dvh - 350px) * 1.6))}}
+
+</style>
+<style>
+html body :is(#entry,#sakPongArena) :is(a,button,input,select,summary):focus{outline:4px solid #ffda75!important;outline-offset:3px;box-shadow:0 0 18px #ffcf5088!important}
+@media(min-width:1200px) and (min-height:680px){
+#entry .panel{zoom:var(--tvzoom,1)}
+#sakPongArena{width:98vw!important;padding:1.5vh 1vw!important;font-size:clamp(16px,1.15vw,44px)!important}
+#sakPongArena h2{font-size:1.9vw}
+#sakPongArena :is(button,input,select),#sakPongArena .sp-edition-switch,#sakPongArena .sp-help,#sakPongArena .sp-charge-hint,#sakPongArena .sp-scoreboard .sp-team,#sakPongArena #sakPongStats span,#sakPongArena #sakPongTimer{font-size:clamp(15px,1.07vw,46px)!important}
+#sakPongArena :is(button,input,select){padding:.48vw .7vw!important;min-height:4.6vh!important}
+#sakPongArena .sp-layout{grid-template-columns:minmax(0,1fr) 25vw}
+#sakPongArena #sakPongScore{font-size:3vw}
+#sakPongArena[data-active=true] .sp-layout{grid-template-columns:minmax(0,1fr)}
+#sakPongArena[data-active=true] .sp-layout>div{display:grid;grid-template-columns:minmax(0,1fr) 22vw;direction:ltr;column-gap:1.3vw;align-content:start;grid-template-rows:repeat(6,auto) 1fr}
+#sakPongArena[data-active=true] .sp-layout>div>:not(canvas){grid-column:2;align-self:start;overflow-wrap:anywhere}
+#sakPongArena[dir=rtl][data-active=true] .sp-layout>div>:not(canvas,.sp-scoreboard){direction:rtl}
+#sakPongArena[data-active=true] #sakPongCourt{grid-row:1/9;grid-column:1;width:min(100%,126vh)!important;align-self:start;margin:0 auto}
+#sakPongArena[data-active=true] .sp-settings{padding:.35vh;margin-bottom:1.1vh}
+#sakPongArena[data-active=true] header{margin-bottom:1vh}
+#sakPongArena[data-active=true] .sp-scoreboard{margin-top:0;grid-template-columns:1fr 1fr;gap:.4vh}
+#sakPongArena[data-active=true] .sp-scoreboard>div:nth-child(2){grid-column:1/3;grid-row:1}
+#sakPongArena[data-active=true] .sp-charge progress{width:7vw}
+#sakPongArena[data-active=true] .sp-charge{gap:.4vw}
+#sakPongArena[data-active=true] #sakPongStats{gap:.4vw}
+#sakPongArena[data-active=true] .sp-settings label,#sakPongArena[data-active=true] :is(#training,#sakPongSolo,#sakPongLocal){display:none!important}
+}
+</style>
+<script type="module">
+function scaleLogin(){document.documentElement.style.setProperty('--tvzoom',Math.max(1,Math.min(innerWidth/1450,innerHeight/760)))}
+scaleLogin();addEventListener('resize',scaleLogin);
+function navigate(dir){
+ const root=document.getElementById('sakPongArena')||document.getElementById('entry');
+ const options=[...root.querySelectorAll('button:enabled,select:enabled,a[href],summary,input:enabled,canvas')].filter(n=>n.getClientRects().length&&n.offsetWidth>0);
+ let a=document.activeElement;
+ if(!options.includes(a)){(root.querySelector('#sakPongSolo:enabled')||root.querySelector('#signin:enabled')||options[0])?.focus();return}
+ if(a.tagName==='SELECT'&&(dir==='Left'||dir==='Right')){
+  const next=a.selectedIndex+(dir==='Right'?1:-1);
+ if(next>=0&&next<a.options.length){a.selectedIndex=next;
+  a.dispatchEvent(new Event('change',{bubbles:true}));return}
+ }
+ const r=a.getBoundingClientRect(),v=dir==='Up'||dir==='Down',sign=dir==='Up'||dir==='Left'?-1:1;
+ let best=null,dist=Infinity;
+ for(const n of options){if(n===a)continue;const b=n.getBoundingClientRect(),x=b.left+b.width/2-r.left-r.width/2,y=b.top+b.height/2-r.top-r.height/2,d=sign*(v?y:x),cross=Math.abs(v?x:y);
+ if(d<3)continue;const score=d+cross*2.2;if(score<dist){dist=score;best=n}}
+ if(!best){const i=options.indexOf(a);best=options[(i+sign+options.length)%options.length]}
+ best?.focus()
+}
+document.addEventListener('keydown',e=>{
+ const a=document.activeElement;
+ if(a?.tagName==='INPUT')return;
+ if(a?.tagName==='CANVAS'&&a.closest('[data-active=true]:not([data-ended=true])')){
+ if(e.key==='Enter'||e.key==='MediaPlayPause'){e.preventDefault();if(!e.repeat)document.getElementById('sakPongPause')?.click();return}
+ if(e.key==='ArrowUp'||e.key==='ArrowDown')return;
+ if(e.key==='ArrowRight'){e.preventDefault();document.getElementById('sakPongPowerLeft')?.click();return}
+ if(e.key==='ArrowLeft'){e.preventDefault();if(!a.closest('[data-paused=true]'))document.getElementById('sakPongPause')?.click();document.getElementById('sakPongLeave')?.focus();return}
+ }
+ if(/^Arrow(Up|Down|Left|Right)$/.test(e.key)){e.preventDefault();e.stopPropagation();navigate(e.key.slice(5))}
+},true);
+let oldPad=[],padLoop=false;
+function padMenu(){
+ let pads=[];try{pads=Array.from(navigator.getGamepads?.()||[]).filter(Boolean)}catch{}
+ if(!pads.length){padLoop=false;oldPad=[];return}
+ const p=pads[0],held=i=>!!p.buttons[i]?.pressed,active=document.querySelector('#sakPongArena[data-active=true]:not([data-ended=true])'),court=document.getElementById('sakPongCourt');
+ const now=[held(12)||p.axes[1]<-.6,held(13)||p.axes[1]>.6,held(14)||p.axes[0]<-.6,held(15)||p.axes[0]>.6,held(0),held(9),!!pads[1]?.buttons[0]?.pressed,held(1)];
+ const edge=i=>now[i]&&!oldPad[i];
+ if(active&&active.dataset.paused!=='true'){
+ if(edge(5))document.getElementById('sakPongPause').click();
+ if(edge(4))document.getElementById('sakPongPowerLeft').click();
+ if(edge(6))document.getElementById('sakPongPowerRight').click();
+ if(edge(7)){const pause=document.getElementById('sakPongPause');if(!pause.disabled&&!active.matches('[data-paused=true]'))pause.click();document.getElementById('sakPongLeave').focus()}
+ }else{
+ if(active&&edge(5))document.getElementById('sakPongPause').click();
+ ['Up','Down','Left','Right'].forEach((d,i)=>{if(edge(i))navigate(d)});
+ if(edge(4)){if(active&&document.activeElement===court)document.getElementById('sakPongPause').click();else if(document.activeElement===document.body)navigate('Down');else document.activeElement.click()}
+ }
+ oldPad=now;requestAnimationFrame(padMenu)
+}
+addEventListener('gamepadconnected',()=>{if(!padLoop){padLoop=true;padMenu()}});
+
+function startPong(){
+if(!window.firebaseAuth?.currentUser)return;
+
+/* Sakaker Pong — deterministic, swept ball physics shared by both editions. */
+(function(root,factory){
+  const engine=factory();
+  if(typeof module==='object'&&module.exports)module.exports=engine;
+  else root.SakPongCore=engine;
+})(typeof globalThis!=='undefined'?globalThis:this,()=>{
+  'use strict';
+  const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+  const bounds={top:19,bottom:481,left:58,right:742,paddleHeight:80,radius:8,width:800,height:500};
+  const profiles={easy:{speed:205,error:95,lookAhead:.55},normal:{speed:325,error:44,lookAhead:.8},hard:{speed:450,error:16,lookAhead:1}};
+  function reflectY(y){
+    const span=bounds.bottom-bounds.top;
+    const n=((y-bounds.top)%(span*2)+span*2)%(span*2);
+    return bounds.top+(n>span?span*2-n:n);
+  }
+  function predict(ball,face=bounds.right,lookAhead=1){
+    if(ball.vx<=0)return 250;
+    return reflectY(ball.y+ball.vy*Math.max(0,(face-ball.x)/ball.vx)*lookAhead);
+  }
+  function serve(direction,level=1,rng=Math.random){
+    const speed=Math.min(760,455+(level-1)*36);
+    const angle=(rng()<.5?-1:1)*(.29+rng()*.32);
+    return {x:400,y:250,vx:Math.cos(angle)*speed*direction,vy:Math.sin(angle)*speed};
+  }
+  function advance(ball,paddles,dt,opts={}){
+    let remaining=clamp(dt,0,.1),hit=-1,point=-1,walls=0;
+    const limit=opts.limit||960,boost=opts.boost||[],vel=opts.vel||[0,0];
+    // Process impacts in time order; no tunnelling through a face or a wall.
+    for(let i=0;i<12&&remaining>1e-8;i++){
+      let when=remaining,event='none',side=-1;
+      const consider=(t,e,s=-1)=>{if(t>=-1e-8&&t<=when){when=Math.max(0,t);event=e;side=s}};
+      if(ball.vy<0)consider((bounds.top-ball.y)/ball.vy,'wall');
+      else if(ball.vy>0)consider((bounds.bottom-ball.y)/ball.vy,'wall');
+      if(ball.vx<0){
+        if(ball.x>=bounds.left-1e-6){const t=(bounds.left-ball.x)/ball.vx;const y=ball.y+ball.vy*t;
+          if(y>=paddles[0]-8&&y<=paddles[0]+88)consider(t,'paddle',0)}
+        consider((-8-ball.x)/ball.vx,'score',1);
+      }else if(ball.vx>0){
+        if(ball.x<=bounds.right+1e-6){const t=(bounds.right-ball.x)/ball.vx;const y=ball.y+ball.vy*t;
+          if(y>=paddles[1]-8&&y<=paddles[1]+88)consider(t,'paddle',1)}
+        consider((808-ball.x)/ball.vx,'score',0);
+      }
+      ball.x+=ball.vx*when;ball.y+=ball.vy*when;remaining-=when;
+      if(event==='none')break;
+      if(event==='score'){point=side;break}
+      if(event==='wall'){ball.y=clamp(ball.y,bounds.top,bounds.bottom);ball.vy=-ball.vy;walls++;continue}
+      const relative=clamp((ball.y-paddles[side]-40)/40,-1.12,1.12);
+      const angle=clamp(relative*.93+clamp(vel[side]/620,-1,1)*.23,-1.15,1.15);
+      const speed=Math.min(limit*(boost[side]?1.12:1),Math.max(455,Math.hypot(ball.vx,ball.vy)*(boost[side]?1.27:1.045)));
+      ball.vx=Math.cos(angle)*speed*(side===0?1:-1);ball.vy=Math.sin(angle)*speed;
+      ball.x=side===0?bounds.left+.001:bounds.right-.001;hit=side;
+    }
+    return {hit,point,walls};
+  }
+  function matchOver(scores,target){return target>0&&Math.max(...scores)>=target}
+  return {bounds,profiles,clamp,reflectY,predict,serve,advance,matchOver};
+});
+
+
+;
+
+(()=>{
+ const $=id=>document.getElementById(id),arena=document.createElement('dialog');arena.id='sakPongArena';arena.setAttribute('aria-labelledby','sakPongTitle');
+ arena.innerHTML=`<header class="sp-row"><h2 id="sakPongTitle"></h2><a id="sakPongSwitch" class="sp-edition-switch"></a><button id="sakPongLanguage" type="button"></button><button id="sakPongAudio" type="button"></button><button id="screen" data-sp="screen"></button><button id="sakPongExit" type="button" data-sp="home"></button></header>
+<div class="sp-settings"><label><span data-sp="format"></span> <select id="sakPongFormat"><option value="timed" data-sp="timed"></option><option value="7" data-sp="seven"></option><option value="11" data-sp="eleven"></option><option value="power" data-sp="powerMatch"></option></select></label><label id="sakPongDurationWrap"><span data-sp="duration"></span> <select id="sakPongDuration"><option value="10">10</option><option value="20">20</option></select></label><label id="sakPongDifficultyWrap"><span data-sp="difficulty"></span> <select id="sakPongDifficulty"><option value="easy" data-sp="easy"></option><option value="normal" selected data-sp="normal"></option><option value="hard" data-sp="hard"></option><option value="adaptive" data-sp="adaptive"></option></select></label><label><span data-sp="surface"></span><select id="theme"><option data-sp="aurora" value="0"></option><option data-sp="sunset" value="1"></option><option data-sp="jade" value="2"></option></select></label>
+<button id="training" data-sp="training"></button><button id="sakPongSolo" data-sp="solo"></button><button id="sakPongLocal" data-sp="local"></button><button id="sakPongPause" type="button" data-sp="pause"></button><button id="sakPongLeave" data-sp="leave"></button></div>
+<div class="sp-layout"><div><div class="sp-scoreboard"><div class="sp-team" id="sakPongLeft"></div><div><div id="sakPongScore">0 : 0</div><div id="sakPongTimer">10:00</div></div><div class="sp-team" id="sakPongRight"></div></div><div id="sakPongStats"><span id="sakPongDifficultyLevel"></span><span id="sakPongSpeed"></span><span id="sakPongRally"></span><span id="sakPongBestRally"></span></div><div class="sp-charge" id="sakPongCharge" hidden><span class="sp-charge-hint" data-sp="chargeHelp"></span><progress id="sakPongChargeLeft" max="3" value="0"></progress><button id="sakPongPowerLeft" data-sp="powerLeft"></button><button id="sakPongPowerRight" data-sp="powerRight"></button><progress id="sakPongChargeRight" max="3" value="0"></progress></div><canvas id="sakPongCourt" width="800" height="500" tabindex="0"></canvas><div id="p3results" hidden><strong id="summary"></strong><button id="again" data-sp="again"></button><button id="replay" data-sp="replay"></button></div><div id="sakPongStatus" role="status"></div><p class="sp-help" data-sp="help"></p></div><details class="sp-online" open><summary data-sp="online"></summary><div id="sakPongAccountSlot"></div><p class="sp-help" data-sp="onlineRules"></p><div class="sp-row"><button id="sakPongCreate" data-sp="create"></button><input id="sakPongCode" maxlength="12" autocomplete="off" spellcheck="false" dir="ltr"><button id="sakPongJoin" data-sp="join"></button><button id="sakPongCopy" data-sp="copy"></button></div><section id="sakPongPublicLobby"><div class="sp-public-head"><b data-sp="publicRooms"></b><span id="sakPongPublicCount">0</span></div><form id="sakPongPublicForm"><input id="sakPongPublicCode" maxlength="12" autocomplete="off" spellcheck="false" dir="ltr"><button type="submit" data-sp="publishRoom"></button></form><div id="sakPongPublicList" aria-live="polite"></div><p data-sp="publicHint"></p></section><aside><b data-sp="chat"></b><div id="sakPongMessages" role="log" aria-live="polite"></div><form id="sakPongSendForm"><input id="sakPongMessage" maxlength="240" autocomplete="off"><button type="submit" data-sp="send"></button></form></aside></details></div>`;
+ document.body.append(arena);
+ const text={ar:{title:'🏓 بونج',duration:'المدة بالدقائق',difficulty:'الصعوبة',easy:'سهل',normal:'متوسط',hard:'صعب',level:'مستوى الصعوبة',speed:'سرعة الكرة',rally:'الرالي',best:'أفضل رالي',pause:'إيقاف مؤقت',resume:'متابعة',paused:'متوقف مؤقتًا',solo:'ضد الكمبيوتر',create:'إنشاء غرفة',join:'انضمام',copy:'نسخ الرمز',leave:'إنهاء / مغادرة',chat:'محادثة المباراة الخاصة',publicRooms:'الغرف العامة المتاحة',publishRoom:'نشر رقم الغرفة',publicHint:'هذه الخانة لأرقام الغرف فقط بدون محادثة عامة. أنشئ غرفتك ثم انسخ رقمها والصقه هنا ليظهر للجميع، وتبقى محادثة كل غرفة خاصة باللاعبين داخلها.',publicCode:'الصق رقم الغرفة هنا',publicEmpty:'لا توجد غرف منشورة حاليًا',copyPublic:'نسخ',roomPublished:'تم نشر رقم الغرفة للعامة',ownRoomOnly:'يمكنك نشر غرفة أنشأتها أنت وهي بانتظار لاعب فقط.',lobbyError:'تعذر تحديث الغرف العامة.',send:'إرسال',help:'حرّك المضرب بالسحب أو الفأرة أو ↑ ↓ / W S. صاحب الغرفة يسار، والضيف يمين. تنتهي المباراة حسب التوقيت حتى عند إخفاء الصفحة.',idle:'اختر التدريب أو أنشئ غرفة، ويمكنك نشر رقمها في الغرف العامة.',waiting:'بانتظار لاعب — رمز الغرفة: ',playing:'المباراة جارية',ended:'انتهت المباراة',offline:'انقطع اتصال أحد اللاعبين. أُوقفت المباراة.',error:'تعذر الاتصال. تحقق من تسجيل الدخول والإنترنت وقواعد غرف البونج في Firebase.',login:'سجّل الدخول أولًا ثم أعد المحاولة.',invalid:'الرمز غير صالح أو الغرفة ممتلئة أو منتهية.',busy:'جارٍ الاتصال…',copied:'تم نسخ الرمز',copyFail:'انسخ رمز الغرفة من الحقل يدويًا.',sound:'🔊 تشغيل صوت الخلفية',mute:'🔇 إيقاف الصوت',code:'رمز الغرفة',message:'اكتب رسالة…',draw:'تعادل',left:'فاز اللاعب الأيسر',right:'فاز اللاعب الأيمن'},en:{title:'🏓 Pong',duration:'Minutes',difficulty:'Difficulty',easy:'Easy',normal:'Normal',hard:'Hard',level:'Difficulty level',speed:'Ball speed',rally:'Rally',best:'Best rally',pause:'Pause',resume:'Resume',paused:'Paused',solo:'Vs computer',create:'Create room',join:'Join',copy:'Copy code',leave:'End / leave',chat:'Private match chat',publicRooms:'Public rooms available',publishRoom:'Publish room number',publicHint:'Room numbers only — no public chat. Create your room, copy its number and paste it here so everyone can see it; each room chat stays private to its two players.',publicCode:'Paste room number here',publicEmpty:'No rooms are published right now',copyPublic:'Copy',roomPublished:'Room number published publicly',ownRoomOnly:'You can publish only a room you created that is waiting for a player.',lobbyError:'Could not update public rooms.',send:'Send',help:'Drag, move the mouse, or use ↑ ↓ / W S. Host plays left; guest plays right. The match clock continues in background tabs.',idle:'Practice or create a room; you can publish its number in the public rooms board.',waiting:'Waiting for a player — room: ',playing:'Match in progress',ended:'Match ended',offline:'A player disconnected. The match has stopped.',error:'Connection failed. Check sign-in, internet and Firebase Pong room rules.',login:'Sign in first, then try again.',invalid:'Invalid code, or the room is full or closed.',busy:'Connecting…',copied:'Code copied',copyFail:'Copy the code manually from the field.',sound:'🔊 Play background audio',mute:'🔇 Stop audio',code:'Room code',message:'Type a message…',draw:'Draw',left:'Left player wins',right:'Right player wins'}};
+ const edition=document.documentElement.dataset.pongEdition,pro=edition==='arena',Core=window.SakPongCore;
+ Object.assign(text.ar,{title:pro?'بونج 3 — ساحة الشفق':'بونج 3 — كلاسيك',home:'تسجيل الخروج',format:'النمط',timed:'مباراة زمنية',seven:'أول من يصل إلى 7',eleven:'أول من يصل إلى 11',powerMatch:'تحدي الطاقة (7 نقاط)',local:'لاعبان محليًا',online:'اللعب عبر الإنترنت',onlineRules:'المباريات عبر الإنترنت زمنية (10 أو 20 دقيقة). اختر المدة أعلاه.',powerLeft:'ضربة طاقة • Space',powerRight:'ضربة طاقة • K',chargeHelp:'كل 3 لمسات تشحن ضربة الطاقة التالية',player1:'اللاعب 1',player2:'اللاعب 2',computer:'الكمبيوتر',target:'الهدف',help:'فردي: اسحب المضرب أو استخدم W/S أو ↑/↓. محلي: W/S لليسار، ↑/↓ لليمين، أو اسحب في نصف الملعب الخاص بك. P للإيقاف. يمكن استخدام عصا التحكم أيضًا.',idle:'اختر مباراة فردية أو لاعبين محليًا أو غرفة أونلاين.',sound:'تشغيل المؤثرات',mute:'إيقاف المؤثرات',guest:'الضيف',host:'المضيف',hold:'استعد!',record:'أفضل رالي محلي'});
+ Object.assign(text.en,{title:pro?'Pong 3 — Aurora Arena':'Pong 3 — Classic',home:'Sign out',format:'Format',timed:'Timed match',seven:'First to 7',eleven:'First to 11',powerMatch:'Power rally (7 points)',local:'Local two-player',online:'Online play',onlineRules:'Online matches are timed (10 or 20 minutes). Choose the duration above.',powerLeft:'Power shot • Space',powerRight:'Power shot • K',chargeHelp:'Three returns charge your next power shot',player1:'Player 1',player2:'Player 2',computer:'Computer',target:'Target',help:'Solo: drag or use W/S or ↑/↓. Local: W/S on the left, ↑/↓ on the right, or drag your half of the court. P pauses. A gamepad stick also works.',idle:'Choose a solo match, local two-player or an online room.',sound:'Sound effects on',mute:'Sound effects off',guest:'Guest',host:'Host',hold:'Get ready!',record:'Local best rally'});
+ Object.assign(text.ar,{adaptive:'يتكيّف مع مستواك',training:'تدريب موجّه',surface:'الملعب',aurora:'الشفق',sunset:'الغروب',jade:'الزمرد',screen:'ملء الشاشة',exitScreen:'تصغير الشاشة',again:'مباراة جديدة',replay:'إعادة آخر نقطة',returns:'الصدّات',peak:'أقصى سرعة',slow:'إعادة بطيئة',guide:'حرّك المضرب الأيسر نحو نهاية الخط المنقّط. أول من يسجل 7 نقاط يفوز.',screenFail:'تعذّر تفعيل ملء الشاشة'});
+ Object.assign(text.en,{adaptive:'Adaptive',training:'Guided training',surface:'Court',aurora:'Aurora',sunset:'Sunset',jade:'Jade',screen:'Full screen',exitScreen:'Exit full screen',again:'Play again',replay:'Replay last point',returns:'Returns',peak:'Top speed',slow:'Slow replay',guide:'Move the left paddle to the end of the dotted line. First to 7 wins.',screenFail:'Full screen unavailable'});
+ const lang=()=>document.documentElement.lang==='en'?'en':'ar',t=k=>text[lang()][k];
+ const canvas=$('sakPongCourt'),ctx=canvas.getContext('2d');let statusKey='idle',statusExtra='',mode='',role='',room='',api,db,uid,unsubs=[],disconnectHook,lobbyDisconnectHook,lobbyUnsub=null,lobbyRooms={},chatCache={},heartbeat,offset=0,roomData=null,busy=false,generation=0,ended=false,endAt=0,lastFrame=0,lastSend=0,raf=0,lastChat=0,stateWritePending=false;
+ const keys=new Set(),STATE_INTERVAL=45,clamp=Core.clamp,aiProfiles=Core.profiles;
+ let y1=210,y2=210,ball=Core.serve(1),scores=[0,0],audio=false,aiOffset=0,drawnScore='',drawnTimer='',drawnLevel='',drawnStats='',paused=false,pausedAt=0,rally=0,bestRally=0,netTarget=null,acc=0,target=0,power=false,charge=[0,0],armed=[false,false],ready=0,previousY=[210,210],trail=[],flash=0,record=0,soundContext,endReason='ended';
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ try{record=Number(localStorage.getItem('sak-pong-best-'+edition))||0}catch(e){}
+ const offline=()=>mode==='solo'||mode==='local';
+ const courtLayer=document.createElement('canvas');
+ const scale=innerWidth>=3000?3:innerWidth>=1450?2:1;
+ courtLayer.width=canvas.width=800*scale;courtLayer.height=canvas.height=500*scale;ctx.scale(scale,scale);const courtCtx=courtLayer.getContext('2d');courtCtx.scale(scale,scale);
+ let palette=pro?{top:'#202858',bottom:'#0a1230',line:'#849dcc',accent:'#94f8fa',left:'#75effb',right:'#ffabdd'}:{top:'#225b42',bottom:'#0b3025',line:'#c8dfc1',accent:'#ffdc8a',left:'#ead59c',right:'#e2f4e2'};
+ let practice=false,clip=[],historyFrames=[],particles=[],replaying=0,returns=[0,0],peak=0,sample=0;
+ const courts=[palette,
+ {top:'#57203e',bottom:'#210f29',line:'#ffa285',accent:'#fff1b5',left:'#ffbd65',right:'#caacff'},
+ {top:'#045550',bottom:'#031c2a',line:'#7fe6bb',accent:'#feffcc',left:'#62ffc6',right:'#ffd67c'}];
+ $('theme').onchange=()=>{palette=courts[+$('theme').value];paintCourt();draw()};
+ $('training').onclick=()=>startOffline('solo',true);
+ $('again').onclick=()=>{if(!ended||!offline())return;const kind=mode;mode='';startOffline(kind,practice)};
+ $('replay').onclick=()=>{if(ended&&offline()&&clip.length){replaying=performance.now();controls()}};
+ $('screen').hidden=!document.fullscreenEnabled;
+ $('screen').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen();canvas.focus()}catch{status('screenFail')}};
+ document.addEventListener('fullscreenchange',()=>{$('screen').dataset.sp=document.fullscreenElement?'exitScreen':'screen';$('screen').textContent=t($('screen').dataset.sp)});
+ function aiProfile(){
+ if(practice)return aiProfiles.easy;
+ const key=$('sakPongDifficulty').value;
+ if(key!=='adaptive')return aiProfiles[key]||aiProfiles.normal;
+ const skill=clamp(.45+(scores[0]-scores[1])*.09+Math.min(.25,rally*.018),0,1);
+ return {speed:215+270*skill,error:80-66*skill,lookAhead:.68+skill*.32}
+ }
+ function burst(side){
+ if(reduced||!pro)return;
+ for(let i=0;i<12;i++)particles.push({x:ball.x,y:ball.y,vx:(side?-1:1)*(40+Math.random()*220),vy:(Math.random()-.5)*350,life:.16+Math.random()*.18,c:side?palette.right:palette.left});
+ }
+ function drawExtras(){
+ ctx.save();
+ if(practice&&ball.vx<0&&!ended&&!paused&&ready<=0&&ball.x>58){
+ ctx.strokeStyle=palette.left;ctx.lineWidth=3;ctx.globalAlpha=.7;ctx.setLineDash([6,9]);ctx.beginPath();ctx.moveTo(ball.x,ball.y);
+ let y=ball.y;
+ for(let i=1;i<=50;i++){const x=ball.x+(58-ball.x)*i/50;y=Core.reflectY(ball.y+(x-ball.x)*ball.vy/ball.vx);ctx.lineTo(x,y)}
+ ctx.stroke();ctx.fillStyle=palette.left;ctx.beginPath();ctx.arc(58,y,10,0,Math.PI*2);ctx.fill()
+ }
+ for(const p of particles){ctx.globalAlpha=Math.min(1,p.life*4);ctx.fillStyle=p.c;ctx.fillRect(p.x,p.y,4,4)}
+ ctx.restore()
+ }
+ function replayFrame([x,y,a,b]){
+ ctx.save();ctx.drawImage(courtLayer,0,0,800,500);drawExtras();ctx.fillStyle=palette.left;ctx.fillRect(36,a,14,80);
+ ctx.fillStyle=palette.right;ctx.fillRect(750,b,14,80);ctx.fillStyle=palette.accent;ctx.beginPath();ctx.arc(x,y,8,0,Math.PI*2);ctx.fill();
+ ctx.fillStyle='#fff';ctx.font='bold 22px system-ui';ctx.textAlign='center';ctx.fillText(t('slow')+'  ×0.5',400,48);ctx.restore()
+ }
+
+ function paintCourt(){
+  const g=courtCtx.createLinearGradient(0,0,800,500);g.addColorStop(0,palette.top);g.addColorStop(1,palette.bottom);courtCtx.fillStyle=g;courtCtx.fillRect(0,0,800,500);
+  for(let i=0;i<10;i++){courtCtx.fillStyle=i%2?'#ffffff05':'#00000009';courtCtx.fillRect(i*80,0,80,500)}
+  courtCtx.strokeStyle=palette.line+'95';courtCtx.lineWidth=2;courtCtx.strokeRect(12,12,776,476);courtCtx.setLineDash([5,11]);courtCtx.beginPath();courtCtx.moveTo(400,14);courtCtx.lineTo(400,486);courtCtx.stroke();courtCtx.setLineDash([]);
+  courtCtx.beginPath();courtCtx.arc(400,250,66,0,Math.PI*2);courtCtx.stroke();courtCtx.beginPath();courtCtx.arc(400,250,3,0,Math.PI*2);courtCtx.fillStyle=palette.line;courtCtx.fill();
+  if(pro){courtCtx.strokeStyle='#a1c4ff18';for(let i=1;i<8;i++){courtCtx.beginPath();courtCtx.moveTo(i*100,13);courtCtx.lineTo(i*100,487);courtCtx.stroke()}}
+ }
+ paintCourt();
+ function tone(kind){if(!audio||!soundContext)return;try{const osc=soundContext.createOscillator(),gain=soundContext.createGain(),at=soundContext.currentTime;osc.type='sine';osc.frequency.setValueAtTime(kind==='point'?360:kind==='power'?780:kind==='wall'?180:540,at);osc.frequency.exponentialRampToValueAtTime(kind==='point'?190:120,at+.085);gain.gain.setValueAtTime(.07,at);gain.gain.exponentialRampToValueAtTime(.001,at+.09);osc.connect(gain).connect(soundContext.destination);osc.start(at);osc.stop(at+.1)}catch(e){}}
+ function difficultyLevel(){return Math.min(8,1+Math.floor((scores[0]+scores[1])/3))}
+ function currentSpeedLimit(){return (pro&&offline()?1050:950)+(difficultyLevel()-1)*45}
+ function refreshAiOffset(){const profile=aiProfile();aiOffset=(Math.random()-.5)*2*Math.max(8,profile.error-(difficultyLevel()-1)*4)}
+ function moveComputer(dt){const profile=aiProfile();const speed=Math.min(540,profile.speed+(difficultyLevel()-1)*16);const aim=ball.vx>0?Core.predict(ball,742,profile.lookAhead)-40+aiOffset:210;y2=clamp(y2+clamp(aim-y2,-speed*dt,speed*dt),15,405)}
+ function remember(){if(!offline()||bestRally<=record)return;record=bestRally;try{localStorage.setItem('sak-pong-best-'+edition,String(record))}catch(e){}}
+ function arm(side){if(power&&offline()&&!ended&&!paused&&charge[side]>=3){armed[side]=true;drawnStats='';controls();tone('power')}}
+ function status(key,extra=''){statusKey=key;statusExtra=extra;$('sakPongStatus').textContent=t(key)+extra;}
+ function labels(){arena.dir=lang()==='ar'?'rtl':'ltr';document.documentElement.dir=arena.dir;document.title='SAKAKER — '+t('title');$('sakPongLanguage').textContent=lang()==='ar'?'English':'العربية';$('sakPongSwitch').textContent=pro?(lang()==='ar'?'بونج كلاسيك':'Pong Classic'):(lang()==='ar'?'بونج 3':'Pong 3');$('sakPongSwitch').href='?edition='+(pro?'classic':'arena')+'&lang='+lang();drawnStats=drawnLevel=drawnTimer='';$('sakPongTitle').textContent=t('title');arena.querySelectorAll('[data-sp]').forEach(el=>el.textContent=t(el.dataset.sp));$('sakPongCode').placeholder=t('code');$('sakPongCode').setAttribute('aria-label',t('code'));$('sakPongPublicCode').placeholder=t('publicCode');$('sakPongPublicCode').setAttribute('aria-label',t('publicCode'));$('sakPongMessage').placeholder=t('message');$('sakPongMessage').setAttribute('aria-label',t('message'));$('sakPongExit').setAttribute('aria-label',t('home'));canvas.setAttribute('aria-label',t('help'));$('sakPongAudio').textContent=t(audio?'mute':'sound');renderLobby();status(statusKey,statusExtra);}
+ function controls(){
+ $('training').disabled=!!mode||busy;
+ $('p3results').hidden=!(offline()&&ended);
+ $('replay').disabled=!clip.length||!!replaying;
+ if(offline()&&ended)$('summary').textContent=t('returns')+' '+returns.join(' / ')+' · '+t('peak')+' '+peak;
+ 
+  for(const id of ['sakPongCreate','sakPongJoin','sakPongSolo','sakPongLocal','sakPongDuration','sakPongDifficulty','sakPongFormat','sakPongLanguage'])$(id).disabled=busy||!!mode;
+  $('sakPongDifficultyWrap').hidden=mode==='online';$('sakPongLeave').disabled=busy||!mode;$('sakPongCopy').disabled=!room;$('sakPongPause').hidden=!offline();$('sakPongPause').disabled=busy||!offline()||ended||!endAt;$('sakPongPause').textContent=t(paused?'resume':'pause');$('sakPongMessage').disabled=mode!=='online'||ended||!endAt;
+  $('sakPongCharge').hidden=!power||!offline();$('sakPongPowerRight').hidden=mode==='solo';$('sakPongChargeRight').hidden=mode==='solo';
+  $('sakPongPowerLeft').disabled=charge[0]<3||armed[0]||ended||paused;$('sakPongPowerRight').disabled=charge[1]<3||armed[1]||ended||paused;
+  $('sakPongChargeLeft').value=charge[0];$('sakPongChargeRight').value=charge[1];
+  $('sakPongLeft').textContent=t(mode==='online'?'host':'player1');$('sakPongRight').textContent=t(mode==='online'?'guest':mode==='solo'?'computer':'player2');
+  arena.dataset.inMatch=String(offline());arena.dataset.active=String(!!mode&&(!ended||offline()));arena.dataset.paused=String(paused);arena.dataset.ended=String(ended);$('sakPongSwitch').hidden=!!mode;updateShare();
+ }
+ function reset(){practice=false;clip=[];historyFrames=[];replaying=0;particles=[];returns=[0,0];peak=0;sample=0;keys.clear();y1=y2=210;ball=Core.serve(1);scores=[0,0];ended=false;endReason='ended';paused=false;pausedAt=0;rally=0;bestRally=0;netTarget=null;lastFrame=0;lastSend=0;acc=0;target=0;power=false;charge=[0,0];armed=[false,false];ready=0;previousY=[210,210];trail=[];flash=0;drawnScore=drawnTimer=drawnLevel=drawnStats='';refreshAiOffset();}
+ function serve(direction){ball=Core.serve(direction,difficultyLevel());rally=0;trail=[];refreshAiOffset();if(offline())ready=.75}
+ function simulate(dt,velocity){
+  if(ready>0){ready=Math.max(0,ready-dt);return}
+  if(offline()){
+ if(practice)dt*=.68;
+ if(++sample%3===0){historyFrames.push([ball.x,ball.y,y1,y2]);if(historyFrames.length>100)historyFrames.shift()}
+ peak=Math.max(peak,Math.round(Math.hypot(ball.vx,ball.vy)*(practice?.68:1)));
+ }
+ const result=Core.advance(ball,[y1,y2],dt,{limit:currentSpeedLimit(),vel:velocity,boost:power?armed:[]});
+  if(result.hit>=0){const side=result.hit;returns[side]++;burst(side);if(side===0)refreshAiOffset();const wasArmed=armed[side];rally++;bestRally=Math.max(bestRally,rally);remember();if(power){if(wasArmed){armed[side]=false;charge[side]=0}else {charge[side]=Math.min(3,charge[side]+1);if(mode==='solo'&&side===1&&charge[side]===3)armed[side]=true}controls()}tone(wasArmed?'power':'hit');flash=.12}
+  else if(result.walls)tone('wall');
+  if(result.point>=0){if(offline()){clip=historyFrames;historyFrames=[]}scores[result.point]++;tone('point');flash=.22;if(offline()&&Core.matchOver(scores,target)){finish();return}serve(result.point===0?-1:1)}
+ }
+ function draw(){
+  ctx.shadowBlur=0;ctx.drawImage(courtLayer,0,0,800,500);drawExtras();
+  if(pro&&!reduced&&mode&&!paused&&!ended&&ready<=0){trail.push({x:ball.x,y:ball.y});if(trail.length>8)trail.shift();trail.forEach((p,i)=>{ctx.globalAlpha=(i+1)/trail.length*.24;ctx.fillStyle=palette.accent;ctx.beginPath();ctx.arc(p.x,p.y,3+i*.52,0,Math.PI*2);ctx.fill()});ctx.globalAlpha=1}
+  for(const [x,y,color,side] of [[36,y1,palette.left,0],[750,y2,palette.right,1]]){ctx.shadowBlur=pro&&!reduced?13:0;ctx.shadowColor=color;ctx.fillStyle=color;ctx.beginPath();if(ctx.roundRect)ctx.roundRect(x,y,14,80,5);else ctx.rect(x,y,14,80);ctx.fill();if(armed[side]){ctx.lineWidth=3;ctx.strokeStyle='#fff';ctx.stroke()}}
+  ctx.shadowBlur=pro&&!reduced?14:3;ctx.shadowColor=palette.accent;ctx.fillStyle=palette.accent;ctx.beginPath();ctx.arc(ball.x,ball.y,8,0,Math.PI*2);ctx.fill();ctx.shadowBlur=0;
+  if(flash>0&&!reduced){ctx.strokeStyle=palette.accent;ctx.globalAlpha=Math.min(.7,flash*3);ctx.lineWidth=4;ctx.strokeRect(12,12,776,476);ctx.globalAlpha=1}
+  if((ready>0&&offline()&&!ended)||paused||ended){ctx.fillStyle='#09121fc0';ctx.fillRect(245,215,310,70);ctx.fillStyle='#ffffff';ctx.font='bold 22px system-ui';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(t(ended?(endReason==='ended'?(scores[0]===scores[1]?'draw':scores[0]>scores[1]?'left':'right'):'offline'):paused?'paused':'hold')+(ready>0&&!ended&&!paused?'  '+Math.ceil(ready*2):''),400,250,290);}
+  const scoreText=scores[0]+' : '+scores[1];if(scoreText!==drawnScore){$('sakPongScore').textContent=scoreText;drawnScore=scoreText}
+  const guest=mode==='online'&&role==='guest';const levelText=t('level')+' '+difficultyLevel();if(levelText!==drawnLevel){$('sakPongDifficultyLevel').textContent=levelText;drawnLevel=levelText}
+  const speedNow=Math.round(Math.hypot(ball.vx,ball.vy)*(practice?.68:1)),statsText=[speedNow,rally,bestRally,record,guest,lang()].join('|');if(statsText!==drawnStats){$('sakPongSpeed').hidden=guest;$('sakPongRally').hidden=guest;$('sakPongBestRally').hidden=guest;$('sakPongSpeed').textContent=t('speed')+': '+speedNow;$('sakPongRally').textContent=t('rally')+': '+rally;$('sakPongBestRally').textContent=t('best')+': '+bestRally+' · '+t('record')+': '+record;drawnStats=statsText}
+  const seconds=Math.max(0,Math.ceil((endAt-((paused?pausedAt:Date.now())+offset))/1000));const choice=$('sakPongFormat').value,selected=choice==='power'?7:Number(choice)||0;const timerText=mode?(target?t('target')+' '+target:(endAt?`${String(Math.floor(seconds/60)).padStart(2,'0')}:${String(seconds%60).padStart(2,'0')}`:'—')):(selected?t('target')+' '+selected:$('sakPongDuration').value+':00');if(timerText!==drawnTimer){$('sakPongTimer').textContent=timerText;drawnTimer=timerText}
+ }
+ function finish(reason='ended'){if(ended)return;particles=[];ended=true;endReason=reason;paused=false;pausedAt=0;remember();status(reason,reason==='ended'?' — '+t(scores[0]===scores[1]?'draw':scores[0]>scores[1]?'left':'right'):'');controls();draw();if(offline())$('again').focus({preventScroll:true});}
+ function togglePause(){if(!offline()||ended||!endAt)return;if(!paused){paused=true;pausedAt=Date.now();keys.clear();status('paused')}else{endAt+=Date.now()-pausedAt;paused=false;pausedAt=0;status(practice?'guide':'playing');lastFrame=performance.now();canvas.focus({preventScroll:true})}controls();draw();}
+ function frame(now){if(!arena.open)return;const dt=lastFrame?Math.min(.066,Math.max(0,(now-lastFrame)/1000)):0;lastFrame=now;flash=Math.max(0,flash-dt);
+  if(replaying){const f=clip[Math.max(0,Math.floor((now-replaying)/50))];if(f){replayFrame(f);raf=requestAnimationFrame(frame);return}replaying=0;controls();draw()}
+  if(!paused)particles=particles.filter(p=>{p.x+=p.vx*dt;p.y+=p.vy*dt;p.life-=dt;return p.life>0});
+  if(mode&&!ended&&endAt&&!paused){
+   const speed=520*dt,delta=(down,up)=>(Number(down)-Number(up))*speed;
+   const l=delta(keys.has('s')||(mode!=='local'&&keys.has('ArrowDown')),keys.has('w')||(mode!=='local'&&keys.has('ArrowUp')));
+   if(role==='guest')y2=clamp(y2+l,15,405);else y1=clamp(y1+l,15,405);
+   if(mode==='local')y2=clamp(y2+delta(keys.has('ArrowDown'),keys.has('ArrowUp')),15,405);
+   let pads=[];try{pads=Array.from(navigator.getGamepads?.()||[]).filter(Boolean)}catch(e){}const axis=pad=>{if(!pad)return 0;const v=(pad.buttons[13]?.pressed?1:0)-(pad.buttons[12]?.pressed?1:0)||pad.axes[1]||0;return Math.abs(v)>.18?clamp(v,-1,1):0};
+   if(role==='guest')y2=clamp(y2+axis(pads[0])*speed,15,405);else y1=clamp(y1+axis(pads[0])*speed,15,405);
+   if(mode==='local')y2=clamp(y2+axis(pads[1])*speed,15,405);
+   if(mode==='solo')moveComputer(dt);
+   const velocity=[dt?clamp((y1-previousY[0])/dt,-620,620):0,dt?clamp((y2-previousY[1])/dt,-620,620):0];previousY=[y1,y2];
+   if(!target&&Date.now()+offset>=endAt)finish();
+   else if(offline()||role==='host'){acc=Math.min(.08,acc+dt);while(acc>=1/120&&!ended){simulate(1/120,velocity);acc-=1/120}}
+   else if(mode==='online'&&role==='guest'&&netTarget){const k=Math.min(1,dt*18);ball.x+=(netTarget.x-ball.x)*k;ball.y+=(netTarget.y-ball.y)*k;y1+=(netTarget.left-y1)*k;}
+   if(mode==='online'&&now-lastSend>STATE_INTERVAL){lastSend=now;sendState();}
+  }if((mode&&!paused&&!ended)||flash||(!paused&&particles.length))draw();raf=requestAnimationFrame(frame);
+ }
+ const pointerSides=new Map();
+ function move(e){if(!mode||ended||paused||!endAt)return;const rect=canvas.getBoundingClientRect();const y=clamp((e.clientY-rect.top)/rect.height*500-40,15,405);let side=role==='guest'?1:0;if(mode==='local')side=pointerSides.get(e.pointerId)??Number(e.clientX>=rect.left+rect.width/2);if(side===1)y2=y;else y1=y;}
+ canvas.addEventListener('pointerdown',e=>{const rect=canvas.getBoundingClientRect();pointerSides.set(e.pointerId,Number(e.clientX>=rect.left+rect.width/2));canvas.setPointerCapture(e.pointerId);canvas.focus({preventScroll:true});move(e)});canvas.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'||pointerSides.has(e.pointerId))move(e)});for(const name of ['pointerup','pointercancel','lostpointercapture'])canvas.addEventListener(name,e=>pointerSides.delete(e.pointerId));
+ arena.addEventListener('keydown',e=>{if(/^(INPUT|SELECT|TEXTAREA|BUTTON|A)$/.test(e.target.tagName))return;const key=e.key.length===1?e.key.toLowerCase():e.key;if(key==='p'&&offline()){e.preventDefault();if(!e.repeat)togglePause();return}if(power&&(key===' '||key==='k')){e.preventDefault();if(!e.repeat)arm(key==='k'?1:0);return}if(['ArrowUp','ArrowDown','w','s'].includes(key)){e.preventDefault();keys.add(key)}});window.addEventListener('keyup',e=>keys.delete(e.key.length===1?e.key.toLowerCase():e.key));window.addEventListener('blur',()=>keys.clear());
+ const hint=document.createElement('p');hint.className='tv-guide';hint.dataset.sp='tvHelp';arena.querySelector('#sakPongStatus').after(hint);
+ text.ar.tvHelp='الريموت ↑ ↓ للتحريك، OK للإيقاف والمتابعة، → للقوة، ← للمغادرة. يد التحكم A للقوة وStart للإيقاف.';
+ text.en.tvHelp='Remote ↑ ↓ move · OK pause or resume · → power · ← focus Leave. Gamepad A power · Start pause.';
+ document.addEventListener('visibilitychange',()=>{keys.clear();if(document.hidden&&offline()&&!paused&&!ended)togglePause()});
+ $('sakPongPowerLeft').onclick=()=>{arm(0);canvas.focus()};$('sakPongPowerRight').onclick=()=>{arm(1);canvas.focus()};
+ const accountBar=document.createElement('div');accountBar.className='sp-row';accountBar.innerHTML='<span id="sakPongAccount" role="status"></span><button type="button" id="sakPongLogin"></button>';accountBar.classList.add('sp-account');$('sakPongAccountSlot').append(accountBar);
+ let authSDK=null,authLoading=null,authListener=null,gameSession=false,authFailure=false;
+ function accountLabel(){const en=lang()==='en',user=window.firebaseAuth?.currentUser;$('sakPongLogin').hidden=!!user;$('sakPongLogin').disabled=!authSDK;$('sakPongLogin').textContent=en?'Sign in with Google':'تسجيل الدخول عبر Google';$('sakPongAccount').textContent=user?(en?'Game account: ':'حساب اللعبة: ')+String(user.displayName||user.email||user.uid).slice(0,70):authFailure?(en?'Sign-in could not load. Reopen the game to retry.':'تعذر تجهيز تسجيل الدخول. أعد فتح اللعبة للمحاولة.'):authSDK?(en?'Sign in here to play online.':'سجّل الدخول هنا للعب أونلاين.'):(en?'Restoring your account…':'جارٍ استعادة حسابك…');}
+ async function ensureGameAccount(){
+  if(authLoading)return authLoading;
+  authLoading=(async()=>{authFailure=false;accountLabel();
+   const until=Date.now()+10000;while(!window.firebaseAuth&&Date.now()<until)await new Promise(r=>setTimeout(r,100));
+   if(!window.firebaseAuth)throw Error('error');
+   authSDK=await import('https://www.gstatic.com/firebasejs/12.16.0/firebase-auth.js');
+   await window.firebaseAuth.authStateReady();
+   if(!authListener)authListener=authSDK.onAuthStateChanged(window.firebaseAuth,user=>{gameSession=arena.open&&!!user;if(!user){stopLobby();if(mode==='online'){release(true);status('login')}}else if(arena.open){startLobby().catch(()=>{})}accountLabel();});
+   gameSession=arena.open&&!!window.firebaseAuth.currentUser;accountLabel();
+  })().catch(e=>{authFailure=true;accountLabel();throw e}).finally(()=>{authLoading=null});
+  return authLoading;
+ }
+ $('sakPongLogin').onclick=async()=>{
+  if(!authSDK)return;
+  $('sakPongLogin').disabled=true;
+  try{await authSDK.signInWithPopup(window.firebaseAuth,new authSDK.GoogleAuthProvider());gameSession=arena.open;accountLabel();await startLobby();if(!mode)status('idle');}
+  catch(e){if(!mode)status(e.code==='auth/popup-closed-by-user'?'login':'error');}
+  finally{accountLabel();}
+ };
+ new MutationObserver(accountLabel).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+ async function connect(){await ensureGameAccount();if(!window.firebaseAuth?.currentUser){$('sakPongLogin').focus();throw Error('login')}if(!arena.open||!gameSession)throw Error('error');if(!api)api=await import('https://www.gstatic.com/firebasejs/12.16.0/firebase-database.js');db=window.firebaseRTDB;uid=window.firebaseAuth.currentUser.uid;if(!db)throw Error('error');}
+ const path=p=>api.ref(db,'pongRoomsV1/'+room+(p?'/'+p:''));
+ const lobbyRoot=()=>api.ref(db,'pongLobbyV1');
+ const lobbyPath=code=>api.ref(db,'pongLobbyV1/'+code);
+ function renderLobby(){const box=$('sakPongPublicList');if(!box)return;box.replaceChildren();const rooms=Object.entries(lobbyRooms||{}).filter(([code,data])=>/^[A-F0-9]{12}$/.test(code)&&data&&data.status==='waiting').sort((a,b)=>(Number(b[1].created)||0)-(Number(a[1].created)||0)).slice(0,40);$('sakPongPublicCount').textContent=String(rooms.length);if(!rooms.length){const empty=document.createElement('div');empty.id='sakPongPublicEmpty';empty.textContent=t('publicEmpty');box.append(empty);return}for(const [code] of rooms){const item=document.createElement('div');item.className='sp-public-room';const value=document.createElement('code');value.textContent=code;const copy=document.createElement('button');copy.type='button';copy.textContent=t('copyPublic');copy.onclick=async()=>{try{await navigator.clipboard.writeText(code);$('sakPongCode').value=code;status('copied')}catch(e){$('sakPongCode').value=code;$('sakPongCode').focus();$('sakPongCode').select();status('copyFail')}};item.append(value,copy);box.append(item)}}
+ function stopLobby(){if(lobbyUnsub){try{lobbyUnsub()}catch(e){}lobbyUnsub=null}lobbyRooms={};renderLobby();}
+ function renderPrivateChat(){const box=$('sakPongMessages');if(!box)return;box.replaceChildren();const allowed=new Set([roomData?.host,roomData?.guest].filter(Boolean));Object.values(chatCache||{}).forEach(m=>{if(!allowed.has(m.uid))return;const p=document.createElement('p');p.textContent=String(m.name||'Player').slice(0,40)+': '+String(m.text||'').slice(0,240);box.append(p)});box.scrollTop=box.scrollHeight;}
+ async function startLobby(){await connect();if(lobbyUnsub)return;lobbyUnsub=api.onValue(api.query(lobbyRoot(),api.limitToLast(50)),snap=>{lobbyRooms=snap.val()||{};renderLobby()},()=>{lobbyRooms={};renderLobby();if(!offline())status('lobbyError')});}
+ async function removeLobbyCode(code){if(!api||!db||!/^[A-F0-9]{12}$/.test(code))return;try{await api.remove(lobbyPath(code))}catch(e){}}
+ async function sendState(){if(!room||!api||stateWritePending)return;stateWritePending=true;const state=role==='host'?{x:clamp(ball.x,0,800),y:ball.y,left:y1,right:y2,a:scores[0],b:scores[1]}:{y:y2};try{await api.set(path(role==='host'?'state':'paddle'),state)}catch(e){finish('offline')}finally{stateWritePending=false}}
+ async function release(closeRemote=true){generation++;clearInterval(heartbeat);unsubs.forEach(fn=>fn());unsubs=[];replaying=0;const leavingRoom=room,leavingRole=role;if(disconnectHook){try{await disconnectHook.cancel()}catch(e){}disconnectHook=null}if(lobbyDisconnectHook){try{await lobbyDisconnectHook.cancel()}catch(e){}lobbyDisconnectHook=null}if(closeRemote&&leavingRoom&&api){if(leavingRole==='host')await removeLobbyCode(leavingRoom);try{await api.set(api.ref(db,'pongRoomsV1/'+leavingRoom+'/meta/status'),'closed')}catch(e){}}room='';mode='';role='';endAt=0;roomData=null;chatCache={};stateWritePending=false;$('sakPongMessages').replaceChildren();keys.clear();controls();}
+ async function watch(token){
+  unsubs.push(api.onValue(api.ref(db,'.info/serverTimeOffset'),s=>{offset=Number(s.val())||0}));
+  disconnectHook=api.onDisconnect(path('meta/status'));await disconnectHook.set('closed');
+  if(token!==generation)return;
+  unsubs.push(api.onValue(path('meta'),snap=>{if(token!==generation)return;const data=snap.val();if(!data){finish('offline');return}roomData=data;if(data.status==='closed'){finish('offline');return}if(data.guest&&data.start){endAt=data.start+data.minutes*60000;$('sakPongDuration').value=String(data.minutes);if(role==='host')removeLobbyCode(room);status('playing')}else status('waiting',room);renderPrivateChat();controls();},()=>finish('offline')));
+  unsubs.push(api.onValue(path(role==='host'?'paddle':'state'),snap=>{const s=snap.val();if(!s||token!==generation)return;if(role==='host'){if(Number.isFinite(s.y))y2=clamp(s.y,15,405)}else if([s.x,s.y,s.left,s.a,s.b].every(Number.isFinite)){netTarget={x:clamp(s.x,-10,810),y:clamp(s.y,0,500),left:clamp(s.left,15,405)};scores=[Math.max(0,s.a),Math.max(0,s.b)];}},()=>finish('offline')));
+  unsubs.push(api.onValue(api.query(path('chat'),api.limitToLast(50)),snap=>{chatCache=snap.val()||{};renderPrivateChat()},()=>status('error')));
+  unsubs.push(api.onValue(api.ref(db,'.info/connected'),s=>{if(s.val()===false&&endAt)finish('offline')}));
+ }
+ async function online(join){if(busy||mode)return;busy=true;controls();status('busy');let token=++generation,remoteSession=false;
+  try{await connect();if(token!==generation)return;reset();
+   if(join){
+    const candidate=$('sakPongCode').value.replace(/[^A-Fa-f0-9]/g,'').slice(0,12).toUpperCase();
+    $('sakPongCode').value=candidate;
+    if(!/^[A-F0-9]{12}$/.test(candidate))throw Error('invalid');
+    const metaRef=api.ref(db,'pongRoomsV1/'+candidate+'/meta');
+    const result=await api.runTransaction(metaRef,m=>{if(!m||m.status!=='waiting'||m.guest||m.host===uid)return;return {...m,guest:uid,status:'playing',start:api.serverTimestamp()};});
+    if(!result.committed||result.snapshot.val()?.guest!==uid)throw Error('invalid');
+    room=candidate;role='guest';remoteSession=true;
+   }else{
+    const candidate=Array.from(crypto.getRandomValues(new Uint8Array(6)),n=>n.toString(16).padStart(2,'0')).join('').toUpperCase();
+    const metaRef=api.ref(db,'pongRoomsV1/'+candidate+'/meta');
+    await api.set(metaRef,{host:uid,status:'waiting',minutes:Number($('sakPongDuration').value),created:api.serverTimestamp()});
+    room=candidate;role='host';remoteSession=true;$('sakPongCode').value=room;$('sakPongPublicCode').value='';
+   }
+   if(token!==generation){await release(true);return;}
+   mode='online';$('sakPongFormat').value='timed';$('sakPongMessages').replaceChildren();await watch(token);canvas.focus();
+  }catch(e){await release(remoteSession);status(['login','invalid'].includes(e.message)?e.message:'error')}finally{busy=false;controls()}
+ }
+ function startOffline(kind,guide=false){if(mode||busy)return;reset();practice=guide;mode=kind;role='host';offset=0;const selected=$('sakPongFormat').value;power=!practice&&pro&&selected==='power';target=(practice||power)?7:Number(selected)||0;endAt=Date.now()+Number($('sakPongDuration').value)*60000;ready=1.5;status(practice?'guide':'playing');controls();arena.querySelector('.sp-online').open=false;canvas.focus({preventScroll:true});if(innerWidth>=1200)window.scrollTo(0,0);else canvas.scrollIntoView({block:'nearest'});}
+ $('sakPongSolo').onclick=()=>startOffline('solo');$('sakPongLocal').onclick=()=>startOffline('local');
+ $('sakPongCreate').onclick=()=>online(false);$('sakPongJoin').onclick=()=>online(true);$('sakPongPause').onclick=togglePause;$('sakPongLeave').onclick=async()=>{await release(true);reset();status('idle');controls();draw();arena.querySelector('.sp-online').open=true;$('sakPongSolo').focus()};
+ const normalizeRoomCode=input=>{input.value=input.value.replace(/[^A-Fa-f0-9]/g,'').slice(0,12).toUpperCase();};
+ $('sakPongCode').addEventListener('input',()=>normalizeRoomCode($('sakPongCode')));
+ $('sakPongPublicCode').addEventListener('input',()=>normalizeRoomCode($('sakPongPublicCode')));
+ $('sakPongCode').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();if(!busy&&!mode)online(true)}});
+ $('sakPongPublicForm').onsubmit=async e=>{e.preventDefault();const code=$('sakPongPublicCode').value.trim().toUpperCase();if(!/^[A-F0-9]{12}$/.test(code)){status('invalid');return}try{await connect();const metaSnap=await api.get(api.ref(db,'pongRoomsV1/'+code+'/meta'));const meta=metaSnap.val();if(!meta||meta.host!==uid||meta.status!=='waiting'||meta.guest){status('ownRoomOnly');return}await api.set(lobbyPath(code),{code,status:'waiting',created:api.serverTimestamp()});if(room===code&&role==='host'){if(lobbyDisconnectHook){try{await lobbyDisconnectHook.cancel()}catch(err){}}lobbyDisconnectHook=api.onDisconnect(lobbyPath(code));await lobbyDisconnectHook.remove()}$('sakPongPublicCode').value='';status('roomPublished')}catch(err){status('lobbyError')}};
+ $('sakPongCopy').onclick=async()=>{if(!room)return;try{await navigator.clipboard.writeText(room);$('sakPongCode').value=room;status('copied')}catch(e){$('sakPongCode').value=room;$('sakPongCode').focus();$('sakPongCode').select();status('copyFail')}};
+ const updateShare=()=>{};
+ const invitation=(new URL(location.href).searchParams.get('pongRoom')||'').replace(/[^A-Fa-f0-9]/g,'').slice(0,12).toUpperCase();
+ if(/^[A-F0-9]{12}$/.test(invitation)){$('sakPongCode').value=invitation;}
+ $('sakPongSendForm').onsubmit=async e=>{e.preventDefault();const message=$('sakPongMessage').value.trim();const me=window.firebaseAuth?.currentUser?.uid,allowed=me&&(me===roomData?.host||me===roomData?.guest);if(mode!=='online'||ended||!endAt||!allowed||!message||Date.now()-lastChat<1000)return;lastChat=Date.now();try{await api.push(path('chat'),{uid:me,name:String(window.firebaseAuth.currentUser.displayName||'Player').slice(0,40),text:message.slice(0,240),time:api.serverTimestamp()});$('sakPongMessage').value=''}catch(e){status('error')}};
+ $('sakPongAudio').onclick=()=>{audio=!audio;if(audio){try{soundContext=soundContext||new (window.AudioContext||window.webkitAudioContext)();soundContext.resume().then(()=>tone('hit')).catch(()=>{})}catch(e){audio=false}}labels()};
+ $('sakPongLanguage').onclick=()=>{const next=lang()==='ar'?'en':'ar';const url=new URL(location.href);url.searchParams.set('lang',next);if(location.protocol!=='file:')history.replaceState(null,'',url);document.documentElement.lang=next;};
+ $('sakPongExit').onclick=async()=>{if(mode)await release(true);await window.logoutGame()};
+ $('sakPongFormat').value=pro?'power':'timed';if(!pro)$('sakPongFormat').querySelector('[value=power]').remove();
+ $('sakPongFormat').addEventListener('change',()=>{drawnTimer='';draw()});
+ new MutationObserver(()=>{labels();controls();draw()}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+ labels();controls();draw();$('sakPongDifficulty').addEventListener('change',refreshAiOffset);$('sakPongDuration').addEventListener('change',()=>{drawnTimer='';draw()});
+ arena.show();$('sakPongSolo').focus({preventScroll:true});reset();labels();controls();draw();ensureGameAccount().then(()=>{if(window.firebaseAuth?.currentUser)return startLobby()}).catch(()=>{});raf=requestAnimationFrame(frame);
+ if(invitation)arena.querySelector('.sp-online').open=true;
+})();
+
+;
+
+(() => {
+  'use strict';
+  const arena = document.getElementById('sakPongArena');
+  if (!arena || document.getElementById('spxInvite')) return;
+  const locale = () => document.documentElement.lang.toLowerCase().startsWith('en') ? 'en' : 'ar';
+  const copy = {
+    ar: { invite:'🔗 دعوة صديق', joinInvite:'🎮 انضم إلى الغرفة', joinInviteTitle:'انضم إلى الغرفة من رابط الدعوة', inviteTitle:'نسخ رابط دعوة لهذه الغرفة', inviteReady:'انسخ رابط الدعوة وأرسله لصديقك ليدخل إلى هذه الغرفة.', inviteFirst:'أنشئ غرفة أولًا لتفعيل رابط الدعوة.', copied:'تم نسخ رابط الدعوة', shareTitle:'انضم إلى مباراة بونج 3 في SAKAKER', helpTitle:'طريقة اللعب', help:'للعب عبر الإنترنت: سجّل الدخول وأنشئ غرفة ثم أرسل رابط الدعوة؛ أو انضم بالرمز. المضيف يلعب يسارًا والضيف يمينًا.', copyFallback:'تعذر النسخ تلقائيًا؛ انسخ الرابط من شريط العنوان.', inviteLabel:'دعوة صديق إلى الغرفة' },
+    en: { invite:'🔗 Invite a friend', joinInvite:'🎮 Join invited room', joinInviteTitle:'Join the room from this invitation', inviteTitle:'Copy an invitation link to this room', inviteReady:'Copy the invite link and send it to a friend to join this room.', inviteFirst:'Create a room first to enable its invitation link.', copied:'Invitation link copied', shareTitle:'Join a Pong 3 match on SAKAKER', helpTitle:'How to play', help:'For online play, sign in, create a room and share its invitation; or join with a code. The host plays left; the guest plays right.', copyFallback:'Automatic copying failed; copy the link from the address bar.', inviteLabel:'Invite a friend to this room' }
+  };
+  const t = key => copy[locale()][key];
+  const codeInput = document.getElementById('sakPongCode');
+  const status = document.getElementById('sakPongStatus');
+  const copyButton = document.getElementById('sakPongCopy');
+  const actionRow = copyButton?.parentElement;
+  const courtHelp = arena.querySelector('.sp-layout > div > p[data-sp="help"]');
+  if (!codeInput || !actionRow || !courtHelp) return;
+
+  const style = document.createElement('style');
+  style.textContent = [
+    '#sakPongArena .spx-invite{border-color:#ffd45a;background:linear-gradient(135deg,#154a42,#176847);font-weight:700}',
+    '#sakPongArena .spx-invite:not(:disabled){box-shadow:0 0 0 1px #ffd45a55,0 5px 16px #00d9a333}',
+    '#sakPongArena .spx-join{border-color:#79ffd1;background:linear-gradient(135deg,#0d604f,#124b74);font-weight:700}',
+    '#sakPongArena .spx-invite:focus-visible,#sakPongArena .spx-tips summary:focus-visible{outline:3px solid #ffe16b;outline-offset:2px}',
+    '#sakPongArena .spx-tips{margin:8px 0 0;padding:8px 11px;border:1px solid #8fdba955;border-radius:12px;background:linear-gradient(120deg,#062d38,#092b25);color:#eafff5}',
+    '#sakPongArena .spx-tips summary{cursor:pointer;font-weight:700;color:#ffe58b}',
+    '#sakPongArena .spx-tips p{margin:7px 0 0;line-height:1.75}',
+    '#sakPongArena .spx-toast{min-height:1.4em;margin-top:4px;color:#ffe58b;font-size:12px}',
+    '@media(max-width:720px){#sakPongArena .spx-invite,#sakPongArena .spx-join{flex:1 1 140px}}',
+    '@media(prefers-reduced-motion:reduce){#sakPongArena .spx-invite{scroll-behavior:auto}}'
+  ].join('');
+  document.head.append(style);
+
+  const inviteButton = document.createElement('button');
+  inviteButton.id = 'spxInvite';
+  inviteButton.type = 'button';
+  inviteButton.className = 'spx-invite';
+  inviteButton.setAttribute('aria-label', t('inviteLabel'));
+  inviteButton.title = t('inviteTitle');
+  inviteButton.textContent = t('invite');
+  inviteButton.disabled = true;
+  copyButton.insertAdjacentElement('afterend', inviteButton);
+  const inviteCode = (new URL(location.href).searchParams.get('pongRoom') || '').replace(/[^A-Fa-f0-9]/g, '').slice(0, 12).toUpperCase();
+  const joinButton = document.createElement('button');
+  joinButton.id = 'spxJoinInvite';
+  joinButton.type = 'button';
+  joinButton.className = 'spx-join';
+  joinButton.textContent = t('joinInvite');
+  joinButton.title = t('joinInviteTitle');
+  joinButton.hidden = !inviteCode || codeInput.value.toUpperCase() !== inviteCode;
+  joinButton.addEventListener('click', () => document.getElementById('sakPongJoin')?.click());
+  inviteButton.insertAdjacentElement('afterend', joinButton);
+
+  const tips = document.createElement('details');
+  tips.className = 'spx-tips';
+  const summary = document.createElement('summary');
+  summary.textContent = t('helpTitle');
+  const help = document.createElement('p');
+  help.textContent = t('help');
+  tips.append(summary, help);
+  courtHelp.insertAdjacentElement('afterend', tips);
+
+  const toast = document.createElement('div');
+  toast.className = 'spx-toast';
+  toast.setAttribute('role', 'status');
+  toast.setAttribute('aria-live', 'polite');
+  tips.append(toast);
+
+  let toastTimer;
+  function refresh() {
+    const valid = /^[A-Fa-f0-9]{12}$/.test(codeInput.value.trim());
+    inviteButton.disabled = !valid;
+    inviteButton.title = valid ? t('inviteTitle') : t('inviteFirst');
+    inviteButton.setAttribute('aria-label', t('inviteLabel'));
+    joinButton.hidden = !inviteCode || codeInput.value.toUpperCase() !== inviteCode;
+  }
+  function notify(message) {
+    toast.textContent = message;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => { toast.textContent = ''; }, 4000);
+  }
+  function inviteUrl() {
+    const url = new URL(location.href);
+    const edition = url.searchParams.get('edition');
+    const language = document.documentElement.lang === 'en' ? 'en' : 'ar';
+    url.search = '';
+    if (edition === 'classic' || edition === 'arena') url.searchParams.set('edition', edition);
+    url.searchParams.set('lang', language);
+    url.hash = '';
+    url.searchParams.set('pongRoom', codeInput.value.trim().toUpperCase());
+    return url.toString();
+  }
+  async function copyText(value) {
+    if (navigator.clipboard?.writeText) {
+      await navigator.clipboard.writeText(value);
+      return;
+    }
+    const input = document.createElement('textarea');
+    input.value = value;
+    input.setAttribute('readonly', '');
+    input.style.cssText = 'position:fixed;opacity:0;pointer-events:none';
+    document.body.append(input);
+    input.select();
+    const copied = document.execCommand('copy');
+    input.remove();
+    if (!copied) throw new Error('copy-failed');
+  }
+  inviteButton.addEventListener('click', async () => {
+    refresh();
+    if (inviteButton.disabled) return;
+    const url = inviteUrl();
+    if (navigator.share) {
+      try {
+        await navigator.share({ title: t('shareTitle'), text: t('inviteReady'), url });
+        notify(t('copied'));
+        return;
+      } catch (error) {
+        if (error?.name === 'AbortError') return;
+      }
+    }
+    try {
+      await copyText(url);
+      notify(t('copied'));
+    } catch {
+      notify(t('copyFallback'));
+    }
+  });
+  codeInput.addEventListener('input', refresh);
+  arena.addEventListener('click', event => {
+    if (event.target.closest('#sakPongCreate, #sakPongJoin, #sakPongLeave')) {
+      setTimeout(refresh, 0);
+      setTimeout(refresh, 350);
+    }
+  });
+  if (status) new MutationObserver(refresh).observe(status, { childList:true, characterData:true, subtree:true });
+  new MutationObserver(() => {
+    summary.textContent = t('helpTitle');
+    help.textContent = t('help');
+    inviteButton.textContent = t('invite');
+    joinButton.textContent = t('joinInvite');
+    joinButton.title = t('joinInviteTitle');
+    inviteButton.setAttribute('aria-label', t('inviteLabel'));
+    refresh();
+  }).observe(document.documentElement, { attributes:true, attributeFilter:['lang'] });
+  refresh();
+})();
+
+
+}
+
+const config={
+apiKey:"AIzaSyCltuh24M0X4KBlVpIFi8HXlrTObQRVk_s",
+authDomain:"general-sakaker.firebaseapp.com",
+databaseURL:"https://general-sakaker-default-rtdb.asia-southeast1.firebasedatabase.app",
+projectId:"general-sakaker",
+storageBucket:"general-sakaker.firebasestorage.app",
+messagingSenderId:"999891768564",
+appId:"1:999891768564:web:a652c41f9acfe7d0b93aa1",
+measurementId:"G-2SHJ6T8J23"};
+const el=id=>document.getElementById(id),en=document.documentElement.lang==='en',msg=(a,b)=>en?b:a;
+const other=new URL(location.href);other.searchParams.set('lang',en?'ar':'en');
+el('locale').href=other.href;el('locale').textContent=en?'العربية':'English';
+document.title=msg('بونج 3 | تسجيل الدخول','Pong 3 | Sign in');
+if(en)el('msLabel').textContent='Sign in with Microsoft';
+const ms=el('ms'),btn=el('signin'),note=el('note');
+if(en){el('heading').textContent='Pong 3';el('intro').textContent='Sign in to play';el('caption').textContent='Sign in with Google'}
+async function boot(){
+ if(location.protocol==='file:'){
+ note.textContent=msg('لتسجيل الدخول، افتح الصفحة من موقع HTTPS معتمد في Firebase أو من خادم محلي على localhost.','Open this page on an authorized HTTPS site or localhost to sign in.');return}
+ const base='https://www.gstatic.com/firebasejs/12.16.0/firebase-';
+ const [{initializeApp},sdk,{getDatabase}]=await Promise.all(['app','auth','database'].map(name=>import(base+name+'.js')));
+ const app=initializeApp(config),auth=sdk.getAuth(app);
+ window.firebaseAuth=auth;window.firebaseRTDB=getDatabase(app);
+ try{await sdk.setPersistence(auth,sdk.browserLocalPersistence)}catch{}
+ let playing=false;
+ window.logoutGame=async()=>{try{await sdk.signOut(auth)}catch{alert(msg('تعذر تسجيل الخروج. حاول مجددًا.','Sign out failed. Please retry.'))}};
+ sdk.onAuthStateChanged(auth,user=>{
+ if(!user){if(playing){document.body.hidden=true;location.reload();return}ms.disabled=btn.disabled=false;btn.focus({preventScroll:true});return}
+ if(playing)return;
+ playing=true;clearInterval(window.bgTimer);clearInterval(window.clockTimer);el('entry').hidden=true;startPong();
+ import(base+'analytics.js').then(async m=>{if(await m.isSupported())m.getAnalytics(app)}).catch(()=>{});
+ });
+ btn.onclick=ms.onclick=async event=>{
+ ms.disabled=btn.disabled=true;note.textContent=msg('بانتظار اختيار الحساب…','Choose an account…');
+ try{const provider=event.currentTarget===ms?new sdk.OAuthProvider('microsoft.com'):new sdk.GoogleAuthProvider();provider.setCustomParameters({prompt:'select_account'});await sdk.signInWithPopup(auth,provider)}
+ catch(e){ms.disabled=btn.disabled=false;note.textContent=({
+ 'auth/account-exists-with-different-credential':msg('استخدم طريقة الدخول السابقة لهذا البريد.','Use your original sign-in method for this email.'),
+ 'auth/unauthorized-domain':msg('أضف نطاق هذا الموقع إلى النطاقات المعتمدة في Firebase.','Authorize this domain in Firebase.'),
+ 'auth/operation-not-allowed':msg('فعّل مزوّد الدخول المحدد في Firebase Authentication.','Enable the selected provider in Firebase Authentication.'),
+ 'auth/popup-blocked':msg('اسمح بالنوافذ المنبثقة ثم أعد المحاولة.','Allow pop-ups and try again.'),
+ 'auth/popup-closed-by-user':msg('أُغلقت نافذة الدخول. يمكنك المحاولة مجددًا.','Sign-in window closed. Try again.')
+ })[e.code]||msg('تعذر الدخول. حاول مجددًا. ','Sign-in failed. Try again. ')+(e.code||'')}
+ };
+}
+boot().catch(()=>{note.textContent=msg('تعذر الاتصال بخدمة الدخول. تحقق من الإنترنت.','Cannot reach sign-in service. Check your connection.');ms.disabled=btn.disabled=false;el('caption').textContent=msg('إعادة المحاولة','Retry');ms.onclick=btn.onclick=()=>location.reload()});
+</script>
+</body></html>
