@@ -888,6 +888,43 @@ async function boot(){
  const app=initializeApp(config),auth=sdk.getAuth(app);
  window.firebaseAuth=auth;window.firebaseRTDB=getDatabase(app);
  try{await sdk.setPersistence(auth,sdk.browserLocalPersistence)}catch{}
+// Keep the Firebase callback in the TV tab even when window.opener is unavailable.
+const tvAuth = document.documentElement.hasAttribute('data-sak-tv') ||
+  /nadco|nadko|ben[ _-]?browser|been[ _-]?browser|browsehere|tv[ _-]?bro|smart[-_ ]?tv|tizen|web0s|webos|hbbtv|googletv|android[ _-]?tv|bravia|\bAFT[a-z0-9]+\b|\bTV\b/i.test(navigator.userAgent) ||
+  /[?&]tv=1(?:&|$)/.test(location.search);
+const tvReturnKey = 'sak.tv.auth.pending.v1';
+let tvPopupFallback = false;
+async function signInForDevice(provider) {
+  if (!tvAuth || tvPopupFallback) return sdk.signInWithPopup(auth, provider);
+  try {
+    sessionStorage.setItem(tvReturnKey, '1');
+    return await sdk.signInWithRedirect(auth, provider);
+  } catch (error) {
+    try { sessionStorage.removeItem(tvReturnKey); } catch {}
+    tvPopupFallback = true;
+    throw error;
+  }
+}
+async function finishTvLogin() {
+  let pending = false;
+  try {
+    pending = sessionStorage.getItem(tvReturnKey) === '1';
+    if (pending) sessionStorage.removeItem(tvReturnKey);
+  } catch {}
+  if (!pending) return;
+  try {
+    const result = await sdk.getRedirectResult(auth);
+    if (result?.user || auth.currentUser) return;
+  } catch (error) {
+    console.warn('TV sign-in return', error.code);
+  }
+  if (auth.currentUser) return;
+  tvPopupFallback = true;
+  const ar = 'لم يكتمل الدخول. تحقق من السماح بملفات تعريف الارتباط أو اضغط مرة أخرى لتجربة نافذة منفصلة.';
+  const en = 'Sign-in did not finish. Check cookie settings or press again to try a separate window.';
+  note.textContent = msg(ar, en);
+}
+
  let playing=false;
  window.logoutGame=async()=>{try{await sdk.signOut(auth)}catch{alert(msg('تعذر تسجيل الخروج. حاول مجددًا.','Sign out failed. Please retry.'))}};
  sdk.onAuthStateChanged(auth,user=>{
@@ -896,9 +933,10 @@ async function boot(){
  playing=true;clearInterval(window.bgTimer);clearInterval(window.clockTimer);el('entry').hidden=true;startPong();
  import(base+'analytics.js').then(async m=>{if(await m.isSupported())m.getAnalytics(app)}).catch(()=>{});
  });
+ void finishTvLogin();
  btn.onclick=ms.onclick=async event=>{
  const microsoft=event.currentTarget===ms;ms.disabled=btn.disabled=true;note.textContent=msg('بانتظار اختيار الحساب…','Choose an account…');
- try{const provider=event.currentTarget===ms?new sdk.OAuthProvider('microsoft.com'):new sdk.GoogleAuthProvider();provider.setCustomParameters({prompt:'select_account'});await sdk.signInWithPopup(auth,provider)}
+ try{const provider=event.currentTarget===ms?new sdk.OAuthProvider('microsoft.com'):new sdk.GoogleAuthProvider();provider.setCustomParameters({prompt:'select_account'});await signInForDevice(provider)}
  catch(e){ms.disabled=btn.disabled=false;if(microsoft&&['auth/operation-not-allowed','auth/configuration-not-found','auth/invalid-provider-id'].includes(e.code)){note.textContent=msg('دخول Microsoft قيد الإعداد. استخدم Google حاليًا.','Microsoft sign-in is being set up. Please use Google for now.');return}note.textContent=({
  'auth/account-exists-with-different-credential':msg('استخدم طريقة الدخول السابقة لهذا البريد.','Use your original sign-in method for this email.'),
  'auth/unauthorized-domain':msg('أضف نطاق هذا الموقع إلى النطاقات المعتمدة في Firebase.','Authorize this domain in Firebase.'),
