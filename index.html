@@ -540,7 +540,7 @@ if(!window.firebaseAuth?.currentUser)return;
  canvas.addEventListener('pointerdown',e=>{const rect=canvas.getBoundingClientRect();pointerSides.set(e.pointerId,Number(e.clientX>=rect.left+rect.width/2));canvas.setPointerCapture(e.pointerId);canvas.focus({preventScroll:true});move(e)});canvas.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'||pointerSides.has(e.pointerId))move(e)});for(const name of ['pointerup','pointercancel','lostpointercapture'])canvas.addEventListener(name,e=>pointerSides.delete(e.pointerId));
  arena.addEventListener('keydown',e=>{if(/^(INPUT|SELECT|TEXTAREA|BUTTON|A)$/.test(e.target.tagName))return;const key=e.key.length===1?e.key.toLowerCase():e.key;if(key==='p'&&offline()){e.preventDefault();if(!e.repeat)togglePause();return}if(power&&(key===' '||key==='k')){e.preventDefault();if(!e.repeat)arm(key==='k'?1:0);return}if(['ArrowUp','ArrowDown','w','s'].includes(key)){e.preventDefault();keys.add(key)}});window.addEventListener('keyup',e=>keys.delete(e.key.length===1?e.key.toLowerCase():e.key));window.addEventListener('blur',()=>keys.clear());
  const hint=document.createElement('p');hint.className='tv-guide';hint.dataset.sp='tvHelp';arena.querySelector('#sakPongStatus').after(hint);
- text.ar.tvHelp='الريموت ↑ ↓ للتحريك، OK للإيقاف والمتابعة، → للقوة، ← للمغادرة. يد التحكم A للقوة وStart للإيقاف.';
+ text.ar.publicHint='نشر رمز الغرفة هنا يتيح لأي لاعب مسجّل الانضمام. استخدم رابط الدعوة وحده للعب مع صديق.';text.en.publicHint='Publishing a code lets any signed-in player join. For a private game, share only the invitation link.';text.ar.tvHelp='الريموت ↑ ↓ للتحريك، OK للإيقاف والمتابعة، → للقوة، ← للمغادرة. يد التحكم A للقوة وStart للإيقاف.';
  text.en.tvHelp='Remote ↑ ↓ move · OK pause or resume · → power · ← focus Leave. Gamepad A power · Start pause.';
  document.addEventListener('visibilitychange',()=>{keys.clear();if(document.hidden&&offline()&&!paused&&!ended)togglePause()});
  $('sakPongPowerLeft').onclick=()=>{arm(0);canvas.focus()};$('sakPongPowerRight').onclick=()=>{arm(1);canvas.focus()};
@@ -728,11 +728,21 @@ if(!window.firebaseAuth?.currentUser)return;
   toast.className = 'spx-toast';
   toast.setAttribute('role', 'status');
   toast.setAttribute('aria-live', 'polite');
-  tips.append(toast);
+  actionRow.after(toast);
 
+  const shareLink=document.createElement('input');
+  shareLink.id='matchLink';shareLink.readOnly=true;shareLink.dir='ltr';shareLink.hidden=true;
+  shareLink.style.cssText='width:100%;min-width:0;flex:1 1 100%';
+  shareLink.addEventListener('focus',()=>shareLink.select());
+  shareLink.onclick=()=>shareLink.select();
+  actionRow.after(shareLink);
   let toastTimer;
   function refresh() {
     const valid = codeInput.dataset.invitable==='true' && /^[A-Fa-f0-9]{12}$/.test(codeInput.value.trim());
+    shareLink.hidden=!valid;
+    shareLink.setAttribute('aria-label',locale()==='ar'?'رابط دعوة خاص':'Private invitation link');
+    const value=valid?inviteUrl():'';
+    if(shareLink.value!==value)shareLink.value=value;
     inviteButton.disabled = !valid;
     inviteButton.title = valid ? t('inviteTitle') : t('inviteFirst');
     inviteButton.setAttribute('aria-label', t('inviteLabel'));
@@ -776,7 +786,7 @@ if(!window.firebaseAuth?.currentUser)return;
     if (navigator.share) {
       try {
         await navigator.share({ title: t('shareTitle'), text: t('inviteReady'), url });
-        notify(t('copied'));
+        notify(locale()==='ar'?'تمت المشاركة':'Shared');
         return;
       } catch (error) {
         if (error?.name === 'AbortError') return;
@@ -786,7 +796,7 @@ if(!window.firebaseAuth?.currentUser)return;
       await copyText(url);
       notify(t('copied'));
     } catch {
-      const manual=document.createElement('input');manual.readOnly=true;manual.value=url;manual.dir='ltr';manual.style.width='100%';inviteButton.after(manual);manual.select();manual.onblur=()=>manual.remove();
+      shareLink.focus();shareLink.select();notify(locale()==='ar'?'انسخ الرابط المحدد':'Copy the selected link');
     }
   });
   codeInput.addEventListener('input', refresh);
@@ -845,9 +855,9 @@ async function boot(){
  import(base+'analytics.js').then(async m=>{if(await m.isSupported())m.getAnalytics(app)}).catch(()=>{});
  });
  btn.onclick=ms.onclick=async event=>{
- ms.disabled=btn.disabled=true;note.textContent=msg('بانتظار اختيار الحساب…','Choose an account…');
+ const microsoft=event.currentTarget===ms;ms.disabled=btn.disabled=true;note.textContent=msg('بانتظار اختيار الحساب…','Choose an account…');
  try{const provider=event.currentTarget===ms?new sdk.OAuthProvider('microsoft.com'):new sdk.GoogleAuthProvider();provider.setCustomParameters({prompt:'select_account'});await sdk.signInWithPopup(auth,provider)}
- catch(e){ms.disabled=btn.disabled=false;note.textContent=({
+ catch(e){ms.disabled=btn.disabled=false;if(microsoft&&['auth/operation-not-allowed','auth/configuration-not-found','auth/invalid-provider-id'].includes(e.code)){note.textContent=msg('دخول Microsoft قيد الإعداد. استخدم Google حاليًا.','Microsoft sign-in is being set up. Please use Google for now.');return}note.textContent=({
  'auth/account-exists-with-different-credential':msg('استخدم طريقة الدخول السابقة لهذا البريد.','Use your original sign-in method for this email.'),
  'auth/unauthorized-domain':msg('أضف نطاق هذا الموقع إلى النطاقات المعتمدة في Firebase.','Authorize this domain in Firebase.'),
  'auth/operation-not-allowed':msg('فعّل مزوّد الدخول المحدد في Firebase Authentication.','Enable the selected provider in Firebase Authentication.'),
